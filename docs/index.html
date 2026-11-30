@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation</title>
+<meta name="description" content="EvoMA separates persistent entity identities from evolving states to support consistent long and interactive video generation. Explore our demo, method, and video comparisons.">
+<meta name="theme-color" content="#33536d">
+<meta property="og:title" content="EvoMA: Evolving Entity Memory Agent">
+<meta property="og:description" content="Consistent long and interactive video generation through evolving entity memory.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://yfbacc.github.io/EvoMA/assets/images/demo-ending.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<script src="vendor/hls.min.js" defer></script><script src="app.js" defer></script>
+</head>
+<body id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header"><div class="nav-shell"><a class="wordmark" href="#top" aria-label="EvoMA home">EvoMA</a><nav class="nav-links" aria-label="Page sections"><a href="#demo">Demo</a><a href="#abstract">Abstract</a><a href="#method">Method</a><a href="#results">Results</a></nav></div></header>
+<main id="main">
+<section class="hero" aria-labelledby="project-title">
+<h1 id="project-title"><span class="project-name">EvoMA:</span><span class="subtitle">Evolving Entity Memory Agent<br>for Consistent Long Video Generation</span></h1>
+<ul class="authors" aria-label="Authors in publication order"><li>Yifei Jia<sup>1</sup></li>
+<li>Pengjun Fang<sup>1</sup></li>
+<li>Yazhou Xing<sup>1</sup></li>
+<li>Jingyi Fa<sup>2</sup></li>
+<li>Junhong Ruan<sup>1</sup></li>
+<li>Runtao Liu<sup>1</sup></li>
+<li>Yingqing He<sup>1</sup></li>
+<li>Yaguang Wu<sup>2</sup></li>
+<li>Xiangjun Huang<sup>2</sup></li>
+<li>Qifeng Chen<sup>1</sup></li></ul>
+<p class="affiliations"><span><sup>1</sup>The Hong Kong University of Science and Technology</span><span><sup>2</sup>MetaX</span></p>
+<div class="hero-links"><a class="pill" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.7v16.6a.8.8 0 0 0 1.2.7l13-8.3a.8.8 0 0 0 0-1.4l-13-8.3a.8.8 0 0 0-1.2.7Z"/></svg> Watch demo</a><a class="pill" href="#results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h8v7H3V4Zm10 0h8v7h-8V4ZM3 13h8v7H3v-7Zm10 0h8v7h-8v-7Z"/></svg> Comparisons</a></div>
+</section>
+<div class="content">
+<section id="demo" class="demo-section" aria-label="EvoMA demo video"><div class="player"><div class="video-frame" style="--ratio:16/9">
+ <video id="video-demo" data-hls="assets/videos/demo/index.m3u8" poster="assets/images/demo-ending.jpg" preload="none" playsinline aria-label="EvoMA demo video"></video>
+ <button class="play-overlay" type="button" aria-label="Play EvoMA demo video"><span class="play-disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.7v16.6a.8.8 0 0 0 1.2.7l13-8.3a.8.8 0 0 0 0-1.4l-13-8.3a.8.8 0 0 0-1.2.7Z"/></svg></span></button>
+ </div><p class="video-error" role="alert" hidden>The video could not load. Please check your connection and press play to retry.</p></div></section>
+<section id="abstract" class="section" aria-labelledby="abstract-title"><h2 id="abstract-title">Abstract</h2><p class="abstract-copy">Consistent long video generation requires preserving entity identity while tracking evolving states. Existing planning-based methods typically predefine entity-state trajectories and visual references, which can diverge from the actual content of generated clips and continuing user inputs. We introduce EvoMA, an Evolving Entity Memory Agent that treats memory management as an online decision-making process. EvoMA maintains a structured memory that separates persistent identities from evolving states and records state histories for characters, scenes, and objects using textual descriptions and visual references. A vision-language agent updates and queries this memory through an <span class="smallcaps">observe–think–act–verify</span> loop, dynamically performing <span class="smallcaps">add</span>, <span class="smallcaps">update</span>, <span class="smallcaps">noop</span>, and <span class="smallcaps">retrieve</span> operations based on newly generated clips. Memory changes are verified against visual evidence before being committed, while retrieved entity-state references guide subsequent generation. We further train the memory agent with reinforcement learning to improve both memory updates and state retrieval. Experiments show that EvoMA improves identity consistency and state alignment in long and interactive video generation.</p></section>
+<section id="method" class="section" aria-labelledby="method-title"><h2 id="method-title">Method Overview</h2><figure class="method-figure"><a class="method-link" href="assets/method-overview.pdf" target="_blank" rel="noopener" aria-label="Open full-size method overview PDF"><img class="method-image" src="assets/images/method-overview.png" width="3000" height="2250" loading="lazy" alt="EvoMA method overview. The inference loop observes clips, verifies entity-state memory updates, and retrieves historical states for subsequent generation. The training pipeline sequentially optimizes the memory writer and retriever with GRPO."></a><figcaption class="method-caption"><strong>Overview of EvoMA.</strong> <strong>(a) Inference loop:</strong> Given clip <em>t</em>, the memory agent proposes state actions (<span class="smallcaps">add</span>, <span class="smallcaps">update</span>, <span class="smallcaps">noop</span>), verifies them (<span class="smallcaps">approve</span>, <span class="smallcaps">modify</span>, <span class="smallcaps">reject</span>) to commit new states with clean references, and retrieves historical states for next-shot synthesis. <strong>(b) Policy learning:</strong> Using GRPO (Shao et al., 2024), we first train the writer with a frozen retriever and a text judge, and then freeze the writer to build student banks for training the retriever with a judge-aligned set-match reward.</figcaption></figure></section>
+<section id="results" class="section" aria-labelledby="results-title"><h2 id="results-title">Results</h2>
+<div class="result-group"><div class="group-heading"><h3>Long Video Generation</h3><div class="case-tabs" role="tablist" aria-label="Long video comparison cases"><button id="tab-long001" type="button" role="tab" aria-selected="true" aria-controls="panel-long-case001">Railway Signal</button><button id="tab-long007" type="button" role="tab" aria-selected="false" aria-controls="panel-long-case007" tabindex="-1">Blacksmith’s Forge</button></div></div><div class="case-panel" id="panel-long-case001" role="tabpanel" aria-labelledby="tab-long001" >
+ <figure><div class="player"><div class="video-frame" style="--ratio:2880/1184">
+ <video id="video-long-case001" data-hls="assets/videos/long-case001/index.m3u8" poster="assets/images/long-case001.jpg" preload="none" playsinline aria-label="Railway Signal"></video>
+ <button class="play-overlay" type="button" aria-label="Play Railway Signal"><span class="play-disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.7v16.6a.8.8 0 0 0 1.2.7l13-8.3a.8.8 0 0 0 0-1.4l-13-8.3a.8.8 0 0 0-1.2.7Z"/></svg></span></button>
+ </div><p class="video-error" role="alert" hidden>The video could not load. Please check your connection and press play to retry.</p></div><figcaption class="case-caption"><div class="video-foot"><strong>Railway Signal</strong></div><p>Tracking signal-color progression and a character’s knee-tape state across a continuous narrative.</p></figcaption></figure></div><div class="case-panel" id="panel-long-case007" role="tabpanel" aria-labelledby="tab-long007" hidden>
+ <figure><div class="player"><div class="video-frame" style="--ratio:2880/1184">
+ <video id="video-long-case007" data-hls="assets/videos/long-case007/index.m3u8" poster="assets/images/long-case007.jpg" preload="none" playsinline aria-label="Blacksmith’s Forge"></video>
+ <button class="play-overlay" type="button" aria-label="Play Blacksmith’s Forge"><span class="play-disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.7v16.6a.8.8 0 0 0 1.2.7l13-8.3a.8.8 0 0 0 0-1.4l-13-8.3a.8.8 0 0 0-1.2.7Z"/></svg></span></button>
+ </div><p class="video-error" role="alert" hidden>The video could not load. Please check your connection and press play to retry.</p></div><figcaption class="case-caption"><div class="video-foot"><strong>Blacksmith’s Forge</strong></div><p>Preserving Mira’s identity while tracking a forged blade as it cools from glowing orange to matte grey.</p></figcaption></figure></div></div>
+<div class="result-group"><div class="group-heading"><h3>Interactive Video Generation</h3><div class="case-tabs" role="tablist" aria-label="Interactive video comparison cases"><button id="tab-interactive001" type="button" role="tab" aria-selected="true" aria-controls="panel-interactive-case001">Bakery</button><button id="tab-interactive009" type="button" role="tab" aria-selected="false" aria-controls="panel-interactive-case009" tabindex="-1">Coastal Laboratory</button></div></div><div class="case-panel" id="panel-interactive-case001" role="tabpanel" aria-labelledby="tab-interactive001" >
+ <figure><div class="player"><div class="video-frame" style="--ratio:2880/1280">
+ <video id="video-interactive-case001" data-hls="assets/videos/interactive-case001/index.m3u8" poster="assets/images/interactive-case001.jpg" preload="none" playsinline aria-label="Midnight at the Bakery"></video>
+ <button class="play-overlay" type="button" aria-label="Play Midnight at the Bakery"><span class="play-disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.7v16.6a.8.8 0 0 0 1.2.7l13-8.3a.8.8 0 0 0 0-1.4l-13-8.3a.8.8 0 0 0-1.2.7Z"/></svg></span></button>
+ </div><p class="video-error" role="alert" hidden>The video could not load. Please check your connection and press play to retry.</p></div><figcaption class="case-caption"><div class="video-foot"><strong>Midnight at the Bakery</strong></div><p>Maintaining sequential user edits to Mara’s apron and the pastry container across subsequent shots.</p></figcaption></figure></div><div class="case-panel" id="panel-interactive-case009" role="tabpanel" aria-labelledby="tab-interactive009" hidden>
+ <figure><div class="player"><div class="video-frame" style="--ratio:2880/1344">
+ <video id="video-interactive-case009" data-hls="assets/videos/interactive-case009/index.m3u8" poster="assets/images/interactive-case009.jpg" preload="none" playsinline aria-label="Testing the Coastal Prototype"></video>
+ <button class="play-overlay" type="button" aria-label="Play Testing the Coastal Prototype"><span class="play-disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.7v16.6a.8.8 0 0 0 1.2.7l13-8.3a.8.8 0 0 0 0-1.4l-13-8.3a.8.8 0 0 0-1.2.7Z"/></svg></span></button>
+ </div><p class="video-error" role="alert" hidden>The video could not load. Please check your connection and press play to retry.</p></div><figcaption class="case-caption"><div class="video-foot"><strong>Testing the Coastal Prototype</strong></div><p>Preserving cumulative edits to a laboratory jacket, an added inspection drone, and the coastal weather.</p></figcaption></figure></div></div>
+</section></div>
+</main>
+</body></html>
