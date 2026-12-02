@@ -1,0 +1,182 @@
+{
+  "case_id": "t2v_mem_028",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_028:character:0",
+      "kind": "character",
+      "source_identifier": "Captain Coste",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Captain Coste",
+        "is_visible": true,
+        "static_features": "A 62-year-old man with a weathered complexion, rugged facial features, and neatly groomed silver hair and a matching silver beard.",
+        "state_description": "He wears an immaculate double-breasted dark navy wool overcoat trimmed with two rows of shining gold anchor buttons, and a structured white-topped captain's cap.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_028/images/character_00/front.png",
+          "description": "front identity reference. A 62-year-old man with a weathered complexion, rugged facial features, and neatly groomed silver hair and a matching silver beard. He wears an immaculate double-breasted dark navy wool overcoat trimmed with two rows of shining gold anchor buttons, and a structured white-topped captain's cap."
+        },
+        "side": {
+          "path": "cases/t2v_mem_028/images/character_00/side.png",
+          "description": "side identity reference. A 62-year-old man with a weathered complexion, rugged facial features, and neatly groomed silver hair and a matching silver beard. He wears an immaculate double-breasted dark navy wool overcoat trimmed with two rows of shining gold anchor buttons, and a structured white-topped captain's cap."
+        },
+        "back": {
+          "path": "cases/t2v_mem_028/images/character_00/back.png",
+          "description": "back identity reference. A 62-year-old man with a weathered complexion, rugged facial features, and neatly groomed silver hair and a matching silver beard. He wears an immaculate double-breasted dark navy wool overcoat trimmed with two rows of shining gold anchor buttons, and a structured white-topped captain's cap."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_028:character:1",
+      "kind": "character",
+      "source_identifier": "Helen",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Helen",
+        "is_visible": true,
+        "static_features": "A 34-year-old woman with an alert facial expression and short dark hair.",
+        "state_description": "She wears a clean, dry yellow-and-black waterproof storm parka.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_028/images/character_01/front.png",
+          "description": "front identity reference. A 34-year-old woman with an alert facial expression and short dark hair. She wears a clean, dry yellow-and-black waterproof storm parka."
+        },
+        "side": {
+          "path": "cases/t2v_mem_028/images/character_01/side.png",
+          "description": "side identity reference. A 34-year-old woman with an alert facial expression and short dark hair. She wears a clean, dry yellow-and-black waterproof storm parka."
+        },
+        "back": {
+          "path": "cases/t2v_mem_028/images/character_01/back.png",
+          "description": "back identity reference. A 34-year-old woman with an alert facial expression and short dark hair. She wears a clean, dry yellow-and-black waterproof storm parka."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_028:character:2",
+      "kind": "character",
+      "source_identifier": "Leo",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "Leo",
+        "is_visible": true,
+        "static_features": "A 22-year-old man with a burly, muscular physique and broad shoulders.",
+        "state_description": "He wears a heavy grey crewneck wool sweater. His hands and knuckles are uninjured.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_028/images/character_02/front.png",
+          "description": "front identity reference. A 22-year-old man with a burly, muscular physique and broad shoulders. He wears a heavy grey crewneck wool sweater. His hands and knuckles are uninjured."
+        },
+        "side": {
+          "path": "cases/t2v_mem_028/images/character_02/side.png",
+          "description": "side identity reference. A 22-year-old man with a burly, muscular physique and broad shoulders. He wears a heavy grey crewneck wool sweater. His hands and knuckles are uninjured."
+        },
+        "back": {
+          "path": "cases/t2v_mem_028/images/character_02/back.png",
+          "description": "back identity reference. A 22-year-old man with a burly, muscular physique and broad shoulders. He wears a heavy grey crewneck wool sweater. His hands and knuckles are uninjured."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_028:environment:0",
+      "kind": "environment",
+      "source_identifier": "Ocean Freighter Navigation Bridge",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Ocean Freighter Navigation Bridge",
+        "location_type": "interior",
+        "static_features": "Enclosed ocean freighter navigation bridge featuring slanted front storm windows equipped with three clear-view spinning screens. Built-in elements include a main navigation console with integrated control dials, a central steering helm with a brass-and-oak wheel and gyro repeater, a center-mounted brass magnetic gyro binnacle on a pedestal with a gimbaled glass dome cover, a course chart table with built-in drawers, wall storage lockers, overhead ceiling seams, and deck flooring.",
+        "state_description": "Dark night storm atmosphere visible through the front windows over a churning ocean. The interior is dimly illuminated by cool green and white readouts from the console dials and a cool blue-green backlight from the binnacle gimbaled card. The bridge fixtures and clear-view window screens are intact, dry, and fully operational.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_028/images/environment_00/primary.png",
+          "description": "primary identity reference. Enclosed ocean freighter navigation bridge featuring slanted front storm windows equipped with three clear-view spinning screens. Built-in elements include a main navigation console with integrated control dials, a central steering helm with a brass-and-oak wheel and gyro repeater, a center-mounted brass magnetic gyro binnacle on a pedestal with a gimbaled glass dome cover, a course chart table with built-in drawers, wall storage lockers, overhead ceiling seams, and deck flooring. Dark night storm atmosphere visible through the front windows over a churning ocean. The interior is dimly illuminated by cool green and white readouts from the console dials and a cool blue-green backlight from the binnacle gimbaled card. The bridge fixtures and clear-view window screens are intact, dry, and fully operational."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_028:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "magnetic_gyro_binnacle",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "magnetic_gyro_binnacle",
+        "category": "prop",
+        "static_features": "A pedestal-mounted brass magnetic gyro binnacle featuring a glass dome with a metal retaining ring and an internal gimbaled compass card.",
+        "state_description": "Standing intact in the center of the navigation bridge, with its compass card glowing with a cool blue-green backlight.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Ocean Freighter Navigation Bridge"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_028/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A pedestal-mounted brass magnetic gyro binnacle featuring a glass dome with a metal retaining ring and an internal gimbaled compass card. Standing intact in the center of the navigation bridge, with its compass card glowing with a cool blue-green backlight."
+        }
+      },
+      "associated_environment_id": "t2v_mem_028:environment:0"
+    },
+    {
+      "id": "t2v_mem_028:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "ships_wheel",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "ships_wheel",
+        "category": "prop",
+        "static_features": "A heavy brass-and-oak manual steering wheel with radial spokes and exposed brass rim pins.",
+        "state_description": "Mounted at the helm station, held firmly by Leo.",
+        "state_features": {},
+        "associated_character": "Leo",
+        "associated_environment": "Ocean Freighter Navigation Bridge"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_028/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A heavy brass-and-oak manual steering wheel with radial spokes and exposed brass rim pins. Mounted at the helm station, held firmly by Leo."
+        }
+      },
+      "associated_character_id": "t2v_mem_028:character:2",
+      "associated_environment_id": "t2v_mem_028:environment:0"
+    },
+    {
+      "id": "t2v_mem_028:noteworthy:2",
+      "kind": "noteworthy",
+      "source_identifier": "navigational_dividers",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "navigational_dividers",
+        "category": "prop",
+        "static_features": "A pair of metallic precision drafting dividers designed for measuring distance on nautical charts.",
+        "state_description": "Carried or stowed with Helen's storm parka gear at the navigation chart table.",
+        "state_features": {},
+        "associated_character": "Helen",
+        "associated_environment": "Ocean Freighter Navigation Bridge"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_028/images/noteworthy_02/primary.png",
+          "description": "primary identity reference. A pair of metallic precision drafting dividers designed for measuring distance on nautical charts. Carried or stowed with Helen's storm parka gear at the navigation chart table."
+        }
+      },
+      "associated_character_id": "t2v_mem_028:character:1",
+      "associated_environment_id": "t2v_mem_028:environment:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

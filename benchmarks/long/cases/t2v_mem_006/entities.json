@@ -1,0 +1,85 @@
+{
+  "case_id": "t2v_mem_006",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_006:character:0",
+      "kind": "character",
+      "source_identifier": "Dalia",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Dalia",
+        "is_visible": true,
+        "static_features": "A 29-year-old female with cropped black hair, dark expressive eyes, a sharp nose bridge, and an athletic build.",
+        "state_description": "She wears a brand-new, clean fluorescent orange jumpsuit, lightweight safety goggles resting over her eyes, and a royal blue thick chisel-tip marker tucked behind her right ear.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_006/images/character_00/front.png",
+          "description": "front identity reference. A 29-year-old female with cropped black hair, dark expressive eyes, a sharp nose bridge, and an athletic build. She wears a brand-new, clean fluorescent orange jumpsuit, lightweight safety goggles resting over her eyes, and a royal blue thick chisel-tip marker tucked behind her right ear."
+        },
+        "side": {
+          "path": "cases/t2v_mem_006/images/character_00/side.png",
+          "description": "side identity reference. A 29-year-old female with cropped black hair, dark expressive eyes, a sharp nose bridge, and an athletic build. She wears a brand-new, clean fluorescent orange jumpsuit, lightweight safety goggles resting over her eyes, and a royal blue thick chisel-tip marker tucked behind her right ear."
+        },
+        "back": {
+          "path": "cases/t2v_mem_006/images/character_00/back.png",
+          "description": "back identity reference. A 29-year-old female with cropped black hair, dark expressive eyes, a sharp nose bridge, and an athletic build. She wears a brand-new, clean fluorescent orange jumpsuit, lightweight safety goggles resting over her eyes, and a royal blue thick chisel-tip marker tucked behind her right ear."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_006:environment:0",
+      "kind": "environment",
+      "source_identifier": "geological_trench",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "geological_trench",
+        "location_type": "exterior",
+        "static_features": "A three-meter-deep open excavation trench bounded by upper dirt embankments. The trench walls feature horizontal stratified bands of reddish-brown and ash-grey sedimentary rock, and the trench floor is laid with anti-skid wooden planks.",
+        "state_description": "Diffused daylight under low overcast skies illuminates the trench pit. The wooden floorboards, rock walls, and embankments are initially dry and undisturbed before operational activity begins.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_006/images/environment_00/primary.png",
+          "description": "primary identity reference. A three-meter-deep open excavation trench bounded by upper dirt embankments. The trench walls feature horizontal stratified bands of reddish-brown and ash-grey sedimentary rock, and the trench floor is laid with anti-skid wooden planks. Diffused daylight under low overcast skies illuminates the trench pit. The wooden floorboards, rock walls, and embankments are initially dry and undisturbed before operational activity begins."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_006:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "core_sampler",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "core_sampler",
+        "category": "prop",
+        "static_features": "A 60-centimeter cylindrical stainless steel core sampler featuring crisp millimeter scale markings and a sharp silver diamond-grit cutting head.",
+        "state_description": "Clean, bright, and unblemished, cradled in Dalia's arms with an intact diamond-grit cutting edge and no mud or handwritten annotations.",
+        "state_features": {},
+        "associated_character": "Dalia",
+        "associated_environment": "geological_trench"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_006/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A 60-centimeter cylindrical stainless steel core sampler featuring crisp millimeter scale markings and a sharp silver diamond-grit cutting head. Clean, bright, and unblemished, cradled in Dalia's arms with an intact diamond-grit cutting edge and no mud or handwritten annotations."
+        }
+      },
+      "associated_character_id": "t2v_mem_006:character:0",
+      "associated_environment_id": "t2v_mem_006:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_006:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_006:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

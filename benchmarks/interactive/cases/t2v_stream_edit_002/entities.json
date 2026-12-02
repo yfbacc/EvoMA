@@ -1,0 +1,121 @@
+{
+  "case_id": "t2v_stream_edit_002",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_002:character:0",
+      "kind": "character",
+      "source_identifier": "Mechanic Jo",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Mechanic Jo",
+        "is_visible": true,
+        "static_features": "A focused mechanic with a sturdy, athletic build and a sun-weathered complexion from working in outdoor mountain environments. Strong jawline, short dark hair, and steady brown eyes.",
+        "state_description": "Wears a bright orange industrial hard hat and a full-body yellow-and-black safety harness over a medium-gray reflective work jacket, with dark gray utility trousers and black work boots suitable for cable-car maintenance.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_002/images/character_00/front.png",
+          "description": "front identity reference. A focused mechanic with a sturdy, athletic build and a sun-weathered complexion from working in outdoor mountain environments. Strong jawline, short dark hair, and steady brown eyes. Wears a bright orange industrial hard hat and a full-body yellow-and-black safety harness over a medium-gray reflective work jacket, with dark gray utility trousers and black work boots suitable for cable-car maintenance."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_002/images/character_00/side.png",
+          "description": "side identity reference. A focused mechanic with a sturdy, athletic build and a sun-weathered complexion from working in outdoor mountain environments. Strong jawline, short dark hair, and steady brown eyes. Wears a bright orange industrial hard hat and a full-body yellow-and-black safety harness over a medium-gray reflective work jacket, with dark gray utility trousers and black work boots suitable for cable-car maintenance."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_002/images/character_00/back.png",
+          "description": "back identity reference. A focused mechanic with a sturdy, athletic build and a sun-weathered complexion from working in outdoor mountain environments. Strong jawline, short dark hair, and steady brown eyes. Wears a bright orange industrial hard hat and a full-body yellow-and-black safety harness over a medium-gray reflective work jacket, with dark gray utility trousers and black work boots suitable for cable-car maintenance."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_002:environment:0",
+      "kind": "environment",
+      "source_identifier": "Alpine Cable-Car Repair Platform",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Alpine Cable-Car Repair Platform",
+        "location_type": "exterior",
+        "static_features": "An elevated industrial metal repair platform with sturdy safety railings and heavy cable machinery, positioned high above a quiet mountain valley. A stopped blue cable car is anchored adjacent to the platform along heavy-duty suspended cables.",
+        "state_description": "Clear mountain valley atmosphere under bright natural daylight, with dry platform surfaces.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_002/images/environment_00/primary.png",
+          "description": "primary identity reference. An elevated industrial metal repair platform with sturdy safety railings and heavy cable machinery, positioned high above a quiet mountain valley. A stopped blue cable car is anchored adjacent to the platform along heavy-duty suspended cables. Clear mountain valley atmosphere under bright natural daylight, with dry platform surfaces."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_002:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "red_tool_case",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "red_tool_case",
+        "category": "prop",
+        "static_features": "Red industrial tool case, compact rectangular maintenance box.",
+        "state_description": "Positioned on the cable-car repair platform near Jo.",
+        "state_features": {},
+        "associated_character": "Mechanic Jo",
+        "associated_environment": "Alpine Cable-Car Repair Platform"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_002/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Red industrial tool case, compact rectangular maintenance box. Positioned on the cable-car repair platform near Jo."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_002:character:0",
+      "associated_environment_id": "t2v_stream_edit_002:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_002:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "safety_line",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "safety_line",
+        "category": "prop",
+        "static_features": "Heavy-duty industrial safety line tether with a secure locking carabiner clip.",
+        "state_description": "Clipped to the metal railing of the repair platform beside Jo.",
+        "state_features": {},
+        "associated_character": "Mechanic Jo",
+        "associated_environment": "Alpine Cable-Car Repair Platform"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_002/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Heavy-duty industrial safety line tether with a secure locking carabiner clip. Clipped to the metal railing of the repair platform beside Jo."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_002:character:0",
+      "associated_environment_id": "t2v_stream_edit_002:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_002:noteworthy:0",
+      "predicate": "located_on",
+      "object": "t2v_stream_edit_002:environment:0"
+    },
+    {
+      "subject": "t2v_stream_edit_002:noteworthy:1",
+      "predicate": "clipped_to",
+      "object": "t2v_stream_edit_002:environment:0"
+    },
+    {
+      "subject": "t2v_stream_edit_002:noteworthy:1",
+      "predicate": "used_by",
+      "object": "t2v_stream_edit_002:character:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 is dry and clear. Snow, ice, and the replacement white helmet are interactive changes at shots 3 and 7."
+  ]
+}

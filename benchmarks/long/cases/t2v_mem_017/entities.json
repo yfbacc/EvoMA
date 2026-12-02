@@ -1,0 +1,113 @@
+{
+  "case_id": "t2v_mem_017",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_017:character:0",
+      "kind": "character",
+      "source_identifier": "Vasily",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Vasily",
+        "is_visible": true,
+        "static_features": "A 50-year-old man of sturdy build with subtle purplish frostbite marks on his cheekbones. He has thick white hair and a full, dense white beard lightly dusted with frost.",
+        "state_description": "He wears a pristine heavy shearling ear-flap ushanka hat, a heavy dark green down parka, thick leather gloves, and a broad cowhide tool harness belted around his waist.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_017/images/character_00/front.png",
+          "description": "front identity reference. A 50-year-old man of sturdy build with subtle purplish frostbite marks on his cheekbones. He has thick white hair and a full, dense white beard lightly dusted with frost. He wears a pristine heavy shearling ear-flap ushanka hat, a heavy dark green down parka, thick leather gloves, and a broad cowhide tool harness belted around his waist."
+        },
+        "side": {
+          "path": "cases/t2v_mem_017/images/character_00/side.png",
+          "description": "side identity reference. A 50-year-old man of sturdy build with subtle purplish frostbite marks on his cheekbones. He has thick white hair and a full, dense white beard lightly dusted with frost. He wears a pristine heavy shearling ear-flap ushanka hat, a heavy dark green down parka, thick leather gloves, and a broad cowhide tool harness belted around his waist."
+        },
+        "back": {
+          "path": "cases/t2v_mem_017/images/character_00/back.png",
+          "description": "back identity reference. A 50-year-old man of sturdy build with subtle purplish frostbite marks on his cheekbones. He has thick white hair and a full, dense white beard lightly dusted with frost. He wears a pristine heavy shearling ear-flap ushanka hat, a heavy dark green down parka, thick leather gloves, and a broad cowhide tool harness belted around his waist."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_017:environment:0",
+      "kind": "environment",
+      "source_identifier": "Underground Brine Refrigeration Vault",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Underground Brine Refrigeration Vault",
+        "location_type": "interior",
+        "static_features": "A cavernous underground industrial vault featuring intricate networks of ammonia cooling pipes crisscrossing across the ceiling. The floor is lined with anti-skid wooden duckboards. An exhaust vent is built into the far diagonal corner of the chamber, four emergency beacon fixtures are mounted at the upper corners, and a central ice sculpture turntable rests on the floor.",
+        "state_description": "The chamber is lit by cool white fluorescent lights overhead. The atmosphere is clear and biting cold at minus twenty degrees, with heavy frost encrusting the ceiling pipes and anti-skid wooden duckboards glistening in the cold.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_017/images/environment_00/primary.png",
+          "description": "primary identity reference. A cavernous underground industrial vault featuring intricate networks of ammonia cooling pipes crisscrossing across the ceiling. The floor is lined with anti-skid wooden duckboards. An exhaust vent is built into the far diagonal corner of the chamber, four emergency beacon fixtures are mounted at the upper corners, and a central ice sculpture turntable rests on the floor. The chamber is lit by cool white fluorescent lights overhead. The atmosphere is clear and biting cold at minus twenty degrees, with heavy frost encrusting the ceiling pipes and anti-skid wooden duckboards glistening in the cold."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_017:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "storm_petrel_ice_sculpture",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "storm_petrel_ice_sculpture",
+        "category": "prop",
+        "static_features": "A one-meter-tall crystal-clear ice sculpture depicting a storm petrel with wings fully outspread.",
+        "state_description": "Positioned on a wooden turntable in the cold vault; pristine and immaculate except for a tiny two-centimeter chipped break at the tip of its left wing.",
+        "state_features": {},
+        "associated_character": "Vasily",
+        "associated_environment": "Underground Brine Refrigeration Vault"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_017/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A one-meter-tall crystal-clear ice sculpture depicting a storm petrel with wings fully outspread. Positioned on a wooden turntable in the cold vault; pristine and immaculate except for a tiny two-centimeter chipped break at the tip of its left wing."
+        }
+      },
+      "associated_character_id": "t2v_mem_017:character:0",
+      "associated_environment_id": "t2v_mem_017:environment:0"
+    },
+    {
+      "id": "t2v_mem_017:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "electric_heated_iron",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "electric_heated_iron",
+        "category": "prop",
+        "static_features": "An electric ice-welding smoothing iron with a spatula tip containing a nickel-chromium heating wire element.",
+        "state_description": "Stowed in Vasily's cowhide tool harness, unheated and powered off.",
+        "state_features": {},
+        "associated_character": "Vasily",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_017/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. An electric ice-welding smoothing iron with a spatula tip containing a nickel-chromium heating wire element. Stowed in Vasily's cowhide tool harness, unheated and powered off."
+        }
+      },
+      "associated_character_id": "t2v_mem_017:character:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_017:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_mem_017:environment:0"
+    },
+    {
+      "subject": "t2v_mem_017:noteworthy:1",
+      "predicate": "carried_by",
+      "object": "t2v_mem_017:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes.",
+  "reference_notes": "The powered-off iron close-up defines the tool stowed in the belt harness. Portraits define character identity; script specifies the steel gouges and iron carried in the harness and the one-meter physical sculpture height."
+}

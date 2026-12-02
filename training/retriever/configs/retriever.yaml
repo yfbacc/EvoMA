@@ -1,0 +1,37 @@
+experiment: evoma_retriever_grpo
+base_model: Qwen/Qwen3-VL-8B-Instruct
+upstream_writer_checkpoint: writer/checkpoints/step_50
+dataset: retriever
+actor:
+  initialization: raw_qwen3vl8b_plus_fresh_retriever_lora
+  upstream_adapter_stacking: false
+  lora_rank: 32
+  lora_alpha: 32
+  exclude_visual_modules: true
+grpo:
+  rollout_steps: 25
+  prompt_batch_size: 16
+  rollouts_per_prompt: 8
+  policy_update_epochs: 2
+  learning_rate: 2.0e-5
+  kl_coefficient: 0.01
+  clip_epsilon: 0.2
+  temperature: 1.0
+  top_p: 0.95
+  max_new_tokens: 512
+  dynamic_candidate_groups_total: 256
+  dynamic_candidate_base_prefix: 128
+  dynamic_candidate_overflow: fixed_prefix_then_unique_overflow_before_repeated_sampling
+  curriculum: false
+checkpoint:
+  save_every_rollout_step: true
+  transient_retention: latest_only
+  permanent_steps: [5, 10, 15, 20, 25]
+selection:
+  split: dev
+  eligible_steps: [5, 10, 15, 20, 25]
+  test_used: false
+test:
+  conditions: [raw, dev_best]
+  fixed_seed: 4242
+  rollout_n: 8

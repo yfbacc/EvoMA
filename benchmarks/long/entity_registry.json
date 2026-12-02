@@ -1,0 +1,983 @@
+{
+  "t2v_mem_001:character:0": {
+    "entity_id": "t2v_mem_001:character:0",
+    "stable_id": "t2v_mem_001/C0",
+    "short_id": "C0",
+    "name": "Jorn",
+    "category": "character",
+    "static_description": "A 55-year-old man with short, cropped grey hair, a grizzled beard with salt-and-pepper stubble, and a rugged, weather-worn face.",
+    "initial_appearance": "He wears a dark grey heavy wool overcoat over a pristine, bright yellow reflective vest, dark trousers, and thick rough leather gloves."
+  },
+  "t2v_mem_001:noteworthy:0": {
+    "entity_id": "t2v_mem_001:noteworthy:0",
+    "stable_id": "t2v_mem_001/O0",
+    "short_id": "O0",
+    "name": "track_wrench",
+    "category": "noteworthy",
+    "static_description": "A heavy cast-iron track wrench with a handle designed to fit switch sockets.",
+    "initial_appearance": "Held in Jorn's right hand with its handle coated in pristine, fresh red-and-white spiral striped paint."
+  },
+  "t2v_mem_001:noteworthy:1": {
+    "entity_id": "t2v_mem_001:noteworthy:1",
+    "stable_id": "t2v_mem_001/O1",
+    "short_id": "O1",
+    "name": "switch_signal_lantern",
+    "category": "noteworthy",
+    "static_description": "A track switch signal lantern mounted near the railway turnout mechanism that emits light.",
+    "initial_appearance": "Shines with a steady, deep crimson light."
+  },
+  "t2v_mem_002:character:0": {
+    "entity_id": "t2v_mem_002:character:0",
+    "stable_id": "t2v_mem_002/C0",
+    "short_id": "C0",
+    "name": "Lena",
+    "category": "character",
+    "static_description": "A 32-year-old woman with a slender physique, dark brown hair, dark eyes, a high nose bridge, and a fair complexion.",
+    "initial_appearance": "Her dark brown hair is bound tightly with a bone hairpin. She wears a flip-up monocular loupe over her left eye and thin translucent latex gloves on her hands. She is clad in a pristine, spotless unbleached raw linen apron featuring an intricate deep blue moth insignia embroidered on the chest."
+  },
+  "t2v_mem_002:noteworthy:0": {
+    "entity_id": "t2v_mem_002:noteworthy:0",
+    "stable_id": "t2v_mem_002/O0",
+    "short_id": "O0",
+    "name": "copper_intaglio_plate",
+    "category": "noteworthy",
+    "static_description": "A flat metallic intaglio plate made of mirror-polished rose-gold copper, featuring fine etched clockwork gear sketches on its surface.",
+    "initial_appearance": "Held by Lena in translucent latex gloves, pristine and mirror-polished, reflecting the amber tungsten light."
+  },
+  "t2v_mem_002:noteworthy:1": {
+    "entity_id": "t2v_mem_002:noteworthy:1",
+    "stable_id": "t2v_mem_002/O1",
+    "short_id": "O1",
+    "name": "porcelain_acid_bath",
+    "category": "noteworthy",
+    "static_description": "A white porcelain basin containing liquid chemical etching solution.",
+    "initial_appearance": "Sitting neatly arranged on the pine worktable under the tungsten pendant light."
+  },
+  "t2v_mem_003:character:0": {
+    "entity_id": "t2v_mem_003:character:0",
+    "stable_id": "t2v_mem_003/C0",
+    "short_id": "C0",
+    "name": "Thomas",
+    "category": "character",
+    "static_description": "A 48-year-old man with a sturdy, broad physique, a weathered mature face, a thick greying beard, and balding grey hair.",
+    "initial_appearance": "He is wearing a dark green ribbed beanie pulled over his head and heavy khaki canvas overalls with both metal buckles fastened over a dark top, paired with dark work boots."
+  },
+  "t2v_mem_003:character:1": {
+    "entity_id": "t2v_mem_003:character:1",
+    "stable_id": "t2v_mem_003/C1",
+    "short_id": "C1",
+    "name": "Kai",
+    "category": "character",
+    "static_description": "A 20-year-old man with an athletic, lean frame, smooth facial features, and a youthful posture.",
+    "initial_appearance": "He is wearing a clean, bright red windbreaker jacket, dark trousers, and a black baseball cap worn forward on his head."
+  },
+  "t2v_mem_003:noteworthy:0": {
+    "entity_id": "t2v_mem_003:noteworthy:0",
+    "stable_id": "t2v_mem_003/O0",
+    "short_id": "O0",
+    "name": "hemp_hauling_line",
+    "category": "noteworthy",
+    "static_description": "Thick four-strand white hemp hauling rope.",
+    "initial_appearance": "Dry and untensioned, carried jointly by Thomas and Kai."
+  },
+  "t2v_mem_003:noteworthy:1": {
+    "entity_id": "t2v_mem_003:noteworthy:1",
+    "stable_id": "t2v_mem_003/O1",
+    "short_id": "O1",
+    "name": "brass_gravity_buoy",
+    "category": "noteworthy",
+    "static_description": "Spherical polished brass gravity buoy with an attachment eyelet, mounted along the hauling line.",
+    "initial_appearance": "Undamaged and gleaming with a golden luster beneath the overcast sky, positioned at the center of the hemp hauling line carried by Thomas and Kai."
+  },
+  "t2v_mem_004:character:0": {
+    "entity_id": "t2v_mem_004:character:0",
+    "stable_id": "t2v_mem_004/C0",
+    "short_id": "C0",
+    "name": "Samuel",
+    "category": "character",
+    "static_description": "A 40-year-old man with a solid build, an aquiline nose, a neatly groomed handlebar mustache, dark eyebrows, and a defined jawline.",
+    "initial_appearance": "Dressed in an immaculate, rugged dark green wool trench coat. Heavy leather storm goggles are pushed up, resting securely on his forehead."
+  },
+  "t2v_mem_004:noteworthy:0": {
+    "entity_id": "t2v_mem_004:noteworthy:0",
+    "stable_id": "t2v_mem_004/O0",
+    "short_id": "O0",
+    "name": "portable_anemometer",
+    "category": "noteworthy",
+    "static_description": "A hand-held wind measurement instrument featuring a handle with a circular dial display and three chrome-polished silver hemispherical cups mounted on top.",
+    "initial_appearance": "Held in Samuel's right hand. All three chrome-polished silver cups are intact and spinning smoothly, and the circular dial indicates a light breeze."
+  },
+  "t2v_mem_005:character:0": {
+    "entity_id": "t2v_mem_005:character:0",
+    "stable_id": "t2v_mem_005/C0",
+    "short_id": "C0",
+    "name": "Master Chen",
+    "category": "character",
+    "static_description": "A 62-year-old East Asian man with short cropped white hair, a short white beard, prominent cheekbones, deep-set dark eyes, and a mature, weathered physique.",
+    "initial_appearance": "He is wearing a traditional, unblemished dark grey hemp tunic and thick off-white fireproof cotton mitts on his hands."
+  },
+  "t2v_mem_005:character:1": {
+    "entity_id": "t2v_mem_005:character:1",
+    "stable_id": "t2v_mem_005/C1",
+    "short_id": "C1",
+    "name": "Su",
+    "category": "character",
+    "static_description": "A 26-year-old East Asian woman with dark hair, an oval face, clear dark eyes, smooth skin, and a slender, agile build.",
+    "initial_appearance": "Her dark hair is styled in a tight topknot, and she wears a clean, spotless pure white canvas apron over her working attire."
+  },
+  "t2v_mem_005:noteworthy:0": {
+    "entity_id": "t2v_mem_005:noteworthy:0",
+    "stable_id": "t2v_mem_005/O0",
+    "short_id": "O0",
+    "name": "cast_iron_kiln_fork",
+    "category": "noteworthy",
+    "static_description": "A two-meter long heavy cast-iron dual-prong kiln fork, featuring a polished black metallic finish.",
+    "initial_appearance": "Held by Master Chen outside the sealed door of kiln chamber number three."
+  },
+  "t2v_mem_006:character:0": {
+    "entity_id": "t2v_mem_006:character:0",
+    "stable_id": "t2v_mem_006/C0",
+    "short_id": "C0",
+    "name": "Dalia",
+    "category": "character",
+    "static_description": "A 29-year-old female with cropped black hair, dark expressive eyes, a sharp nose bridge, and an athletic build.",
+    "initial_appearance": "She wears a brand-new, clean fluorescent orange jumpsuit, lightweight safety goggles resting over her eyes, and a royal blue thick chisel-tip marker tucked behind her right ear."
+  },
+  "t2v_mem_006:noteworthy:0": {
+    "entity_id": "t2v_mem_006:noteworthy:0",
+    "stable_id": "t2v_mem_006/O0",
+    "short_id": "O0",
+    "name": "core_sampler",
+    "category": "noteworthy",
+    "static_description": "A 60-centimeter cylindrical stainless steel core sampler featuring crisp millimeter scale markings and a sharp silver diamond-grit cutting head.",
+    "initial_appearance": "Clean, bright, and unblemished, cradled in Dalia's arms with an intact diamond-grit cutting edge and no mud or handwritten annotations."
+  },
+  "t2v_mem_007:character:0": {
+    "entity_id": "t2v_mem_007:character:0",
+    "stable_id": "t2v_mem_007/C0",
+    "short_id": "C0",
+    "name": "Goran",
+    "category": "character",
+    "static_description": "A 38-year-old male master blacksmith with a broad, muscular frame and strong, vascular forearms. He has thick, curly black hair tied back tightly, a rugged square jawline with light dark stubble, and weathered facial features.",
+    "initial_appearance": "He wears a heavy dark brown cowhide apron with a round brass lion-head rivet mounted on the chest, with his left arm entirely bare."
+  },
+  "t2v_mem_007:character:1": {
+    "entity_id": "t2v_mem_007:character:1",
+    "stable_id": "t2v_mem_007/C1",
+    "short_id": "C1",
+    "name": "Mira",
+    "category": "character",
+    "static_description": "A 24-year-old female assistant blacksmith with short flaxen hair cut near the jaw. She has an athletic, lithe build, pale complexion, expressive eyes, and neat facial features.",
+    "initial_appearance": "She wears a clean, dark blue denim work shirt with fully unsoiled cuffs and crisp round black-rimmed safety goggles worn straight over her eyes."
+  },
+  "t2v_mem_007:noteworthy:0": {
+    "entity_id": "t2v_mem_007:noteworthy:0",
+    "stable_id": "t2v_mem_007/O0",
+    "short_id": "O0",
+    "name": "forge_tongs",
+    "category": "noteworthy",
+    "static_description": "A one-meter stainless steel extended forge tong.",
+    "initial_appearance": "Held firmly by Goran, clamping the glowing orange-hot chopper blade."
+  },
+  "t2v_mem_007:noteworthy:1": {
+    "entity_id": "t2v_mem_007:noteworthy:1",
+    "stable_id": "t2v_mem_007/O1",
+    "short_id": "O1",
+    "name": "chopper_blade",
+    "category": "noteworthy",
+    "static_description": "A heavy iron chopper blade.",
+    "initial_appearance": "Freshly hammered and glowing orange-hot, firmly clamped inside the forge tongs."
+  },
+  "t2v_mem_007:noteworthy:2": {
+    "entity_id": "t2v_mem_007:noteworthy:2",
+    "stable_id": "t2v_mem_007/O2",
+    "short_id": "O2",
+    "name": "quenching_trough",
+    "category": "noteworthy",
+    "static_description": "A heavy oak trough filled with oil-water quenching brine.",
+    "initial_appearance": "Located next to the central coal hearth, filled with oil-water quenching liquid ready for quenching."
+  },
+  "t2v_mem_008:character:0": {
+    "entity_id": "t2v_mem_008:character:0",
+    "stable_id": "t2v_mem_008/C0",
+    "short_id": "C0",
+    "name": "Agatha",
+    "category": "character",
+    "static_description": "A 45-year-old woman with a slender build and upright posture. She has silver-streaked dark hair, sharp facial features with high cheekbones, clear light brown eyes, a straight nose bridge, and a calm, precise expression.",
+    "initial_appearance": "Her dark hair is pinned back into a neat, tight bun. She wears a dual-layer brass jeweler's loupe over her right eye. Her clothing consists of a tailored dark grey wool vest over an immaculate, spotless white pleated shirt, accented with a black ribbon tie at the collar."
+  },
+  "t2v_mem_008:noteworthy:0": {
+    "entity_id": "t2v_mem_008:noteworthy:0",
+    "stable_id": "t2v_mem_008/O0",
+    "short_id": "O0",
+    "name": "brass_escapement_wheel",
+    "category": "noteworthy",
+    "static_description": "A 15-centimeter polished brass escapement wheel with golden mirror-like reflections and a tiny synthetic ruby jewel bearing at its center.",
+    "initial_appearance": "Resting motionless inside the portable mahogany calibration cradle held in Agatha's hands."
+  },
+  "t2v_mem_008:noteworthy:1": {
+    "entity_id": "t2v_mem_008:noteworthy:1",
+    "stable_id": "t2v_mem_008/O1",
+    "short_id": "O1",
+    "name": "mahogany_calibration_cradle",
+    "category": "noteworthy",
+    "static_description": "A portable calibration cradle crafted from mahogany, featuring a side locknut and release lever mechanism designed to hold and adjust an escapement wheel.",
+    "initial_appearance": "Held in Agatha's hands in front of her, carrying the motionless brass escapement wheel."
+  },
+  "t2v_mem_009:character:0": {
+    "entity_id": "t2v_mem_009:character:0",
+    "stable_id": "t2v_mem_009/C0",
+    "short_id": "C0",
+    "name": "The Janitor",
+    "category": "character",
+    "static_description": "A male janitor with an exhausted expression and prominent weariness around his face, sporting a very short cyan buzz cut hair and a standard medium build.",
+    "initial_appearance": "Wears a completely dry, slightly faded blue work uniform and bright orange high-top rubber rain boots with thick black soles, standing upright."
+  },
+  "t2v_mem_009:noteworthy:0": {
+    "entity_id": "t2v_mem_009:noteworthy:0",
+    "stable_id": "t2v_mem_009/O0",
+    "short_id": "O0",
+    "name": "long_handled_mop",
+    "category": "noteworthy",
+    "static_description": "A long mop with a straight metal handle and a square sponge head attached at the bottom.",
+    "initial_appearance": "The metal handle is completely straight and intact, and the sponge head at the bottom is extremely pure white, perfectly square, and dry."
+  },
+  "t2v_mem_010:character:0": {
+    "entity_id": "t2v_mem_010:character:0",
+    "stable_id": "t2v_mem_010/C0",
+    "short_id": "C0",
+    "name": "The Archivist",
+    "category": "character",
+    "static_description": "A man with extremely pale, paper-white bloodless skin resembling a corpse, and thick, long snow-white hair.",
+    "initial_appearance": "He wears an extremely wide, ankle-length pure black robe with a smooth dry hem and a spotless ivory-white silk band on each cuff. His thick snow-white braid passes over his anatomical left shoulder and hangs down the front of his chest, consistently in every view."
+  },
+  "t2v_mem_010:noteworthy:0": {
+    "entity_id": "t2v_mem_010:noteworthy:0",
+    "stable_id": "t2v_mem_010/O0",
+    "short_id": "O0",
+    "name": "bone_ledger",
+    "category": "noteworthy",
+    "static_description": "An incredibly heavy ledger with a cover made of a single, pale bone plate and an interior filled with pure black pages.",
+    "initial_appearance": "Tightly shut, with a perfectly smooth, flawless pale bone cover, held in both hands by the archivist."
+  },
+  "t2v_mem_011:character:0": {
+    "entity_id": "t2v_mem_011:character:0",
+    "stable_id": "t2v_mem_011/C0",
+    "short_id": "C0",
+    "name": "Tallest Conservator",
+    "category": "character",
+    "static_description": "A young adult in their early twenties with a tall, slender physique, sharp facial features, short neat brown hair, warm brown eyes, and a fair complexion.",
+    "initial_appearance": "Wears an extremely vibrant, chunky red knit sweater with prominent ribbed textures over dark utility trousers."
+  },
+  "t2v_mem_011:character:1": {
+    "entity_id": "t2v_mem_011:character:1",
+    "stable_id": "t2v_mem_011/C1",
+    "short_id": "C1",
+    "name": "Medium-Height Conservator",
+    "category": "character",
+    "static_description": "A young adult of medium height with a lean athletic frame, rounded face, animated dark eyes, high cheekbones, and short wavy black hair.",
+    "initial_appearance": "Wears a bright green down vest layered over a long-sleeved beige shirt and sturdy work pants."
+  },
+  "t2v_mem_011:character:2": {
+    "entity_id": "t2v_mem_011:character:2",
+    "stable_id": "t2v_mem_011/C2",
+    "short_id": "C2",
+    "name": "Shortest Conservator",
+    "category": "character",
+    "static_description": "A short-statured adult woman in her twenties with a compact adult physique, soft mature facial contours, brown eyes and shoulder-length brown hair.",
+    "initial_appearance": "Wears a very wide long deep-blue wool scarf loosely draped over her shoulders, with both long ends hanging down the FRONT to around her knees. Tan long-sleeved top, fitted brown trousers and brown boots."
+  },
+  "t2v_mem_011:noteworthy:0": {
+    "entity_id": "t2v_mem_011:noteworthy:0",
+    "stable_id": "t2v_mem_011/O0",
+    "short_id": "O0",
+    "name": "yellow_display_kite",
+    "category": "noteworthy",
+    "static_description": "Massively huge, bright yellow display kite with a wooden frame and three long, distinct colored fabric tails (red, green, and blue) attached to the bottom.",
+    "initial_appearance": "Held by the three conservators on the terrace; its three colored fabric tails flutter independently and completely separated in the light breeze."
+  },
+  "t2v_mem_011:noteworthy:1": {
+    "entity_id": "t2v_mem_011:noteworthy:1",
+    "stable_id": "t2v_mem_011/O1",
+    "short_id": "O1",
+    "name": "black_wooden_clock_pointer",
+    "category": "noteworthy",
+    "static_description": "Long, solid black wooden clock pointer featuring a rounded triangular decorative end.",
+    "initial_appearance": "Perfectly intact, resting neatly beside the conservators on the mossy stone steps."
+  },
+  "t2v_mem_012:character:0": {
+    "entity_id": "t2v_mem_012:character:0",
+    "stable_id": "t2v_mem_012/C0",
+    "short_id": "C0",
+    "name": "Medic",
+    "category": "character",
+    "static_description": "A male rescue medic in his early 30s with an athletic and sturdy build, short cropped black hair, dark brown eyes, a strong jawline, and a broad nose bridge.",
+    "initial_appearance": "Wears a bright pure orange waterproof poncho. At the start, the poncho is pristine, completely dry, and clean, with a smooth surface across the shoulders."
+  },
+  "t2v_mem_012:character:1": {
+    "entity_id": "t2v_mem_012:character:1",
+    "stable_id": "t2v_mem_012/C1",
+    "short_id": "C1",
+    "name": "Guide",
+    "category": "character",
+    "static_description": "A male rainforest guide in his late 30s with a lean, muscular physique, weathered tan skin, sharp cheekbones, dark eyes, and short dark hair.",
+    "initial_appearance": "Wears a dark green waterproof poncho. Initially, the poncho is entirely clean and dry, showing a smooth texture over the shoulder area."
+  },
+  "t2v_mem_012:noteworthy:0": {
+    "entity_id": "t2v_mem_012:noteworthy:0",
+    "stable_id": "t2v_mem_012/O0",
+    "short_id": "O0",
+    "name": "yellow_rescue_radio",
+    "category": "noteworthy",
+    "static_description": "Heavy bright yellow plastic shell rescue radio topped with a black rubber antenna and featuring a front digital screen panel.",
+    "initial_appearance": "The radio is clean and intact; its screen emits an extremely bright, clear bright green light, and the black rubber antenna on top is straight."
+  },
+  "t2v_mem_013:character:0": {
+    "entity_id": "t2v_mem_013:character:0",
+    "stable_id": "t2v_mem_013/C0",
+    "short_id": "C0",
+    "name": "The Magician",
+    "category": "character",
+    "static_description": "A tall male magician with a slender, upright posture and refined physical physique. He has a sharp jawline, high nose bridge, fair skin tone, short neatly groomed dark hair, and striking, deep black eyes with an intense and sharp gaze.",
+    "initial_appearance": "He is draped in a massive, pure white stage cape featuring a rich pure black interior lining, with the white exterior hanging straight down cleanly and completely free of wrinkles. On both hands, he wears perfectly fitted, spotless pure black gloves."
+  },
+  "t2v_mem_013:noteworthy:0": {
+    "entity_id": "t2v_mem_013:noteworthy:0",
+    "stable_id": "t2v_mem_013/O0",
+    "short_id": "O0",
+    "name": "tall_glass_hourglass",
+    "category": "noteworthy",
+    "static_description": "An extremely tall glass hourglass with a narrow glass waist, containing highly fine pure black sand and blinding pure gold sand.",
+    "initial_appearance": "The glass waist is intact. Fine black sand falls in a thin steady stream from the upper bulb to a small pile below. Pure gold sand remains motionless at the bottom of the lower bulb; no gold sand flows or floats upward yet."
+  },
+  "t2v_mem_014:character:0": {
+    "entity_id": "t2v_mem_014:character:0",
+    "stable_id": "t2v_mem_014/C0",
+    "short_id": "C0",
+    "name": "Tall Route Keeper",
+    "category": "character",
+    "static_description": "An adult male route keeper with an extremely tall and slender build, noticeably long limbs, a lean frame, and sharp facial features.",
+    "initial_appearance": "Wearing a highly textured grey tweed newsboy cap, a tailored grey vest over a light long-sleeved shirt, and charcoal trousers."
+  },
+  "t2v_mem_014:character:1": {
+    "entity_id": "t2v_mem_014:character:1",
+    "stable_id": "t2v_mem_014/C1",
+    "short_id": "C1",
+    "name": "Round-Faced Route Keeper",
+    "category": "character",
+    "static_description": "An adult route keeper characterized by a distinctly round face, soft facial contours, full cheeks, and a medium, well-proportioned body frame.",
+    "initial_appearance": "Wearing a highly textured grey tweed newsboy cap, a grey vest layered over a light long-sleeved shirt, and charcoal trousers."
+  },
+  "t2v_mem_014:character:2": {
+    "entity_id": "t2v_mem_014:character:2",
+    "stable_id": "t2v_mem_014/C2",
+    "short_id": "C2",
+    "name": "Short Route Keeper",
+    "category": "character",
+    "static_description": "An adult route keeper of distinctly short stature with a compact frame, shorter limbs, and expressive, defined facial features.",
+    "initial_appearance": "Wearing a highly textured grey tweed newsboy cap, a grey vest over a light long-sleeved shirt, and charcoal trousers."
+  },
+  "t2v_mem_014:noteworthy:0": {
+    "entity_id": "t2v_mem_014:noteworthy:0",
+    "stable_id": "t2v_mem_014/O0",
+    "short_id": "O0",
+    "name": "deep_red_leather_ancient_book",
+    "category": "noteworthy",
+    "static_description": "An extremely heavy ancient book bound in deep-red leather with an inlaid, extremely thick square brass label frame on its cover.",
+    "initial_appearance": "Resting on the short keeper's cart, shut tight, with an absolutely blank metal surface inside the brass label frame."
+  },
+  "t2v_mem_014:noteworthy:1": {
+    "entity_id": "t2v_mem_014:noteworthy:1",
+    "stable_id": "t2v_mem_014/O1",
+    "short_id": "O1",
+    "name": "brown_utility_cargo_cords",
+    "category": "noteworthy",
+    "static_description": "Extremely thick brown utility cargo cords made of heavy hemp fibers.",
+    "initial_appearance": "Tied extremely neatly and securely around each cart, with every knot tied neatly."
+  },
+  "t2v_mem_014:noteworthy:2": {
+    "entity_id": "t2v_mem_014:noteworthy:2",
+    "stable_id": "t2v_mem_014/O2",
+    "short_id": "O2",
+    "name": "floating_book_carts",
+    "category": "noteworthy",
+    "static_description": "Small floating book carts designed to carry heavy books and cargo across aerial archive spaces.",
+    "initial_appearance": "Hovering steadily in mid-air above the cloud floor, with each cart being pushed by one of the route keepers."
+  },
+  "t2v_mem_015:character:0": {
+    "entity_id": "t2v_mem_015:character:0",
+    "stable_id": "t2v_mem_015/C0",
+    "short_id": "C0",
+    "name": "White-Masked Tailor",
+    "category": "character",
+    "static_description": "Tall and slender build with a rigid, statue-like posture, featuring refined physical proportions suited for swift, disciplined movements.",
+    "initial_appearance": "Wears a completely smooth, flawless pure white mask obscuring the face, along with an extremely deep navy-blue long coat featuring wide, smooth, and highly reflective silk cuffs."
+  },
+  "t2v_mem_015:character:1": {
+    "entity_id": "t2v_mem_015:character:1",
+    "stable_id": "t2v_mem_015/C1",
+    "short_id": "C1",
+    "name": "Black-Masked Tailor",
+    "category": "character",
+    "static_description": "Tall and slender build with a motionless, statue-like stance, possessing an elegant and sharp physical frame.",
+    "initial_appearance": "Wears a completely smooth, flawless pure black mask covering the face, paired with a contrasting cream-colored long coat featuring wide, smooth, and highly reflective silk cuffs."
+  },
+  "t2v_mem_015:noteworthy:0": {
+    "entity_id": "t2v_mem_015:noteworthy:0",
+    "stable_id": "t2v_mem_015/O0",
+    "short_id": "O0",
+    "name": "spool_of_silk_thread",
+    "category": "noteworthy",
+    "static_description": "An extremely full spool wound with moon-silver silk thread.",
+    "initial_appearance": "Held by the white-masked tailor; the silk thread emits a blinding, cold, pure silver glow."
+  },
+  "t2v_mem_016:character:0": {
+    "entity_id": "t2v_mem_016:character:0",
+    "stable_id": "t2v_mem_016/C0",
+    "short_id": "C0",
+    "name": "Teal-Sash Competitor",
+    "category": "character",
+    "static_description": "A determined male river racer with a strong, broad-shouldered muscular build, tan sun-kissed skin, short dark brown hair, a strong square jawline, and intense dark eyes.",
+    "initial_appearance": "Standing balanced on the narrow wooden ferry, wearing lightweight rowing garments with an extremely vibrant teal wide cloth sash tied very tightly around his waist."
+  },
+  "t2v_mem_016:character:1": {
+    "entity_id": "t2v_mem_016:character:1",
+    "stable_id": "t2v_mem_016/C1",
+    "short_id": "C1",
+    "name": "Red-Sash Competitor",
+    "category": "character",
+    "static_description": "An agile male river racer with a lean, athletic build, light bronze skin, medium dark hair tied neatly in a short half-knot, high cheekbones, and sharp eyes.",
+    "initial_appearance": "Standing balanced on the narrow wooden ferry alongside his partner, dressed in fitted dark festival boatman attire with a highly contrasting blood-red wide cloth sash wrapped around his waist."
+  },
+  "t2v_mem_016:noteworthy:0": {
+    "entity_id": "t2v_mem_016:noteworthy:0",
+    "stable_id": "t2v_mem_016/O0",
+    "short_id": "O0",
+    "name": "square_star_lantern",
+    "category": "noteworthy",
+    "static_description": "Massively huge square paper star lantern designed to hang at the bow of the ferry.",
+    "initial_appearance": "Hanging right at the bow of the ferry; its paper sides are intact, and inside it shines an extremely steady, blinding bright yellow star-shaped light."
+  },
+  "t2v_mem_016:noteworthy:1": {
+    "entity_id": "t2v_mem_016:noteworthy:1",
+    "stable_id": "t2v_mem_016/O1",
+    "short_id": "O1",
+    "name": "small_white_sail",
+    "category": "noteworthy",
+    "static_description": "Very small, pure white sail attached to the ferry's mast, with its edges sewn with dense blue stitching.",
+    "initial_appearance": "Mounted on the ferry's mast, billowing completely smoothly and fully into a perfect arc in the light breeze."
+  },
+  "t2v_mem_017:character:0": {
+    "entity_id": "t2v_mem_017:character:0",
+    "stable_id": "t2v_mem_017/C0",
+    "short_id": "C0",
+    "name": "Vasily",
+    "category": "character",
+    "static_description": "A 50-year-old man of sturdy build with subtle purplish frostbite marks on his cheekbones. He has thick white hair and a full, dense white beard lightly dusted with frost.",
+    "initial_appearance": "He wears a pristine heavy shearling ear-flap ushanka hat, a heavy dark green down parka, thick leather gloves, and a broad cowhide tool harness belted around his waist."
+  },
+  "t2v_mem_017:noteworthy:0": {
+    "entity_id": "t2v_mem_017:noteworthy:0",
+    "stable_id": "t2v_mem_017/O0",
+    "short_id": "O0",
+    "name": "storm_petrel_ice_sculpture",
+    "category": "noteworthy",
+    "static_description": "A one-meter-tall crystal-clear ice sculpture depicting a storm petrel with wings fully outspread.",
+    "initial_appearance": "Positioned on a wooden turntable in the cold vault; pristine and immaculate except for a tiny two-centimeter chipped break at the tip of its left wing."
+  },
+  "t2v_mem_017:noteworthy:1": {
+    "entity_id": "t2v_mem_017:noteworthy:1",
+    "stable_id": "t2v_mem_017/O1",
+    "short_id": "O1",
+    "name": "electric_heated_iron",
+    "category": "noteworthy",
+    "static_description": "An electric ice-welding smoothing iron with a spatula tip containing a nickel-chromium heating wire element.",
+    "initial_appearance": "Stowed in Vasily's cowhide tool harness, unheated and powered off."
+  },
+  "t2v_mem_018:character:0": {
+    "entity_id": "t2v_mem_018:character:0",
+    "stable_id": "t2v_mem_018/C0",
+    "short_id": "C0",
+    "name": "Robert",
+    "category": "character",
+    "static_description": "A 58-year-old man with a sturdy build, weathered complexion, short cropped grey hair, and a prominent grey handlebar mustache.",
+    "initial_appearance": "He is wearing a faded olive canvas field jacket with a shiny brass ranger badge pinned over his left breast."
+  },
+  "t2v_mem_018:character:1": {
+    "entity_id": "t2v_mem_018:character:1",
+    "stable_id": "t2v_mem_018/C1",
+    "short_id": "C1",
+    "name": "Erin",
+    "category": "character",
+    "static_description": "A 24-year-old woman with a slim, athletic build, fair skin, clear facial features, and long blonde hair.",
+    "initial_appearance": "Her blonde hair is tied into a high ponytail. She wears a crisp high-visibility orange-and-black safety vest and a navy-blue printed bandana around her right wrist."
+  },
+  "t2v_mem_018:noteworthy:0": {
+    "entity_id": "t2v_mem_018:noteworthy:0",
+    "stable_id": "t2v_mem_018/O0",
+    "short_id": "O0",
+    "name": "osborne_fire_finder",
+    "category": "noteworthy",
+    "static_description": "A large brass circular azimuth ring with an alidade sight.",
+    "initial_appearance": "Mounted over a clean topographic forest map in the center of the observation cab."
+  },
+  "t2v_mem_018:noteworthy:1": {
+    "entity_id": "t2v_mem_018:noteworthy:1",
+    "stable_id": "t2v_mem_018/O1",
+    "short_id": "O1",
+    "name": "topographic_forest_map",
+    "category": "noteworthy",
+    "static_description": "A detailed topographic map of the surrounding forest area.",
+    "initial_appearance": "Clean and spread flat beneath the Osborne Fire Finder in the center of the observation cab."
+  },
+  "t2v_mem_019:character:0": {
+    "entity_id": "t2v_mem_019:character:0",
+    "stable_id": "t2v_mem_019/C0",
+    "short_id": "C0",
+    "name": "Matthew",
+    "category": "character",
+    "static_description": "A 36-year-old male boiler mechanic with a rugged physique, dark curly hair pomaded back, a firm jawline, and a distinct two-centimeter pale white scar across his right brow.",
+    "initial_appearance": "Dressed in a bone-dry white sleeveless ribbed undershirt and dark grey denim overalls, right bib strap buckled and left strap hanging at his hip. One healed pale two-centimeter scar crosses his right brow; no new burns, wetness or dirt."
+  },
+  "t2v_mem_019:noteworthy:0": {
+    "entity_id": "t2v_mem_019:noteworthy:0",
+    "stable_id": "t2v_mem_019/O0",
+    "short_id": "O0",
+    "name": "boiler_test_hammer",
+    "category": "noteworthy",
+    "static_description": "An 80-centimeter cast-steel boiler test hammer featuring a steel head with a pointed peen and a golden hickory wooden handle.",
+    "initial_appearance": "Held in Matthew's right hand in pristine, intact condition with an unmodified golden wooden handle."
+  },
+  "t2v_mem_020:character:0": {
+    "entity_id": "t2v_mem_020:character:0",
+    "stable_id": "t2v_mem_020/C0",
+    "short_id": "C0",
+    "name": "Professor Davis",
+    "category": "character",
+    "static_description": "A 60-year-old man with short silver hair and a mature, scholarly countenance.",
+    "initial_appearance": "He is wearing thin oval silver-wire reading glasses and a multi-pocket khaki photographer's vest over a pale blue striped shirt."
+  },
+  "t2v_mem_020:character:1": {
+    "entity_id": "t2v_mem_020:character:1",
+    "stable_id": "t2v_mem_020/C1",
+    "short_id": "C1",
+    "name": "Sara",
+    "category": "character",
+    "static_description": "A 27-year-old dark-skinned woman with black hair woven into tight braids pinned behind her head.",
+    "initial_appearance": "She is wearing a dark olive field shirt and pristine white latex examination gloves on her hands."
+  },
+  "t2v_mem_020:noteworthy:0": {
+    "entity_id": "t2v_mem_020:noteworthy:0",
+    "stable_id": "t2v_mem_020/O0",
+    "short_id": "O0",
+    "name": "neolithic_painted_pottery_basin",
+    "category": "noteworthy",
+    "static_description": "Ancient earthenware Neolithic painted pottery basin with elegant red-and-black swirling fish motifs.",
+    "initial_appearance": "Two-thirds reassembled, sitting on the sand-filled tray on the workbench, missing a curved section of its rim."
+  },
+  "t2v_mem_020:noteworthy:1": {
+    "entity_id": "t2v_mem_020:noteworthy:1",
+    "stable_id": "t2v_mem_020/O1",
+    "short_id": "O1",
+    "name": "cold_led_ring_lamp",
+    "category": "noteworthy",
+    "static_description": "Circular shadowless cold-LED ring lamp emitting crisp white light.",
+    "initial_appearance": "Positioned on the heavy pine workbench, turned on and casting bright shadowless illumination over the sand tray and pottery basin."
+  },
+  "t2v_mem_020:noteworthy:2": {
+    "entity_id": "t2v_mem_020:noteworthy:2",
+    "stable_id": "t2v_mem_020/O2",
+    "short_id": "O2",
+    "name": "sand_filled_tray",
+    "category": "noteworthy",
+    "static_description": "Shallow rectangular tray filled with fine stabilizing sand.",
+    "initial_appearance": "Rests flat on the central pine workbench, supporting and cushioning the reassembled pottery basin."
+  },
+  "t2v_mem_021:character:0": {
+    "entity_id": "t2v_mem_021:character:0",
+    "stable_id": "t2v_mem_021/C0",
+    "short_id": "C0",
+    "name": "Hank",
+    "category": "character",
+    "static_description": "A 52-year-old man with a thick grey beard, weathered skin, deep-set eyes, and a broad, sturdy frame.",
+    "initial_appearance": "Wearing a yellow hardhat mounted with a bright LED headlight and a coal-dusted canvas jacket."
+  },
+  "t2v_mem_021:character:1": {
+    "entity_id": "t2v_mem_021:character:1",
+    "stable_id": "t2v_mem_021/C1",
+    "short_id": "C1",
+    "name": "Barry",
+    "category": "character",
+    "static_description": "A 25-year-old muscular man with broad shoulders, intricate tattoos covering both arms, short dark hair, and a strong jawline.",
+    "initial_appearance": "Wearing an intact black sleeveless tank top, ear defenders, safety goggles, and a white cotton sweat rag around his neck."
+  },
+  "t2v_mem_021:character:2": {
+    "entity_id": "t2v_mem_021:character:2",
+    "stable_id": "t2v_mem_021/C2",
+    "short_id": "C2",
+    "name": "Chloe",
+    "category": "character",
+    "static_description": "A 30-year-old woman with closely cropped black hair, sharp features, brown eyes, and an athletic medium build.",
+    "initial_appearance": "Dressed in high-visibility orange-and-black safety overalls with a green-glowing 4-in-1 digital gas monitor mounted on her chest."
+  },
+  "t2v_mem_021:noteworthy:0": {
+    "entity_id": "t2v_mem_021:noteworthy:0",
+    "stable_id": "t2v_mem_021/O0",
+    "short_id": "O0",
+    "name": "vintage_dual_dial_brass_depth_gauge",
+    "category": "noteworthy",
+    "static_description": "A vintage dual-dial brass depth gauge with a clear glass face and an indicator needle.",
+    "initial_appearance": "Hangs on the center pillar of the hoist cage, with an intact glass face and its needle pointing steadily at 500 meters."
+  },
+  "t2v_mem_021:noteworthy:1": {
+    "entity_id": "t2v_mem_021:noteworthy:1",
+    "stable_id": "t2v_mem_021/O1",
+    "short_id": "O1",
+    "name": "mechanical_brake_lever",
+    "category": "noteworthy",
+    "static_description": "A heavy rusty metallic emergency brake lever with a long lever handle.",
+    "initial_appearance": "Mounted inside the hoist cage, gripped by Hank in its initial resting position."
+  },
+  "t2v_mem_022:character:0": {
+    "entity_id": "t2v_mem_022:character:0",
+    "stable_id": "t2v_mem_022/C0",
+    "short_id": "C0",
+    "name": "Marco",
+    "category": "character",
+    "static_description": "A 42-year-old male gaffer with a strong, athletic build, short curly brown hair, a defined jawline, and warm light-toned skin.",
+    "initial_appearance": "He wears a dark grey cotton shirt beneath a heavy dark brown cowhide sleeveless tunic, with clean, tightly woven beige Kevlar heat-resistant sleeves fitted over his forearms. Light beads of sweat cover his face from the furnace heat, but his attire is clean and undamaged."
+  },
+  "t2v_mem_022:noteworthy:0": {
+    "entity_id": "t2v_mem_022:noteworthy:0",
+    "stable_id": "t2v_mem_022/O0",
+    "short_id": "O0",
+    "name": "blowpipe_with_molten_gather",
+    "category": "noteworthy",
+    "static_description": "A 1.5-meter hollow stainless-steel glassblowing blowpipe carrying molten glass at its tip.",
+    "initial_appearance": "Balanced in Marco's hands, tipped with a fist-sized gather of glowing incandescent gold-red molten glass emitting warm light."
+  },
+  "t2v_mem_023:character:0": {
+    "entity_id": "t2v_mem_023:character:0",
+    "stable_id": "t2v_mem_023/C0",
+    "short_id": "C0",
+    "name": "Olaf",
+    "category": "character",
+    "static_description": "46-year-old man with a frost-caked tawny beard, weather-beaten sunburnt skin, and a rugged facial structure.",
+    "initial_appearance": "Dressed in an intact heavy dark blue polar parka with polarized anti-snowblind goggles pulled over his eyes."
+  },
+  "t2v_mem_023:character:1": {
+    "entity_id": "t2v_mem_023:character:1",
+    "stable_id": "t2v_mem_023/C1",
+    "short_id": "C1",
+    "name": "Nora",
+    "category": "character",
+    "static_description": "33-year-old woman with blonde hair, a pale complexion, and sharp facial features.",
+    "initial_appearance": "Blonde hair tucked neatly inside a red-and-grey knit ski hat, wearing a fully fastened bright yellow polar expedition suit and black touchscreen thermal gloves."
+  },
+  "t2v_mem_023:noteworthy:0": {
+    "entity_id": "t2v_mem_023:noteworthy:0",
+    "stable_id": "t2v_mem_023/O0",
+    "short_id": "O0",
+    "name": "ice_core",
+    "category": "noteworthy",
+    "static_description": "One-meter long and ten-centimeter thick cylindrical core made of pure, transparent optical-crystal ancient ice containing trapped minute needle-like prehistoric air bubbles.",
+    "initial_appearance": "Being slowly extracted by the drill head at the vertical drill rig inside the laboratory dome, pristine and unmarked."
+  },
+  "t2v_mem_023:noteworthy:1": {
+    "entity_id": "t2v_mem_023:noteworthy:1",
+    "stable_id": "t2v_mem_023/O1",
+    "short_id": "O1",
+    "name": "v_shaped_measurement_trough",
+    "category": "noteworthy",
+    "static_description": "V-shaped aluminum measurement trough designed to hold cylindrical ice cores horizontally during inspection.",
+    "initial_appearance": "Positioned on the patterned silver anti-slip aluminum floor near the drill rig, empty at the start."
+  },
+  "t2v_mem_024:character:0": {
+    "entity_id": "t2v_mem_024:character:0",
+    "stable_id": "t2v_mem_024/C0",
+    "short_id": "C0",
+    "name": "Simon",
+    "category": "character",
+    "static_description": "A 35-year-old male printer with a medium build, light skin tone, neatly styled dark hair with a clean side part, dark brown eyes, and strong hands.",
+    "initial_appearance": "He wears round tortoiseshell spectacles on his face, a clean white linen shirt with sleeves neatly rolled up to his forearms, a heavy dark-green canvas artisan apron with intact shoulder straps, and pristine white cotton inspection gloves covering both hands."
+  },
+  "t2v_mem_024:noteworthy:0": {
+    "entity_id": "t2v_mem_024:noteworthy:0",
+    "stable_id": "t2v_mem_024/O0",
+    "short_id": "O0",
+    "name": "heidelberg_platen_press",
+    "category": "noteworthy",
+    "static_description": "Heavy 1890s Heidelberg-style platen press constructed from black cast iron, equipped with a massive flywheel, circular ink disc, inking rollers, and platen.",
+    "initial_appearance": "Positioned in the center of the workshop, resting completely motionless with a clean ink disc."
+  },
+  "t2v_mem_024:noteworthy:1": {
+    "entity_id": "t2v_mem_024:noteworthy:1",
+    "stable_id": "t2v_mem_024/O1",
+    "short_id": "O1",
+    "name": "stack_of_handmade_cotton_paper",
+    "category": "noteworthy",
+    "static_description": "A stack of cut, heavy-weight pure white handmade cotton paper.",
+    "initial_appearance": "Cradled by Simon in his gloved hands, completely clean and unprinted."
+  },
+  "t2v_mem_024:noteworthy:2": {
+    "entity_id": "t2v_mem_024:noteworthy:2",
+    "stable_id": "t2v_mem_024/O2",
+    "short_id": "O2",
+    "name": "steel_palette_knife",
+    "category": "noteworthy",
+    "static_description": "A steel palette knife with a flat metal blade.",
+    "initial_appearance": "Tucked inside the bib pocket of Simon's dark-green canvas artisan apron."
+  },
+  "t2v_mem_024:noteworthy:3": {
+    "entity_id": "t2v_mem_024:noteworthy:3",
+    "stable_id": "t2v_mem_024/O3",
+    "short_id": "O3",
+    "name": "jeweler_loupe",
+    "category": "noteworthy",
+    "static_description": "A small, high-precision jeweler's magnification loupe.",
+    "initial_appearance": "Resting inside the bib pocket of Simon's dark-green canvas artisan apron."
+  },
+  "t2v_mem_025:character:0": {
+    "entity_id": "t2v_mem_025:character:0",
+    "stable_id": "t2v_mem_025/C0",
+    "short_id": "C0",
+    "name": "Bruno",
+    "category": "character",
+    "static_description": "A 44-year-old man with a broad, rugged build, a strong square jaw, weathered facial features, and short dark hair with greying temples.",
+    "initial_appearance": "Wears a dark brown leather aviator cap with ear flaps turned up, a heavy double-layered dark brown leather jacket, and a bright yellow high-visibility 5-point full-body harness fitted over his jacket."
+  },
+  "t2v_mem_025:noteworthy:0": {
+    "entity_id": "t2v_mem_025:noteworthy:0",
+    "stable_id": "t2v_mem_025/O0",
+    "short_id": "O0",
+    "name": "chrome_ratchet_wrench",
+    "category": "noteworthy",
+    "static_description": "Heavy-duty chrome-plated cross ratchet wrench.",
+    "initial_appearance": "Held in Bruno's right hand, untarnished, clean, and gleaming."
+  },
+  "t2v_mem_025:noteworthy:1": {
+    "entity_id": "t2v_mem_025:noteworthy:1",
+    "stable_id": "t2v_mem_025/O1",
+    "short_id": "O1",
+    "name": "steel_canteen",
+    "category": "noteworthy",
+    "static_description": "Steel metallic canteen.",
+    "initial_appearance": "Hung on Bruno's bright yellow full-body safety harness."
+  },
+  "t2v_mem_026:character:0": {
+    "entity_id": "t2v_mem_026:character:0",
+    "stable_id": "t2v_mem_026/C0",
+    "short_id": "C0",
+    "name": "Alan",
+    "category": "character",
+    "static_description": "A 49-year-old man with a lean, wiry build, weathered sun-exposed skin, a firm jawline, and cropped grey hair with silver flecks.",
+    "initial_appearance": "He wears a wide-brimmed khaki boonie hat, a clean dark grey quick-dry field shirt, and clean knee-high black rubber muck boots."
+  },
+  "t2v_mem_026:character:1": {
+    "entity_id": "t2v_mem_026:character:1",
+    "stable_id": "t2v_mem_026/C1",
+    "short_id": "C1",
+    "name": "Mia",
+    "category": "character",
+    "static_description": "A 23-year-old young woman with a slender build, fine facial features, smooth skin, and dark hair arranged into twin topknots.",
+    "initial_appearance": "She wears pink-framed polarized sunglasses over her face and a spotless fluorescent pink and navy blue wading suit."
+  },
+  "t2v_mem_026:noteworthy:0": {
+    "entity_id": "t2v_mem_026:noteworthy:0",
+    "stable_id": "t2v_mem_026/O0",
+    "short_id": "O0",
+    "name": "aluminum_sounding_rod",
+    "category": "noteworthy",
+    "static_description": "A two-meter aluminum graduated sounding rod with a silver metallic finish and depth measurement markings.",
+    "initial_appearance": "Held by Alan in the mangrove mudflat with a clean silver finish."
+  },
+  "t2v_mem_026:noteworthy:1": {
+    "entity_id": "t2v_mem_026:noteworthy:1",
+    "stable_id": "t2v_mem_026/O1",
+    "short_id": "O1",
+    "name": "yellow_water_quality_meter",
+    "category": "noteworthy",
+    "static_description": "A yellow portable multi-parameter water quality meter with an LCD display screen and a attached cabled sensor probe.",
+    "initial_appearance": "Carried by Mia with its sensor probe cabled at her side; displaying a steady standby screen."
+  },
+  "t2v_mem_027:character:0": {
+    "entity_id": "t2v_mem_027:character:0",
+    "stable_id": "t2v_mem_027/C0",
+    "short_id": "C0",
+    "name": "Victor",
+    "category": "character",
+    "static_description": "A 38-year-old man with a lean physique, side-parted dark hair, a defined jawline, and dark eyes.",
+    "initial_appearance": "He is wearing a dark grey heavy twill canvas flight suit with matte brass epaulets on the shoulders and a clean, neatly snapped collar. Dark leather storm goggles are fitted snugly over his eyes."
+  },
+  "t2v_mem_027:noteworthy:0": {
+    "entity_id": "t2v_mem_027:noteworthy:0",
+    "stable_id": "t2v_mem_027/O0",
+    "short_id": "O0",
+    "name": "flying_wing_model",
+    "category": "noteworthy",
+    "static_description": "1.2-meter silver-grey flying wing scale model constructed from balsa wood and taut fabric, equipped with an onboard micro-LED on its dorsal spine.",
+    "initial_appearance": "Mounted on the central balance strut with completely intact, smooth silver-grey fabric and no markings or repairs; its onboard micro-LED flashes a white light once per second."
+  },
+  "t2v_mem_028:character:0": {
+    "entity_id": "t2v_mem_028:character:0",
+    "stable_id": "t2v_mem_028/C0",
+    "short_id": "C0",
+    "name": "Captain Coste",
+    "category": "character",
+    "static_description": "A 62-year-old man with a weathered complexion, rugged facial features, and neatly groomed silver hair and a matching silver beard.",
+    "initial_appearance": "He wears an immaculate double-breasted dark navy wool overcoat trimmed with two rows of shining gold anchor buttons, and a structured white-topped captain's cap."
+  },
+  "t2v_mem_028:character:1": {
+    "entity_id": "t2v_mem_028:character:1",
+    "stable_id": "t2v_mem_028/C1",
+    "short_id": "C1",
+    "name": "Helen",
+    "category": "character",
+    "static_description": "A 34-year-old woman with an alert facial expression and short dark hair.",
+    "initial_appearance": "She wears a clean, dry yellow-and-black waterproof storm parka."
+  },
+  "t2v_mem_028:character:2": {
+    "entity_id": "t2v_mem_028:character:2",
+    "stable_id": "t2v_mem_028/C2",
+    "short_id": "C2",
+    "name": "Leo",
+    "category": "character",
+    "static_description": "A 22-year-old man with a burly, muscular physique and broad shoulders.",
+    "initial_appearance": "He wears a heavy grey crewneck wool sweater. His hands and knuckles are uninjured."
+  },
+  "t2v_mem_028:noteworthy:0": {
+    "entity_id": "t2v_mem_028:noteworthy:0",
+    "stable_id": "t2v_mem_028/O0",
+    "short_id": "O0",
+    "name": "magnetic_gyro_binnacle",
+    "category": "noteworthy",
+    "static_description": "A pedestal-mounted brass magnetic gyro binnacle featuring a glass dome with a metal retaining ring and an internal gimbaled compass card.",
+    "initial_appearance": "Standing intact in the center of the navigation bridge, with its compass card glowing with a cool blue-green backlight."
+  },
+  "t2v_mem_028:noteworthy:1": {
+    "entity_id": "t2v_mem_028:noteworthy:1",
+    "stable_id": "t2v_mem_028/O1",
+    "short_id": "O1",
+    "name": "ships_wheel",
+    "category": "noteworthy",
+    "static_description": "A heavy brass-and-oak manual steering wheel with radial spokes and exposed brass rim pins.",
+    "initial_appearance": "Mounted at the helm station, held firmly by Leo."
+  },
+  "t2v_mem_028:noteworthy:2": {
+    "entity_id": "t2v_mem_028:noteworthy:2",
+    "stable_id": "t2v_mem_028/O2",
+    "short_id": "O2",
+    "name": "navigational_dividers",
+    "category": "noteworthy",
+    "static_description": "A pair of metallic precision drafting dividers designed for measuring distance on nautical charts.",
+    "initial_appearance": "Carried or stowed with Helen's storm parka gear at the navigation chart table."
+  },
+  "t2v_mem_029:character:0": {
+    "entity_id": "t2v_mem_029:character:0",
+    "stable_id": "t2v_mem_029/C0",
+    "short_id": "C0",
+    "name": "Elena",
+    "category": "character",
+    "static_description": "A 31-year-old woman with hazel hair styled in a side ponytail and clear eyes behind thin, round metal-wire spectacles. She has a slender build and fair skin.",
+    "initial_appearance": "She wears a spotless pale grass-green ripstop field jacket with a wind hood, dark grey waterproof cargo pants, high-top rubber field boots, and protective dark field gloves. Her side ponytail is neatly tied and her metal-wire glasses are clean and aligned straight on her face."
+  },
+  "t2v_mem_029:noteworthy:0": {
+    "entity_id": "t2v_mem_029:noteworthy:0",
+    "stable_id": "t2v_mem_029/O0",
+    "short_id": "O0",
+    "name": "handheld_peat_carbon_flux_analyzer",
+    "category": "noteworthy",
+    "static_description": "A professional handheld infrared peat carbon flux analyzer equipped with a transparent cylindrical plexiglass chamber at its base, an surrounding LED ring, a side canister bay, and an LCD display screen.",
+    "initial_appearance": "Cradled by Elena. The plexiglass chamber is clear and undamaged, the surrounding LED ring emits a steady warm green calibration glow, and the LCD screen displays baseline readings."
+  },
+  "t2v_mem_030:character:0": {
+    "entity_id": "t2v_mem_030:character:0",
+    "stable_id": "t2v_mem_030/C0",
+    "short_id": "C0",
+    "name": "Karl",
+    "category": "character",
+    "static_description": "A 47-year-old man with a rugged, weathered complexion, dark eyes, and a thick, full beard.",
+    "initial_appearance": "He wears a clean, pristine aluminized silver heavy heat-suit and a protective safety helmet fitted with a reflective gold heat-shield visor covering his face."
+  },
+  "t2v_mem_030:character:1": {
+    "entity_id": "t2v_mem_030:character:1",
+    "stable_id": "t2v_mem_030/C1",
+    "short_id": "C1",
+    "name": "Zoe",
+    "category": "character",
+    "static_description": "A 28-year-old woman with an athletic build, clear skin, and dense dark curly hair.",
+    "initial_appearance": "She wears crisp, unblemished dark blue anti-static industrial overalls and bright yellow foam earplugs inserted into her ears."
+  },
+  "t2v_mem_030:noteworthy:0": {
+    "entity_id": "t2v_mem_030:noteworthy:0",
+    "stable_id": "t2v_mem_030/O0",
+    "short_id": "O0",
+    "name": "infrared_thermal_imager",
+    "category": "noteworthy",
+    "static_description": "Handheld portable thermal imaging device with a durable casing and an integrated LCD display screen.",
+    "initial_appearance": "Held by Karl in the wellhead yard, displaying a controlled temperature reading of 200°C on its LCD screen."
+  },
+  "t2v_mem_030:noteworthy:1": {
+    "entity_id": "t2v_mem_030:noteworthy:1",
+    "stable_id": "t2v_mem_030/O1",
+    "short_id": "O1",
+    "name": "brass_non_sparking_box_wrench",
+    "category": "noteworthy",
+    "static_description": "Heavy brass non-sparking box wrench engineered to fit and turn high-pressure valve spokes.",
+    "initial_appearance": "Sheathed at Zoe's hip as she approaches the main wellhead handwheel."
+  },
+  "t2v_mem_031:character:0": {
+    "entity_id": "t2v_mem_031:character:0",
+    "stable_id": "t2v_mem_031/C0",
+    "short_id": "C0",
+    "name": "Jean",
+    "category": "character",
+    "static_description": "A 56-year-old man with wavy greying hair, subtle laugh lines around his eyes, a well-defined jawline, light skin, and a solid medium build.",
+    "initial_appearance": "Dressed in a deep burgundy twill wool vest layered over an immaculate white cotton shirt with clean white cuffs, wearing a polished brass tastevin suspended around his neck on a thin silver chain."
+  },
+  "t2v_mem_031:character:1": {
+    "entity_id": "t2v_mem_031:character:1",
+    "stable_id": "t2v_mem_031/C1",
+    "short_id": "C1",
+    "name": "Claire",
+    "category": "character",
+    "static_description": "A 29-year-old woman with long chestnut hair, soft facial features, hazel eyes, fair skin, and a slender, poised frame.",
+    "initial_appearance": "Wearing a long, crisp dark grey canvas sommelier apron over her clothing, with her chestnut hair neatly styled in a tight French braid."
+  },
+  "t2v_mem_031:noteworthy:0": {
+    "entity_id": "t2v_mem_031:noteworthy:0",
+    "stable_id": "t2v_mem_031/O0",
+    "short_id": "O0",
+    "name": "oak_tun_1924",
+    "category": "noteworthy",
+    "static_description": "A centennial carved dark oak wine tun engraved with '1924' and grapevine motifs, fitted with a polished brass sampling spigot and a top wooden bung.",
+    "initial_appearance": "Rests on an independent stone plinth, intact and completely dry, with its spigot sealed and top wooden bung inserted."
+  },
+  "t2v_mem_031:noteworthy:1": {
+    "entity_id": "t2v_mem_031:noteworthy:1",
+    "stable_id": "t2v_mem_031/O1",
+    "short_id": "O1",
+    "name": "stainless_steel_wine_thief",
+    "category": "noteworthy",
+    "static_description": "A long, slender stainless-steel wine thief sampling tube.",
+    "initial_appearance": "Held by Claire, clean, dry, and empty."
+  },
+  "t2v_mem_032:character:0": {
+    "entity_id": "t2v_mem_032:character:0",
+    "stable_id": "t2v_mem_032/C0",
+    "short_id": "C0",
+    "name": "Grigory",
+    "category": "character",
+    "static_description": "A 54-year-old boatswain with a powerful, heavy build, greying facial stubble and grey beard, and resolute, bloodshot grey eyes.",
+    "initial_appearance": "Dressed in a bright orange polar heavy-duty immersion survival suit with a high-buoyancy collar and silver reflective bands around the body, wearing a seal-fur ushanka hat with ear flaps tied tightly beneath his chin, heavy leather mittens, a clear face visor, and studded ice boots."
+  },
+  "t2v_mem_032:noteworthy:0": {
+    "entity_id": "t2v_mem_032:noteworthy:0",
+    "stable_id": "t2v_mem_032/O0",
+    "short_id": "O0",
+    "name": "pneumatic_de_icing_hammer",
+    "category": "noteworthy",
+    "static_description": "A 15-kilogram heavy pneumatic de-icing chipping hammer featuring an inlet valve, a black freeze-resistant trailing hose, a removable chisel bit, and a red safety tether.",
+    "initial_appearance": "Carried by Grigory, idle, fitted with an intact flat alloy chisel bit and connected to the black freeze-resistant hose and red safety tether."
+  }
+}

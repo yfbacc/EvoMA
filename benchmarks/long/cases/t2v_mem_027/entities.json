@@ -1,0 +1,79 @@
+{
+  "case_id": "t2v_mem_027",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_027:character:0",
+      "kind": "character",
+      "source_identifier": "Victor",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Victor",
+        "is_visible": true,
+        "static_features": "A 38-year-old man with a lean physique, side-parted dark hair, a defined jawline, and dark eyes.",
+        "state_description": "He is wearing a dark grey heavy twill canvas flight suit with matte brass epaulets on the shoulders and a clean, neatly snapped collar. Dark leather storm goggles are fitted snugly over his eyes.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_027/images/character_00/front.png",
+          "description": "front identity reference. A 38-year-old man with a lean physique, side-parted dark hair, a defined jawline, and dark eyes. He is wearing a dark grey heavy twill canvas flight suit with matte brass epaulets on the shoulders and a clean, neatly snapped collar. Dark leather storm goggles are fitted snugly over his eyes."
+        },
+        "side": {
+          "path": "cases/t2v_mem_027/images/character_00/side.png",
+          "description": "side identity reference. A 38-year-old man with a lean physique, side-parted dark hair, a defined jawline, and dark eyes. He is wearing a dark grey heavy twill canvas flight suit with matte brass epaulets on the shoulders and a clean, neatly snapped collar. Dark leather storm goggles are fitted snugly over his eyes."
+        },
+        "back": {
+          "path": "cases/t2v_mem_027/images/character_00/back.png",
+          "description": "back identity reference. A 38-year-old man with a lean physique, side-parted dark hair, a defined jawline, and dark eyes. He is wearing a dark grey heavy twill canvas flight suit with matte brass epaulets on the shoulders and a clean, neatly snapped collar. Dark leather storm goggles are fitted snugly over his eyes."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_027:environment:0",
+      "kind": "environment",
+      "source_identifier": "vintage_wind_tunnel_test_section",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "vintage_wind_tunnel_test_section",
+        "location_type": "interior",
+        "static_features": "Cylindrical timber test section of a large return-circuit wind tunnel. The chamber features a smooth black anti-static epoxy floor, a four-meter-tall timber flow-straightening louver lattice at one end, a central vertical hollow stainless-steel balance strut (sting), a side glass viewing window with an adjacent safety handrail, control panels with pitch levers, and an emergency stop button. Wall lamps and ceiling lamp fixtures are positioned around the structure.",
+        "state_description": "Illuminated by overhead high-pressure mercury arc lamps casting cold white light throughout the quiet, still chamber. Floor smoke nozzles are inactive, and the air within the test section is completely unmoving.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_027/images/environment_00/primary.png",
+          "description": "primary identity reference. Cylindrical timber test section of a large return-circuit wind tunnel. The chamber features a smooth black anti-static epoxy floor, a four-meter-tall timber flow-straightening louver lattice at one end, a central vertical hollow stainless-steel balance strut (sting), a side glass viewing window with an adjacent safety handrail, control panels with pitch levers, and an emergency stop button. Wall lamps and ceiling lamp fixtures are positioned around the structure. Illuminated by overhead high-pressure mercury arc lamps casting cold white light throughout the quiet, still chamber. Floor smoke nozzles are inactive, and the air within the test section is completely unmoving."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_027:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "flying_wing_model",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "flying_wing_model",
+        "category": "prop",
+        "static_features": "1.2-meter silver-grey flying wing scale model constructed from balsa wood and taut fabric, equipped with an onboard micro-LED on its dorsal spine.",
+        "state_description": "Mounted on the central balance strut with completely intact, smooth silver-grey fabric and no markings or repairs; its onboard micro-LED flashes a white light once per second.",
+        "state_features": {},
+        "associated_character": "Victor",
+        "associated_environment": "vintage_wind_tunnel_test_section"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_027/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. 1.2-meter silver-grey flying wing scale model constructed from balsa wood and taut fabric, equipped with an onboard micro-LED on its dorsal spine. Mounted on the central balance strut with completely intact, smooth silver-grey fabric and no markings or repairs; its onboard micro-LED flashes a white light once per second."
+        }
+      },
+      "associated_character_id": "t2v_mem_027:character:0",
+      "associated_environment_id": "t2v_mem_027:environment:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

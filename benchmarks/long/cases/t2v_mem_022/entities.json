@@ -1,0 +1,84 @@
+{
+  "case_id": "t2v_mem_022",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_022:character:0",
+      "kind": "character",
+      "source_identifier": "Marco",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Marco",
+        "is_visible": true,
+        "static_features": "A 42-year-old male gaffer with a strong, athletic build, short curly brown hair, a defined jawline, and warm light-toned skin.",
+        "state_description": "He wears a dark grey cotton shirt beneath a heavy dark brown cowhide sleeveless tunic, with clean, tightly woven beige Kevlar heat-resistant sleeves fitted over his forearms. Light beads of sweat cover his face from the furnace heat, but his attire is clean and undamaged.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_022/images/character_00/front.png",
+          "description": "front identity reference. A 42-year-old male gaffer with a strong, athletic build, short curly brown hair, a defined jawline, and warm light-toned skin. He wears a dark grey cotton shirt beneath a heavy dark brown cowhide sleeveless tunic, with clean, tightly woven beige Kevlar heat-resistant sleeves fitted over his forearms. Light beads of sweat cover his face from the furnace heat, but his attire is clean and undamaged."
+        },
+        "side": {
+          "path": "cases/t2v_mem_022/images/character_00/side.png",
+          "description": "side identity reference. A 42-year-old male gaffer with a strong, athletic build, short curly brown hair, a defined jawline, and warm light-toned skin. He wears a dark grey cotton shirt beneath a heavy dark brown cowhide sleeveless tunic, with clean, tightly woven beige Kevlar heat-resistant sleeves fitted over his forearms. Light beads of sweat cover his face from the furnace heat, but his attire is clean and undamaged."
+        },
+        "back": {
+          "path": "cases/t2v_mem_022/images/character_00/back.png",
+          "description": "back identity reference. A 42-year-old male gaffer with a strong, athletic build, short curly brown hair, a defined jawline, and warm light-toned skin. He wears a dark grey cotton shirt beneath a heavy dark brown cowhide sleeveless tunic, with clean, tightly woven beige Kevlar heat-resistant sleeves fitted over his forearms. Light beads of sweat cover his face from the furnace heat, but his attire is clean and undamaged."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_022:environment:0",
+      "kind": "environment",
+      "source_identifier": "Glassblowing Studio",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Glassblowing Studio",
+        "location_type": "interior",
+        "static_features": "A traditional glassblowing workshop featuring a circular glory-hole furnace with an open churned mouth, an overhead exhaust hood, a wooden workbench, a mirror-smooth cast-iron marver table, clean water buckets, glassblowing tool stations, cooling racks, and an annealing lehr positioned in the studio.",
+        "state_description": "The interior atmosphere is thick with radiating heat and dry air, illuminated predominantly by the intense, warm golden-red incandescent glow from the furnace, contrasting with the dim surroundings of the workshop.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_022/images/environment_00/primary.png",
+          "description": "primary identity reference. A traditional glassblowing workshop featuring a circular glory-hole furnace with an open churned mouth, an overhead exhaust hood, a wooden workbench, a mirror-smooth cast-iron marver table, clean water buckets, glassblowing tool stations, cooling racks, and an annealing lehr positioned in the studio. The interior atmosphere is thick with radiating heat and dry air, illuminated predominantly by the intense, warm golden-red incandescent glow from the furnace, contrasting with the dim surroundings of the workshop."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_022:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "blowpipe_with_molten_gather",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "blowpipe_with_molten_gather",
+        "category": "prop",
+        "static_features": "A 1.5-meter hollow stainless-steel glassblowing blowpipe carrying molten glass at its tip.",
+        "state_description": "Balanced in Marco's hands, tipped with a fist-sized gather of glowing incandescent gold-red molten glass emitting warm light.",
+        "state_features": {},
+        "associated_character": "Marco",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_022/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A 1.5-meter hollow stainless-steel glassblowing blowpipe carrying molten glass at its tip. Balanced in Marco's hands, tipped with a fist-sized gather of glowing incandescent gold-red molten glass emitting warm light."
+        }
+      },
+      "associated_character_id": "t2v_mem_022:character:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_022:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_022:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

@@ -1,0 +1,136 @@
+{
+  "case_id": "t2v_mem_018",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_018:character:0",
+      "kind": "character",
+      "source_identifier": "Robert",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Robert",
+        "is_visible": true,
+        "static_features": "A 58-year-old man with a sturdy build, weathered complexion, short cropped grey hair, and a prominent grey handlebar mustache.",
+        "state_description": "He is wearing a faded olive canvas field jacket with a shiny brass ranger badge pinned over his left breast.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_018/images/character_00/front.png",
+          "description": "front identity reference. A 58-year-old man with a sturdy build, weathered complexion, short cropped grey hair, and a prominent grey handlebar mustache. He is wearing a faded olive canvas field jacket with a shiny brass ranger badge pinned over his left breast."
+        },
+        "side": {
+          "path": "cases/t2v_mem_018/images/character_00/side.png",
+          "description": "side identity reference. A 58-year-old man with a sturdy build, weathered complexion, short cropped grey hair, and a prominent grey handlebar mustache. He is wearing a faded olive canvas field jacket with a shiny brass ranger badge pinned over his left breast."
+        },
+        "back": {
+          "path": "cases/t2v_mem_018/images/character_00/back.png",
+          "description": "back identity reference. A 58-year-old man with a sturdy build, weathered complexion, short cropped grey hair, and a prominent grey handlebar mustache. He is wearing a faded olive canvas field jacket with a shiny brass ranger badge pinned over his left breast."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_018:character:1",
+      "kind": "character",
+      "source_identifier": "Erin",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Erin",
+        "is_visible": true,
+        "static_features": "A 24-year-old woman with a slim, athletic build, fair skin, clear facial features, and long blonde hair.",
+        "state_description": "Her blonde hair is tied into a high ponytail. She wears a crisp high-visibility orange-and-black safety vest and a navy-blue printed bandana around her right wrist.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_018/images/character_01/front.png",
+          "description": "front identity reference. A 24-year-old woman with a slim, athletic build, fair skin, clear facial features, and long blonde hair. Her blonde hair is tied into a high ponytail. She wears a crisp high-visibility orange-and-black safety vest and a navy-blue printed bandana around her right wrist."
+        },
+        "side": {
+          "path": "cases/t2v_mem_018/images/character_01/side.png",
+          "description": "side identity reference. A 24-year-old woman with a slim, athletic build, fair skin, clear facial features, and long blonde hair. Her blonde hair is tied into a high ponytail. She wears a crisp high-visibility orange-and-black safety vest and a navy-blue printed bandana around her right wrist."
+        },
+        "back": {
+          "path": "cases/t2v_mem_018/images/character_01/back.png",
+          "description": "back identity reference. A 24-year-old woman with a slim, athletic build, fair skin, clear facial features, and long blonde hair. Her blonde hair is tied into a high ponytail. She wears a crisp high-visibility orange-and-black safety vest and a navy-blue printed bandana around her right wrist."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_018:environment:0",
+      "kind": "environment",
+      "source_identifier": "forest_fire_lookout_observation_cab",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "forest_fire_lookout_observation_cab",
+        "location_type": "interior",
+        "static_features": "Octagonal observation cab situated at the top of a 30-meter steel forest fire lookout tower. Features wrap-around panoramic windows with steel framing, a ceiling vent, canvas storm blinds with shock cords, rusted window frame edges, and a central pedestal holding an Osborne Fire Finder (a large brass circular azimuth ring with an alidade sight) mounted over a topographic map table.",
+        "state_description": "Bright morning light under clear blue skies, offering serene and unobstructed high-altitude panoramic views of an endless sea of green coniferous forest through clean glass panes; the central topographic map is clean and unmarked.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_018/images/environment_00/primary.png",
+          "description": "primary identity reference. Octagonal observation cab situated at the top of a 30-meter steel forest fire lookout tower. Features wrap-around panoramic windows with steel framing, a ceiling vent, canvas storm blinds with shock cords, rusted window frame edges, and a central pedestal holding an Osborne Fire Finder (a large brass circular azimuth ring with an alidade sight) mounted over a topographic map table. Bright morning light under clear blue skies, offering serene and unobstructed high-altitude panoramic views of an endless sea of green coniferous forest through clean glass panes; the central topographic map is clean and unmarked."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_018:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "osborne_fire_finder",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "osborne_fire_finder",
+        "category": "prop",
+        "static_features": "A large brass circular azimuth ring with an alidade sight.",
+        "state_description": "Mounted over a clean topographic forest map in the center of the observation cab.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "forest_fire_lookout_observation_cab"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_018/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A large brass circular azimuth ring with an alidade sight. Mounted over a clean topographic forest map in the center of the observation cab."
+        }
+      },
+      "associated_environment_id": "t2v_mem_018:environment:0"
+    },
+    {
+      "id": "t2v_mem_018:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "topographic_forest_map",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "topographic_forest_map",
+        "category": "prop",
+        "static_features": "A detailed topographic map of the surrounding forest area.",
+        "state_description": "Clean and spread flat beneath the Osborne Fire Finder in the center of the observation cab.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "forest_fire_lookout_observation_cab"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_018/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A detailed topographic map of the surrounding forest area. Clean and spread flat beneath the Osborne Fire Finder in the center of the observation cab."
+        }
+      },
+      "associated_environment_id": "t2v_mem_018:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_018:noteworthy:0",
+      "predicate": "mounted_over",
+      "object": "t2v_mem_018:noteworthy:1"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes.",
+  "reference_notes": "The fire finder and map shown in the environment and isolated images are the same single instrument and map, not duplicates."
+}

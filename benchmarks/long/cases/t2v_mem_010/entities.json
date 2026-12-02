@@ -1,0 +1,78 @@
+{
+  "case_id": "t2v_mem_010",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_010:character:0",
+      "kind": "character",
+      "source_identifier": "The Archivist",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "The Archivist",
+        "is_visible": true,
+        "static_features": "A man with extremely pale, paper-white bloodless skin resembling a corpse, and thick, long snow-white hair.",
+        "state_description": "He wears an extremely wide, ankle-length pure black robe with a smooth dry hem and a spotless ivory-white silk band on each cuff. His thick snow-white braid passes over his anatomical left shoulder and hangs down the front of his chest, consistently in every view.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_010/images/character_00/front.png",
+          "description": "front identity reference. A man with extremely pale, paper-white bloodless skin resembling a corpse, and thick, long snow-white hair. He wears an extremely wide, ankle-length pure black robe with a smooth dry hem and a spotless ivory-white silk band on each cuff. His thick snow-white braid passes over his anatomical left shoulder and hangs down the front of his chest, consistently in every view."
+        },
+        "side": {
+          "path": "cases/t2v_mem_010/images/character_00/side.png",
+          "description": "side identity reference. A man with extremely pale, paper-white bloodless skin resembling a corpse, and thick, long snow-white hair. He wears an extremely wide, ankle-length pure black robe with a smooth dry hem and a spotless ivory-white silk band on each cuff. His thick snow-white braid passes over his anatomical left shoulder and hangs down the front of his chest, consistently in every view."
+        },
+        "back": {
+          "path": "cases/t2v_mem_010/images/character_00/back.png",
+          "description": "back identity reference. A man with extremely pale, paper-white bloodless skin resembling a corpse, and thick, long snow-white hair. He wears an extremely wide, ankle-length pure black robe with a smooth dry hem and a spotless ivory-white silk band on each cuff. His thick snow-white braid passes over his anatomical left shoulder and hangs down the front of his chest, consistently in every view."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_010:environment:0",
+      "kind": "environment",
+      "source_identifier": "Bone Bridge over Abyssal Gorge",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Bone Bridge over Abyssal Gorge",
+        "location_type": "exterior",
+        "static_features": "A magnificent yet macabre bridge constructed entirely of massive, pale white skeletal ribs fitted together with evenly spaced bone joints. The rib bridge spans across a vast, deep abyssal gorge, beneath which lies a river channel of pure black water.",
+        "state_description": "Clean and pristine initial condition under an oppressive gothic atmosphere. The pale white rib bridge deck is clean and horizontal, with clear visibility over the black river in the abyss below before any fog arises.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_010/images/environment_00/primary.png",
+          "description": "primary identity reference. A magnificent yet macabre bridge constructed entirely of massive, pale white skeletal ribs fitted together with evenly spaced bone joints. The rib bridge spans across a vast, deep abyssal gorge, beneath which lies a river channel of pure black water. Clean and pristine initial condition under an oppressive gothic atmosphere. The pale white rib bridge deck is clean and horizontal, with clear visibility over the black river in the abyss below before any fog arises."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_010:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "bone_ledger",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "bone_ledger",
+        "category": "prop",
+        "static_features": "An incredibly heavy ledger with a cover made of a single, pale bone plate and an interior filled with pure black pages.",
+        "state_description": "Tightly shut, with a perfectly smooth, flawless pale bone cover, held in both hands by the archivist.",
+        "state_features": {},
+        "associated_character": "The Archivist",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_010/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. An incredibly heavy ledger with a cover made of a single, pale bone plate and an interior filled with pure black pages. Tightly shut, with a perfectly smooth, flawless pale bone cover, held in both hands by the archivist."
+        }
+      },
+      "associated_character_id": "t2v_mem_010:character:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

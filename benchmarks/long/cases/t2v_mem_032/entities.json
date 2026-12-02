@@ -1,0 +1,79 @@
+{
+  "case_id": "t2v_mem_032",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_032:character:0",
+      "kind": "character",
+      "source_identifier": "Grigory",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Grigory",
+        "is_visible": true,
+        "static_features": "A 54-year-old boatswain with a powerful, heavy build, greying facial stubble and grey beard, and resolute, bloodshot grey eyes.",
+        "state_description": "Dressed in a bright orange polar heavy-duty immersion survival suit with a high-buoyancy collar and silver reflective bands around the body, wearing a seal-fur ushanka hat with ear flaps tied tightly beneath his chin, heavy leather mittens, a clear face visor, and studded ice boots.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_032/images/character_00/front.png",
+          "description": "front identity reference. A 54-year-old boatswain with a powerful, heavy build, greying facial stubble and grey beard, and resolute, bloodshot grey eyes. Dressed in a bright orange polar heavy-duty immersion survival suit with a high-buoyancy collar and silver reflective bands around the body, wearing a seal-fur ushanka hat with ear flaps tied tightly beneath his chin, heavy leather mittens, a clear face visor, and studded ice boots."
+        },
+        "side": {
+          "path": "cases/t2v_mem_032/images/character_00/side.png",
+          "description": "side identity reference. A 54-year-old boatswain with a powerful, heavy build, greying facial stubble and grey beard, and resolute, bloodshot grey eyes. Dressed in a bright orange polar heavy-duty immersion survival suit with a high-buoyancy collar and silver reflective bands around the body, wearing a seal-fur ushanka hat with ear flaps tied tightly beneath his chin, heavy leather mittens, a clear face visor, and studded ice boots."
+        },
+        "back": {
+          "path": "cases/t2v_mem_032/images/character_00/back.png",
+          "description": "back identity reference. A 54-year-old boatswain with a powerful, heavy build, greying facial stubble and grey beard, and resolute, bloodshot grey eyes. Dressed in a bright orange polar heavy-duty immersion survival suit with a high-buoyancy collar and silver reflective bands around the body, wearing a seal-fur ushanka hat with ear flaps tied tightly beneath his chin, heavy leather mittens, a clear face visor, and studded ice boots."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_032:environment:0",
+      "kind": "environment",
+      "source_identifier": "Icebreaker Forecastle Deck",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Icebreaker Forecastle Deck",
+        "location_type": "exterior",
+        "static_features": "The open bow forecastle deck of a heavy nuclear icebreaker, bounded by metallic deck railings and fairleads, with a prominent two-meter cast-iron anchor windlass situated in the center, leading forward to a pointed bow stem.",
+        "state_description": "The deck, railings, fairleads, and central windlass are encrusted in a multi-foot shell of pale, glistening sea spray ice. Set against a backdrop of an infinite white sheet of Arctic pack ice beneath a cold twilight sky.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_032/images/environment_00/primary.png",
+          "description": "primary identity reference. The open bow forecastle deck of a heavy nuclear icebreaker, bounded by metallic deck railings and fairleads, with a prominent two-meter cast-iron anchor windlass situated in the center, leading forward to a pointed bow stem. The deck, railings, fairleads, and central windlass are encrusted in a multi-foot shell of pale, glistening sea spray ice. Set against a backdrop of an infinite white sheet of Arctic pack ice beneath a cold twilight sky."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_032:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "pneumatic_de_icing_hammer",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "pneumatic_de_icing_hammer",
+        "category": "prop",
+        "static_features": "A 15-kilogram heavy pneumatic de-icing chipping hammer featuring an inlet valve, a black freeze-resistant trailing hose, a removable chisel bit, and a red safety tether.",
+        "state_description": "Carried by Grigory, idle, fitted with an intact flat alloy chisel bit and connected to the black freeze-resistant hose and red safety tether.",
+        "state_features": {},
+        "associated_character": "Grigory",
+        "associated_environment": "Icebreaker Forecastle Deck"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_032/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A 15-kilogram heavy pneumatic de-icing chipping hammer featuring an inlet valve, a black freeze-resistant trailing hose, a removable chisel bit, and a red safety tether. Carried by Grigory, idle, fitted with an intact flat alloy chisel bit and connected to the black freeze-resistant hose and red safety tether."
+        }
+      },
+      "associated_character_id": "t2v_mem_032:character:0",
+      "associated_environment_id": "t2v_mem_032:environment:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

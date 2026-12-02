@@ -1,0 +1,88 @@
+{
+  "case_id": "t2v_stream_edit_006",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_006:character:0",
+      "kind": "character",
+      "source_identifier": "Ivo",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Ivo",
+        "is_visible": true,
+        "static_features": "A male glass artisan with a sturdy, broad-shouldered physique, short dark brown hair, weathered skin, a defined jawline, and focused hazel eyes.",
+        "state_description": "Dressed in a dark durable work shirt, heavy-duty work trousers, a dark charcoal-black heat-resistant leather glassblower's apron, and thick gray leather gloves on his hands.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_006/images/character_00/front.png",
+          "description": "front identity reference. A male glass artisan with a sturdy, broad-shouldered physique, short dark brown hair, weathered skin, a defined jawline, and focused hazel eyes. Dressed in a dark durable work shirt, heavy-duty work trousers, a dark charcoal-black heat-resistant leather glassblower's apron, and thick gray leather gloves on his hands."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_006/images/character_00/side.png",
+          "description": "side identity reference. A male glass artisan with a sturdy, broad-shouldered physique, short dark brown hair, weathered skin, a defined jawline, and focused hazel eyes. Dressed in a dark durable work shirt, heavy-duty work trousers, a dark charcoal-black heat-resistant leather glassblower's apron, and thick gray leather gloves on his hands."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_006/images/character_00/back.png",
+          "description": "back identity reference. A male glass artisan with a sturdy, broad-shouldered physique, short dark brown hair, weathered skin, a defined jawline, and focused hazel eyes. Dressed in a dark durable work shirt, heavy-duty work trousers, a dark charcoal-black heat-resistant leather glassblower's apron, and thick gray leather gloves on his hands."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_006:environment:0",
+      "kind": "environment",
+      "source_identifier": "Glassblowing Workshop",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Glassblowing Workshop",
+        "location_type": "interior",
+        "static_features": "A compact glassblowing workshop centered around a primary heating furnace, equipped with a nearby workstation bench for glass manipulation.",
+        "state_description": "The interior is warmly illuminated by a rich orange-red glow emanating from the central furnace, with visible heat shimmer distorting the surrounding air. The workbench surface is clear without any molds present.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_006/images/environment_00/primary.png",
+          "description": "primary identity reference. A compact glassblowing workshop centered around a primary heating furnace, equipped with a nearby workstation bench for glass manipulation. The interior is warmly illuminated by a rich orange-red glow emanating from the central furnace, with visible heat shimmer distorting the surrounding air. The workbench surface is clear without any molds present."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_006:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "long_blowpipe_with_amber_gather",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "long_blowpipe_with_amber_gather",
+        "category": "prop",
+        "static_features": "A long metal glassblowing blowpipe.",
+        "state_description": "Held and rotated by Ivo beside the furnace, carrying a glowing amber gather of molten glass on its end.",
+        "state_features": {},
+        "associated_character": "Ivo",
+        "associated_environment": "Glassblowing Workshop"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_006/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A long metal glassblowing blowpipe. Held and rotated by Ivo beside the furnace, carrying a glowing amber gather of molten glass on its end."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_006:character:0",
+      "associated_environment_id": "t2v_stream_edit_006:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_006:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_stream_edit_006:character:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 contains gray gloves, no brass mold, and orange-red furnace light. The glove, mold, and lighting edits begin at shots 2, 5, and 8."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "case_id": "t2v_stream_edit_018",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_018:character:0",
+      "kind": "character",
+      "source_identifier": "Blacksmith Leora",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Blacksmith Leora",
+        "is_visible": true,
+        "static_features": "An athletic, muscular woman with a defined jawline, focused dark eyes, and deep copper-red hair tied tightly back.",
+        "state_description": "Wearing a dark brown leather smithing apron over a coarse linen shirt, durable work trousers, boots, and fitted dark-brown protective leather gloves.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_018/images/character_00/front.png",
+          "description": "front identity reference. An athletic, muscular woman with a defined jawline, focused dark eyes, and deep copper-red hair tied tightly back. Wearing a dark brown leather smithing apron over a coarse linen shirt, durable work trousers, boots, and fitted dark-brown protective leather gloves."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_018/images/character_00/side.png",
+          "description": "side identity reference. An athletic, muscular woman with a defined jawline, focused dark eyes, and deep copper-red hair tied tightly back. Wearing a dark brown leather smithing apron over a coarse linen shirt, durable work trousers, boots, and fitted dark-brown protective leather gloves."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_018/images/character_00/back.png",
+          "description": "back identity reference. An athletic, muscular woman with a defined jawline, focused dark eyes, and deep copper-red hair tied tightly back. Wearing a dark brown leather smithing apron over a coarse linen shirt, durable work trousers, boots, and fitted dark-brown protective leather gloves."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_018:environment:0",
+      "kind": "environment",
+      "source_identifier": "Stone Palace Courtyard",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Stone Palace Courtyard",
+        "location_type": "exterior",
+        "static_features": "An open stone palace courtyard featuring rustic stone arches, weathered masonry walls, stone pavement flooring, an open charcoal blacksmith forge, and a fixed anvil station.",
+        "state_description": "Bathed in bright, clear noon sunlight that fills the dry courtyard with crisp overhead lighting.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_018/images/environment_00/primary.png",
+          "description": "primary identity reference. An open stone palace courtyard featuring rustic stone arches, weathered masonry walls, stone pavement flooring, an open charcoal blacksmith forge, and a fixed anvil station. Bathed in bright, clear noon sunlight that fills the dry courtyard with crisp overhead lighting."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_018:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "unfinished_breastplate",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "unfinished_breastplate",
+        "category": "prop",
+        "static_features": "An unfinished metal armor breastplate.",
+        "state_description": "The rim of the breastplate is being heated by Leora in the open charcoal forge.",
+        "state_features": {},
+        "associated_character": "Blacksmith Leora",
+        "associated_environment": "Stone Palace Courtyard"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_018/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. An unfinished metal armor breastplate. The rim of the breastplate is being heated by Leora in the open charcoal forge."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_018:character:0",
+      "associated_environment_id": "t2v_stream_edit_018:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_018:noteworthy:0",
+      "predicate": "worked_on_by",
+      "object": "t2v_stream_edit_018:character:0"
+    },
+    {
+      "subject": "t2v_stream_edit_018:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_018:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 retains Leora's brown apron, has no shield, and uses dry clear-noon weather. Apron, shield, rain, and ash-sky edits begin at shots 2, 4, 6, and 8."
+  ]
+}

@@ -1,0 +1,112 @@
+input:
+  t2v_memory_benchmark:
+    # Stream the storyboard one shot at a time for Interactive. Long uses the complete script.
+    interactive_generation: true
+    # Deliver each scripted edit at its configured shot boundary.
+    enable_interactive_edits: true
+
+# Pipeline working directory when constructing the pipeline from YAML. The CLI
+# chooses an output directory for each benchmark case. Override with --output-dir.
+working_dir: outputs/interactive
+
+video_prompt_options:
+  # Interactive only. true prepends all active edits to the raw video prompt.
+  # false sends the motion description without that extra block. Both settings
+  # keep edits available for shot planning, reference selection and first frames.
+  repeat_interactive_edits_in_video_prompt: true
+
+# Global planner. Use the model name, /v1 endpoint and credential exported from .env.
+# model_provider selects the client protocol. Temperature 0 is the paper setting.
+chat_model:
+  init_args:
+    model_provider: openai
+    model: ${EVOMA_PLANNER_MODEL}
+    base_url: ${EVOMA_PLANNER_URL}
+    api_key: ${EVOMA_PLANNER_KEY}
+    temperature: 0
+  # Rate limits for chat model API calls
+  # Set to null to disable rate limiting for this service
+  max_requests_per_minute: 20
+
+# WaveSpeed GPT Image 2.5. class_path selects the client; variant selects the Flare endpoint.
+# resolution and quality control the generated keyframe.
+image_generator:
+  class_path: tools.ImageGeneratorGptImage25WavespeedAPI
+  init_args:
+    api_key: ${WAVESPEED_API_KEY}
+    variant: flare
+    resolution: 1k
+    quality: medium
+  # Rate limits for image generation API calls
+  # Set to null to disable rate limiting for this service
+  max_requests_per_minute: 5
+
+# WaveSpeed-hosted Wan 2.1; 480p benchmark setting.
+video_generator:
+  class_path: tools.VideoGeneratorWan21WavespeedAPI
+  init_args:
+    api_key: ${WAVESPEED_API_KEY}
+    duration: 5
+    resolution: 480p
+    aspect_ratio: "16:9"
+    # Denoising steps for Wan inference.
+    num_inference_steps: 30
+    # Classifier-free guidance strength for the video prompt.
+    guidance_scale: 5.0
+    # Shift the flow-matching timestep schedule.
+    flow_shift: 3.0
+    # -1 asks the service to select a seed.
+    seed: -1
+
+# Memory updates and reference retrieval between generated shots.
+agentic_memory:
+  # true reuses the global chat_model for all runtime memory calls and ignores
+  # the optional agentic_memory.chat_model block. false initializes the
+  # separately configured memory-only model when that block is present.
+  use_global_chat_model: true
+
+  # The generation planner uses the global chat_model above. The Qwen3-VL-8B
+  # endpoints below take precedence over use_global_chat_model for their memory roles.
+  writer_chat_model:
+    init_args:
+      model_provider: openai
+      model: ${EVOMA_WRITER_MODEL}
+      base_url: ${EVOMA_WRITER_URL}
+      api_key: ${EVOMA_WRITER_KEY}
+      temperature: 0
+
+  # Verifier endpoint. The base policy also uses this model for writing and retrieval.
+  verifier_chat_model:
+    init_args:
+      model_provider: openai
+      model: ${EVOMA_VERIFIER_MODEL}
+      base_url: ${EVOMA_VERIFIER_URL}
+      api_key: ${EVOMA_VERIFIER_KEY}
+      temperature: 0
+
+  # Retriever endpoint for selecting memory states. GRPO uses the independent step-25 adapter.
+  retriever_chat_model:
+    init_args:
+      model_provider: openai
+      model: ${EVOMA_RETRIEVER_MODEL}
+      base_url: ${EVOMA_RETRIEVER_URL}
+      api_key: ${EVOMA_RETRIEVER_KEY}
+      temperature: 0
+
+  # Save writer, verifier, and retriever records under shots/<shot_idx>/training_data.
+  # Each verifier call records its request and response. execution_outcomes.json
+  # records verdicts and which actions were applied or rejected.
+  # Save memory bank snapshots before each stage. For the writer, raw_response
+  # holds the model's three slots and response holds canonical slots and flattened writes.
+  # Set false to turn off training-data capture. Memory verification still runs.
+  save_training_data: true
+
+  # false keeps state memory text-only: handlers write state_description and
+  # leave state_features empty.
+  # true also tracks structured visual features on character ADD/UPDATE.
+  # Environment and noteworthy states always use text descriptions.
+  enable_structured_state_features:
+    enabled: false
+    # Considered only when enabled=true. true preserves the current full
+    # dictionary tracking flow; false uses dynamic character feature fields.
+    enable_full_dictionary_tracking: false

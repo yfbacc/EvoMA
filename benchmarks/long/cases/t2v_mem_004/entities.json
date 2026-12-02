@@ -1,0 +1,84 @@
+{
+  "case_id": "t2v_mem_004",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_004:character:0",
+      "kind": "character",
+      "source_identifier": "Samuel",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Samuel",
+        "is_visible": true,
+        "static_features": "A 40-year-old man with a solid build, an aquiline nose, a neatly groomed handlebar mustache, dark eyebrows, and a defined jawline.",
+        "state_description": "Dressed in an immaculate, rugged dark green wool trench coat. Heavy leather storm goggles are pushed up, resting securely on his forehead.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_004/images/character_00/front.png",
+          "description": "front identity reference. A 40-year-old man with a solid build, an aquiline nose, a neatly groomed handlebar mustache, dark eyebrows, and a defined jawline. Dressed in an immaculate, rugged dark green wool trench coat. Heavy leather storm goggles are pushed up, resting securely on his forehead."
+        },
+        "side": {
+          "path": "cases/t2v_mem_004/images/character_00/side.png",
+          "description": "side identity reference. A 40-year-old man with a solid build, an aquiline nose, a neatly groomed handlebar mustache, dark eyebrows, and a defined jawline. Dressed in an immaculate, rugged dark green wool trench coat. Heavy leather storm goggles are pushed up, resting securely on his forehead."
+        },
+        "back": {
+          "path": "cases/t2v_mem_004/images/character_00/back.png",
+          "description": "back identity reference. A 40-year-old man with a solid build, an aquiline nose, a neatly groomed handlebar mustache, dark eyebrows, and a defined jawline. Dressed in an immaculate, rugged dark green wool trench coat. Heavy leather storm goggles are pushed up, resting securely on his forehead."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_004:environment:0",
+      "kind": "environment",
+      "source_identifier": "cliff_observation_terrace",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "cliff_observation_terrace",
+        "location_type": "exterior",
+        "static_features": "An exposed granite observation terrace perched atop a sheer 100-meter ocean cliff. The platform is bounded by stout cast-iron railings with iron spurs and features a heavy terrace pillar, overlooking the open ocean below.",
+        "state_description": "Overcast weather under cool, dim daylight with a wide view of a churning grey sea on the horizon and a gentle breeze.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_004/images/environment_00/primary.png",
+          "description": "primary identity reference. An exposed granite observation terrace perched atop a sheer 100-meter ocean cliff. The platform is bounded by stout cast-iron railings with iron spurs and features a heavy terrace pillar, overlooking the open ocean below. Overcast weather under cool, dim daylight with a wide view of a churning grey sea on the horizon and a gentle breeze."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_004:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "portable_anemometer",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "portable_anemometer",
+        "category": "prop",
+        "static_features": "A hand-held wind measurement instrument featuring a handle with a circular dial display and three chrome-polished silver hemispherical cups mounted on top.",
+        "state_description": "Held in Samuel's right hand. All three chrome-polished silver cups are intact and spinning smoothly, and the circular dial indicates a light breeze.",
+        "state_features": {},
+        "associated_character": "Samuel",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_004/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A hand-held wind measurement instrument featuring a handle with a circular dial display and three chrome-polished silver hemispherical cups mounted on top. Held in Samuel's right hand. All three chrome-polished silver cups are intact and spinning smoothly, and the circular dial indicates a light breeze."
+        }
+      },
+      "associated_character_id": "t2v_mem_004:character:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_004:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_004:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

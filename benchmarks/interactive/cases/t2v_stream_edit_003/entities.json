@@ -1,0 +1,195 @@
+{
+  "case_id": "t2v_stream_edit_003",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_003:character:0",
+      "kind": "character",
+      "source_identifier": "Lena",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Lena",
+        "is_visible": true,
+        "static_features": "A woman in her late 20s with a slender build, fair skin, warm brown eyes, a high nose bridge, and straight shoulder-length dark brown hair.",
+        "state_description": "Wearing a fitted dark charcoal wool trench coat over a high-neck cream sweater, dark fitted trousers, and black rain-resistant leather boots. Her hair is loosely gathered back with a few damp strands framing her face.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_003/images/character_00/front.png",
+          "description": "front identity reference. A woman in her late 20s with a slender build, fair skin, warm brown eyes, a high nose bridge, and straight shoulder-length dark brown hair. Wearing a fitted dark charcoal wool trench coat over a high-neck cream sweater, dark fitted trousers, and black rain-resistant leather boots. Her hair is loosely gathered back with a few damp strands framing her face."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_003/images/character_00/side.png",
+          "description": "side identity reference. A woman in her late 20s with a slender build, fair skin, warm brown eyes, a high nose bridge, and straight shoulder-length dark brown hair. Wearing a fitted dark charcoal wool trench coat over a high-neck cream sweater, dark fitted trousers, and black rain-resistant leather boots. Her hair is loosely gathered back with a few damp strands framing her face."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_003/images/character_00/back.png",
+          "description": "back identity reference. A woman in her late 20s with a slender build, fair skin, warm brown eyes, a high nose bridge, and straight shoulder-length dark brown hair. Wearing a fitted dark charcoal wool trench coat over a high-neck cream sweater, dark fitted trousers, and black rain-resistant leather boots. Her hair is loosely gathered back with a few damp strands framing her face."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_003:character:1",
+      "kind": "character",
+      "source_identifier": "Tomas",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Tomas",
+        "is_visible": true,
+        "static_features": "A man in his early 30s with a tall and broad-shouldered build, light olive skin, a defined jawline, short trimmed beard, and curly dark brown hair.",
+        "state_description": "Dressed in a heavy navy blue pea coat, a dark grey crewneck sweater, thick charcoal trousers, and sturdy brown waterproof boots. His curly hair is slightly glistening with fine mist.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_003/images/character_01/front.png",
+          "description": "front identity reference. A man in his early 30s with a tall and broad-shouldered build, light olive skin, a defined jawline, short trimmed beard, and curly dark brown hair. Dressed in a heavy navy blue pea coat, a dark grey crewneck sweater, thick charcoal trousers, and sturdy brown waterproof boots. His curly hair is slightly glistening with fine mist."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_003/images/character_01/side.png",
+          "description": "side identity reference. A man in his early 30s with a tall and broad-shouldered build, light olive skin, a defined jawline, short trimmed beard, and curly dark brown hair. Dressed in a heavy navy blue pea coat, a dark grey crewneck sweater, thick charcoal trousers, and sturdy brown waterproof boots. His curly hair is slightly glistening with fine mist."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_003/images/character_01/back.png",
+          "description": "back identity reference. A man in his early 30s with a tall and broad-shouldered build, light olive skin, a defined jawline, short trimmed beard, and curly dark brown hair. Dressed in a heavy navy blue pea coat, a dark grey crewneck sweater, thick charcoal trousers, and sturdy brown waterproof boots. His curly hair is slightly glistening with fine mist."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_003:environment:0",
+      "kind": "environment",
+      "source_identifier": "City Plaza Arcade",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "City Plaza Arcade",
+        "location_type": "mixed",
+        "static_features": "A classical city plaza bounded by a stone arcade with heavy stone arches, structural pillars, and paved stonework flooring. The open arcade overlooks a wide urban plaza with road and city building facades in the background.",
+        "state_description": "Rain-polished wet stone pavement reflects cool, overcast daylight. Yellow taxis move along the adjoining background street while umbrella-carrying pedestrians cross the distant plaza; the arcade foreground remains open for the performers.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_003/images/environment_00/primary.png",
+          "description": "primary identity reference. A classical city plaza bounded by a stone arcade with heavy stone arches, structural pillars, and paved stonework flooring. The open arcade overlooks a wide urban plaza with road and city building facades in the background. Rain-polished wet stone pavement reflects cool, overcast daylight. Yellow taxis move along the adjoining background street while umbrella-carrying pedestrians cross the distant plaza; the arcade foreground remains open for the performers."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_003:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "open_violin_case",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "open_violin_case",
+        "category": "prop",
+        "static_features": "A rectangular black violin case.",
+        "state_description": "Lying open on the wet pavement beneath the stone arcade to collect coins.",
+        "state_features": {},
+        "associated_character": "Lena",
+        "associated_environment": "City Plaza Arcade"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_003/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A rectangular black violin case. Lying open on the wet pavement beneath the stone arcade to collect coins."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_003:character:0",
+      "associated_environment_id": "t2v_stream_edit_003:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_003:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "coins",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "coins",
+        "category": "prop",
+        "static_features": "Metal coins of various sizes.",
+        "state_description": "Resting inside the open black violin case.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_003/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Metal coins of various sizes. Resting inside the open black violin case."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_003:noteworthy:2",
+      "kind": "noteworthy",
+      "source_identifier": "lena_violin",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "lena_violin",
+        "category": "prop",
+        "static_features": "A wooden acoustic violin with its bow.",
+        "state_description": "Held and played by Lena beneath the stone arcade.",
+        "state_features": {},
+        "associated_character": "Lena",
+        "associated_environment": "City Plaza Arcade"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_003/images/noteworthy_02/primary.png",
+          "description": "primary identity reference. A wooden acoustic violin with its bow. Held and played by Lena beneath the stone arcade."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_003:character:0",
+      "associated_environment_id": "t2v_stream_edit_003:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_003:noteworthy:3",
+      "kind": "noteworthy",
+      "source_identifier": "tomas_cello",
+      "initial_state": {
+        "idx": 3,
+        "identifier_in_scene": "tomas_cello",
+        "category": "prop",
+        "static_features": "A large wooden acoustic cello with its bow.",
+        "state_description": "Positioned upright and played by Tomas beneath the stone arcade.",
+        "state_features": {},
+        "associated_character": "Tomas",
+        "associated_environment": "City Plaza Arcade"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_003/images/noteworthy_03/primary.png",
+          "description": "primary identity reference. A large wooden acoustic cello with its bow. Positioned upright and played by Tomas beneath the stone arcade."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_003:character:1",
+      "associated_environment_id": "t2v_stream_edit_003:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_003:noteworthy:0",
+      "predicate": "contains",
+      "object": "t2v_stream_edit_003:noteworthy:1"
+    },
+    {
+      "subject": "t2v_stream_edit_003:noteworthy:2",
+      "predicate": "held_by",
+      "object": "t2v_stream_edit_003:character:0"
+    },
+    {
+      "subject": "t2v_stream_edit_003:noteworthy:3",
+      "predicate": "held_by",
+      "object": "t2v_stream_edit_003:character:1"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "Taxis and pedestrians are part of the initial state and are removed only by the interactive edit before shot 7.",
+    "The isolated instrument and case references define identities and do not add duplicate instances."
+  ]
+}

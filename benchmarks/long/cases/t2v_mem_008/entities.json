@@ -1,0 +1,114 @@
+{
+  "case_id": "t2v_mem_008",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_008:character:0",
+      "kind": "character",
+      "source_identifier": "Agatha",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Agatha",
+        "is_visible": true,
+        "static_features": "A 45-year-old woman with a slender build and upright posture. She has silver-streaked dark hair, sharp facial features with high cheekbones, clear light brown eyes, a straight nose bridge, and a calm, precise expression.",
+        "state_description": "Her dark hair is pinned back into a neat, tight bun. She wears a dual-layer brass jeweler's loupe over her right eye. Her clothing consists of a tailored dark grey wool vest over an immaculate, spotless white pleated shirt, accented with a black ribbon tie at the collar.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_008/images/character_00/front.png",
+          "description": "front identity reference. A 45-year-old woman with a slender build and upright posture. She has silver-streaked dark hair, sharp facial features with high cheekbones, clear light brown eyes, a straight nose bridge, and a calm, precise expression. Her dark hair is pinned back into a neat, tight bun. She wears a dual-layer brass jeweler's loupe over her right eye. Her clothing consists of a tailored dark grey wool vest over an immaculate, spotless white pleated shirt, accented with a black ribbon tie at the collar."
+        },
+        "side": {
+          "path": "cases/t2v_mem_008/images/character_00/side.png",
+          "description": "side identity reference. A 45-year-old woman with a slender build and upright posture. She has silver-streaked dark hair, sharp facial features with high cheekbones, clear light brown eyes, a straight nose bridge, and a calm, precise expression. Her dark hair is pinned back into a neat, tight bun. She wears a dual-layer brass jeweler's loupe over her right eye. Her clothing consists of a tailored dark grey wool vest over an immaculate, spotless white pleated shirt, accented with a black ribbon tie at the collar."
+        },
+        "back": {
+          "path": "cases/t2v_mem_008/images/character_00/back.png",
+          "description": "back identity reference. A 45-year-old woman with a slender build and upright posture. She has silver-streaked dark hair, sharp facial features with high cheekbones, clear light brown eyes, a straight nose bridge, and a calm, precise expression. Her dark hair is pinned back into a neat, tight bun. She wears a dual-layer brass jeweler's loupe over her right eye. Her clothing consists of a tailored dark grey wool vest over an immaculate, spotless white pleated shirt, accented with a black ribbon tie at the collar."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_008:environment:0",
+      "kind": "environment",
+      "source_identifier": "Clock Tower Mechanism Chamber",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Clock Tower Mechanism Chamber",
+        "location_type": "interior",
+        "static_features": "A cavernous chamber inside a Gothic clock tower featuring walls of multi-meter cast-iron gear trains, brass transmission shafts, suspended lead weights, and an anchor escapement box. The space is dominated by a giant semi-translucent frosted glass clock face dial set into the outer architectural wall, overlooking the exterior sky.",
+        "state_description": "Initial state illuminated by cold morning sky light glowing softly through the frosted glass dial. The massive clock machinery rests quiet before engagement.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_008/images/environment_00/primary.png",
+          "description": "primary identity reference. A cavernous chamber inside a Gothic clock tower featuring walls of multi-meter cast-iron gear trains, brass transmission shafts, suspended lead weights, and an anchor escapement box. The space is dominated by a giant semi-translucent frosted glass clock face dial set into the outer architectural wall, overlooking the exterior sky. Initial state illuminated by cold morning sky light glowing softly through the frosted glass dial. The massive clock machinery rests quiet before engagement."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_008:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "brass_escapement_wheel",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "brass_escapement_wheel",
+        "category": "prop",
+        "static_features": "A 15-centimeter polished brass escapement wheel with golden mirror-like reflections and a tiny synthetic ruby jewel bearing at its center.",
+        "state_description": "Resting motionless inside the portable mahogany calibration cradle held in Agatha's hands.",
+        "state_features": {},
+        "associated_character": "Agatha",
+        "associated_environment": "Clock Tower Mechanism Chamber"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_008/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A 15-centimeter polished brass escapement wheel with golden mirror-like reflections and a tiny synthetic ruby jewel bearing at its center. Resting motionless inside the portable mahogany calibration cradle held in Agatha's hands."
+        }
+      },
+      "associated_character_id": "t2v_mem_008:character:0",
+      "associated_environment_id": "t2v_mem_008:environment:0"
+    },
+    {
+      "id": "t2v_mem_008:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "mahogany_calibration_cradle",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "mahogany_calibration_cradle",
+        "category": "prop",
+        "static_features": "A portable calibration cradle crafted from mahogany, featuring a side locknut and release lever mechanism designed to hold and adjust an escapement wheel.",
+        "state_description": "Held in Agatha's hands in front of her, carrying the motionless brass escapement wheel.",
+        "state_features": {},
+        "associated_character": "Agatha",
+        "associated_environment": "Clock Tower Mechanism Chamber"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_008/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A portable calibration cradle crafted from mahogany, featuring a side locknut and release lever mechanism designed to hold and adjust an escapement wheel. Held in Agatha's hands in front of her, carrying the motionless brass escapement wheel."
+        }
+      },
+      "associated_character_id": "t2v_mem_008:character:0",
+      "associated_environment_id": "t2v_mem_008:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_008:noteworthy:0",
+      "predicate": "mounted_in",
+      "object": "t2v_mem_008:noteworthy:1"
+    },
+    {
+      "subject": "t2v_mem_008:noteworthy:1",
+      "predicate": "held_by",
+      "object": "t2v_mem_008:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes.",
+  "reference_notes": "The standalone escapement wheel is the same single wheel mounted in the cradle, not a second wheel."
+}

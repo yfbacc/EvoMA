@@ -1,0 +1,107 @@
+{
+  "case_id": "t2v_mem_002",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_002:character:0",
+      "kind": "character",
+      "source_identifier": "Lena",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Lena",
+        "is_visible": true,
+        "static_features": "A 32-year-old woman with a slender physique, dark brown hair, dark eyes, a high nose bridge, and a fair complexion.",
+        "state_description": "Her dark brown hair is bound tightly with a bone hairpin. She wears a flip-up monocular loupe over her left eye and thin translucent latex gloves on her hands. She is clad in a pristine, spotless unbleached raw linen apron featuring an intricate deep blue moth insignia embroidered on the chest.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_002/images/character_00/front.png",
+          "description": "front identity reference. A 32-year-old woman with a slender physique, dark brown hair, dark eyes, a high nose bridge, and a fair complexion. Her dark brown hair is bound tightly with a bone hairpin. She wears a flip-up monocular loupe over her left eye and thin translucent latex gloves on her hands. She is clad in a pristine, spotless unbleached raw linen apron featuring an intricate deep blue moth insignia embroidered on the chest."
+        },
+        "side": {
+          "path": "cases/t2v_mem_002/images/character_00/side.png",
+          "description": "side identity reference. A 32-year-old woman with a slender physique, dark brown hair, dark eyes, a high nose bridge, and a fair complexion. Her dark brown hair is bound tightly with a bone hairpin. She wears a flip-up monocular loupe over her left eye and thin translucent latex gloves on her hands. She is clad in a pristine, spotless unbleached raw linen apron featuring an intricate deep blue moth insignia embroidered on the chest."
+        },
+        "back": {
+          "path": "cases/t2v_mem_002/images/character_00/back.png",
+          "description": "back identity reference. A 32-year-old woman with a slender physique, dark brown hair, dark eyes, a high nose bridge, and a fair complexion. Her dark brown hair is bound tightly with a bone hairpin. She wears a flip-up monocular loupe over her left eye and thin translucent latex gloves on her hands. She is clad in a pristine, spotless unbleached raw linen apron featuring an intricate deep blue moth insignia embroidered on the chest."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_002:environment:0",
+      "kind": "environment",
+      "source_identifier": "Vaulted Timber Printmaking Darkroom",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Vaulted Timber Printmaking Darkroom",
+        "location_type": "interior",
+        "static_features": "A darkroom workshop built with a vaulted timber ceiling structure and an overhead ventilation duct installed above long pine worktables. A high transom window is situated along the upper wall. The facility includes built-in table drawers, a quartz acid-washing trough, and a water basin equipped with a brass tap. Fixed set dressing includes porcelain acid baths, brass scales, glass pipettes, and neatly ordered reagent bottles on the work surfaces.",
+        "state_description": "The workshop is dimly lit in warm amber tones, illuminated by a single tungsten pendant lamp hanging overhead that casts a circular pool of light onto the central pine workbench. The room has a dark-toned, quiet, and orderly atmosphere, with all equipment and chemical glassware meticulously arranged.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_002/images/environment_00/primary.png",
+          "description": "primary identity reference. A darkroom workshop built with a vaulted timber ceiling structure and an overhead ventilation duct installed above long pine worktables. A high transom window is situated along the upper wall. The facility includes built-in table drawers, a quartz acid-washing trough, and a water basin equipped with a brass tap. Fixed set dressing includes porcelain acid baths, brass scales, glass pipettes, and neatly ordered reagent bottles on the work surfaces. The workshop is dimly lit in warm amber tones, illuminated by a single tungsten pendant lamp hanging overhead that casts a circular pool of light onto the central pine workbench. The room has a dark-toned, quiet, and orderly atmosphere, with all equipment and chemical glassware meticulously arranged."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_002:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "copper_intaglio_plate",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "copper_intaglio_plate",
+        "category": "prop",
+        "static_features": "A flat metallic intaglio plate made of mirror-polished rose-gold copper, featuring fine etched clockwork gear sketches on its surface.",
+        "state_description": "Held by Lena in translucent latex gloves, pristine and mirror-polished, reflecting the amber tungsten light.",
+        "state_features": {},
+        "associated_character": "Lena",
+        "associated_environment": "Vaulted Timber Printmaking Darkroom"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_002/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A flat metallic intaglio plate made of mirror-polished rose-gold copper, featuring fine etched clockwork gear sketches on its surface. Held by Lena in translucent latex gloves, pristine and mirror-polished, reflecting the amber tungsten light."
+        }
+      },
+      "associated_character_id": "t2v_mem_002:character:0",
+      "associated_environment_id": "t2v_mem_002:environment:0"
+    },
+    {
+      "id": "t2v_mem_002:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "porcelain_acid_bath",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "porcelain_acid_bath",
+        "category": "prop",
+        "static_features": "A white porcelain basin containing liquid chemical etching solution.",
+        "state_description": "Sitting neatly arranged on the pine worktable under the tungsten pendant light.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Vaulted Timber Printmaking Darkroom"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_002/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A white porcelain basin containing liquid chemical etching solution. Sitting neatly arranged on the pine worktable under the tungsten pendant light."
+        }
+      },
+      "associated_environment_id": "t2v_mem_002:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_002:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_002:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

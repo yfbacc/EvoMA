@@ -1,0 +1,160 @@
+{
+  "case_id": "t2v_mem_024",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_024:character:0",
+      "kind": "character",
+      "source_identifier": "Simon",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Simon",
+        "is_visible": true,
+        "static_features": "A 35-year-old male printer with a medium build, light skin tone, neatly styled dark hair with a clean side part, dark brown eyes, and strong hands.",
+        "state_description": "He wears round tortoiseshell spectacles on his face, a clean white linen shirt with sleeves neatly rolled up to his forearms, a heavy dark-green canvas artisan apron with intact shoulder straps, and pristine white cotton inspection gloves covering both hands.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_024/images/character_00/front.png",
+          "description": "front identity reference. A 35-year-old male printer with a medium build, light skin tone, neatly styled dark hair with a clean side part, dark brown eyes, and strong hands. He wears round tortoiseshell spectacles on his face, a clean white linen shirt with sleeves neatly rolled up to his forearms, a heavy dark-green canvas artisan apron with intact shoulder straps, and pristine white cotton inspection gloves covering both hands."
+        },
+        "side": {
+          "path": "cases/t2v_mem_024/images/character_00/side.png",
+          "description": "side identity reference. A 35-year-old male printer with a medium build, light skin tone, neatly styled dark hair with a clean side part, dark brown eyes, and strong hands. He wears round tortoiseshell spectacles on his face, a clean white linen shirt with sleeves neatly rolled up to his forearms, a heavy dark-green canvas artisan apron with intact shoulder straps, and pristine white cotton inspection gloves covering both hands."
+        },
+        "back": {
+          "path": "cases/t2v_mem_024/images/character_00/back.png",
+          "description": "back identity reference. A 35-year-old male printer with a medium build, light skin tone, neatly styled dark hair with a clean side part, dark brown eyes, and strong hands. He wears round tortoiseshell spectacles on his face, a clean white linen shirt with sleeves neatly rolled up to his forearms, a heavy dark-green canvas artisan apron with intact shoulder straps, and pristine white cotton inspection gloves covering both hands."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_024:environment:0",
+      "kind": "environment",
+      "source_identifier": "letterpress_workshop",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "letterpress_workshop",
+        "location_type": "interior",
+        "static_features": "High-ceilinged nineteenth-century workshop with exposed timber beams overhead and a deep red hardwood floor. Walls are lined with towering wooden type cases containing lead-alloy type drawers, alongside type archive cabinets. High gridded windows frame the space. At the central press station stands a heavy 1890s Heidelberg-style platen press in black cast iron, complete with a massive flywheel, drive belts, circular ink disc, inking rollers, treadle, feedboard, lay pins, and an adjacent delivery table.",
+        "state_description": "Clear morning light slants through high gridded windows, providing a cool white illumination across the hushed room. The heavy cast-iron flywheel, drive belts, and circular ink disc resting on the platen press are static and motionless.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_024/images/environment_00/primary.png",
+          "description": "primary identity reference. High-ceilinged nineteenth-century workshop with exposed timber beams overhead and a deep red hardwood floor. Walls are lined with towering wooden type cases containing lead-alloy type drawers, alongside type archive cabinets. High gridded windows frame the space. At the central press station stands a heavy 1890s Heidelberg-style platen press in black cast iron, complete with a massive flywheel, drive belts, circular ink disc, inking rollers, treadle, feedboard, lay pins, and an adjacent delivery table. Clear morning light slants through high gridded windows, providing a cool white illumination across the hushed room. The heavy cast-iron flywheel, drive belts, and circular ink disc resting on the platen press are static and motionless."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_024:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "heidelberg_platen_press",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "heidelberg_platen_press",
+        "category": "prop",
+        "static_features": "Heavy 1890s Heidelberg-style platen press constructed from black cast iron, equipped with a massive flywheel, circular ink disc, inking rollers, and platen.",
+        "state_description": "Positioned in the center of the workshop, resting completely motionless with a clean ink disc.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "letterpress_workshop"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_024/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Heavy 1890s Heidelberg-style platen press constructed from black cast iron, equipped with a massive flywheel, circular ink disc, inking rollers, and platen. Positioned in the center of the workshop, resting completely motionless with a clean ink disc."
+        }
+      },
+      "associated_environment_id": "t2v_mem_024:environment:0"
+    },
+    {
+      "id": "t2v_mem_024:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "stack_of_handmade_cotton_paper",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "stack_of_handmade_cotton_paper",
+        "category": "prop",
+        "static_features": "A stack of cut, heavy-weight pure white handmade cotton paper.",
+        "state_description": "Cradled by Simon in his gloved hands, completely clean and unprinted.",
+        "state_features": {},
+        "associated_character": "Simon",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_024/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A stack of cut, heavy-weight pure white handmade cotton paper. Cradled by Simon in his gloved hands, completely clean and unprinted."
+        }
+      },
+      "associated_character_id": "t2v_mem_024:character:0"
+    },
+    {
+      "id": "t2v_mem_024:noteworthy:2",
+      "kind": "noteworthy",
+      "source_identifier": "steel_palette_knife",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "steel_palette_knife",
+        "category": "prop",
+        "static_features": "A steel palette knife with a flat metal blade.",
+        "state_description": "Tucked inside the bib pocket of Simon's dark-green canvas artisan apron.",
+        "state_features": {},
+        "associated_character": "Simon",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_024/images/noteworthy_02/primary.png",
+          "description": "primary identity reference. A steel palette knife with a flat metal blade. Tucked inside the bib pocket of Simon's dark-green canvas artisan apron."
+        }
+      },
+      "associated_character_id": "t2v_mem_024:character:0"
+    },
+    {
+      "id": "t2v_mem_024:noteworthy:3",
+      "kind": "noteworthy",
+      "source_identifier": "jeweler_loupe",
+      "initial_state": {
+        "idx": 3,
+        "identifier_in_scene": "jeweler_loupe",
+        "category": "prop",
+        "static_features": "A small, high-precision jeweler's magnification loupe.",
+        "state_description": "Resting inside the bib pocket of Simon's dark-green canvas artisan apron.",
+        "state_features": {},
+        "associated_character": "Simon",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_024/images/noteworthy_03/primary.png",
+          "description": "primary identity reference. A small, high-precision jeweler's magnification loupe. Resting inside the bib pocket of Simon's dark-green canvas artisan apron."
+        }
+      },
+      "associated_character_id": "t2v_mem_024:character:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_024:noteworthy:2",
+      "predicate": "carried_by",
+      "object": "t2v_mem_024:character:0"
+    },
+    {
+      "subject": "t2v_mem_024:noteworthy:3",
+      "predicate": "carried_by",
+      "object": "t2v_mem_024:character:0"
+    },
+    {
+      "subject": "t2v_mem_024:noteworthy:1",
+      "predicate": "held_by",
+      "object": "t2v_mem_024:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

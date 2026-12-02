@@ -1,0 +1,79 @@
+{
+  "case_id": "t2v_mem_013",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_013:character:0",
+      "kind": "character",
+      "source_identifier": "The Magician",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "The Magician",
+        "is_visible": true,
+        "static_features": "A tall male magician with a slender, upright posture and refined physical physique. He has a sharp jawline, high nose bridge, fair skin tone, short neatly groomed dark hair, and striking, deep black eyes with an intense and sharp gaze.",
+        "state_description": "He is draped in a massive, pure white stage cape featuring a rich pure black interior lining, with the white exterior hanging straight down cleanly and completely free of wrinkles. On both hands, he wears perfectly fitted, spotless pure black gloves.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_013/images/character_00/front.png",
+          "description": "front identity reference. A tall male magician with a slender, upright posture and refined physical physique. He has a sharp jawline, high nose bridge, fair skin tone, short neatly groomed dark hair, and striking, deep black eyes with an intense and sharp gaze. He is draped in a massive, pure white stage cape featuring a rich pure black interior lining, with the white exterior hanging straight down cleanly and completely free of wrinkles. On both hands, he wears perfectly fitted, spotless pure black gloves."
+        },
+        "side": {
+          "path": "cases/t2v_mem_013/images/character_00/side.png",
+          "description": "side identity reference. A tall male magician with a slender, upright posture and refined physical physique. He has a sharp jawline, high nose bridge, fair skin tone, short neatly groomed dark hair, and striking, deep black eyes with an intense and sharp gaze. He is draped in a massive, pure white stage cape featuring a rich pure black interior lining, with the white exterior hanging straight down cleanly and completely free of wrinkles. On both hands, he wears perfectly fitted, spotless pure black gloves."
+        },
+        "back": {
+          "path": "cases/t2v_mem_013/images/character_00/back.png",
+          "description": "back identity reference. A tall male magician with a slender, upright posture and refined physical physique. He has a sharp jawline, high nose bridge, fair skin tone, short neatly groomed dark hair, and striking, deep black eyes with an intense and sharp gaze. He is draped in a massive, pure white stage cape featuring a rich pure black interior lining, with the white exterior hanging straight down cleanly and completely free of wrinkles. On both hands, he wears perfectly fitted, spotless pure black gloves."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_013:environment:0",
+      "kind": "environment",
+      "source_identifier": "symmetrical_marble_courtyard",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "symmetrical_marble_courtyard",
+        "location_type": "exterior",
+        "static_features": "A marble courtyard featuring a perfectly symmetrical geometric design, bounded on all four sides. Four giant, extremely heavy stone beast statues are situated along the perimeter, and a large carved stone fountain is positioned directly in the center of the courtyard.",
+        "state_description": "Clear and serene initial state under crisp lighting. All four giant stone beast statues face inward toward the center of the courtyard, and the basin of the central stone fountain is completely dry.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_013/images/environment_00/primary.png",
+          "description": "primary identity reference. A marble courtyard featuring a perfectly symmetrical geometric design, bounded on all four sides. Four giant, extremely heavy stone beast statues are situated along the perimeter, and a large carved stone fountain is positioned directly in the center of the courtyard. Clear and serene initial state under crisp lighting. All four giant stone beast statues face inward toward the center of the courtyard, and the basin of the central stone fountain is completely dry."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_013:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "tall_glass_hourglass",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "tall_glass_hourglass",
+        "category": "prop",
+        "static_features": "An extremely tall glass hourglass with a narrow glass waist, containing highly fine pure black sand and blinding pure gold sand.",
+        "state_description": "The glass waist is intact. Fine black sand falls in a thin steady stream from the upper bulb to a small pile below. Pure gold sand remains motionless at the bottom of the lower bulb; no gold sand flows or floats upward yet.",
+        "state_features": {},
+        "associated_character": "The Magician",
+        "associated_environment": "symmetrical_marble_courtyard"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_013/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. An extremely tall glass hourglass with a narrow glass waist, containing highly fine pure black sand and blinding pure gold sand. The glass waist is intact. Fine black sand falls in a thin steady stream from the upper bulb to a small pile below. Pure gold sand remains motionless at the bottom of the lower bulb; no gold sand flows or floats upward yet."
+        }
+      },
+      "associated_character_id": "t2v_mem_013:character:0",
+      "associated_environment_id": "t2v_mem_013:environment:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

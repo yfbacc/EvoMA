@@ -1,0 +1,168 @@
+{
+  "case_id": "t2v_mem_007",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_007:character:0",
+      "kind": "character",
+      "source_identifier": "Goran",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Goran",
+        "is_visible": true,
+        "static_features": "A 38-year-old male master blacksmith with a broad, muscular frame and strong, vascular forearms. He has thick, curly black hair tied back tightly, a rugged square jawline with light dark stubble, and weathered facial features.",
+        "state_description": "He wears a heavy dark brown cowhide apron with a round brass lion-head rivet mounted on the chest, with his left arm entirely bare.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_007/images/character_00/front.png",
+          "description": "front identity reference. A 38-year-old male master blacksmith with a broad, muscular frame and strong, vascular forearms. He has thick, curly black hair tied back tightly, a rugged square jawline with light dark stubble, and weathered facial features. He wears a heavy dark brown cowhide apron with a round brass lion-head rivet mounted on the chest, with his left arm entirely bare."
+        },
+        "side": {
+          "path": "cases/t2v_mem_007/images/character_00/side.png",
+          "description": "side identity reference. A 38-year-old male master blacksmith with a broad, muscular frame and strong, vascular forearms. He has thick, curly black hair tied back tightly, a rugged square jawline with light dark stubble, and weathered facial features. He wears a heavy dark brown cowhide apron with a round brass lion-head rivet mounted on the chest, with his left arm entirely bare."
+        },
+        "back": {
+          "path": "cases/t2v_mem_007/images/character_00/back.png",
+          "description": "back identity reference. A 38-year-old male master blacksmith with a broad, muscular frame and strong, vascular forearms. He has thick, curly black hair tied back tightly, a rugged square jawline with light dark stubble, and weathered facial features. He wears a heavy dark brown cowhide apron with a round brass lion-head rivet mounted on the chest, with his left arm entirely bare."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_007:character:1",
+      "kind": "character",
+      "source_identifier": "Mira",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Mira",
+        "is_visible": true,
+        "static_features": "A 24-year-old female assistant blacksmith with short flaxen hair cut near the jaw. She has an athletic, lithe build, pale complexion, expressive eyes, and neat facial features.",
+        "state_description": "She wears a clean, dark blue denim work shirt with fully unsoiled cuffs and crisp round black-rimmed safety goggles worn straight over her eyes.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_007/images/character_01/front.png",
+          "description": "front identity reference. A 24-year-old female assistant blacksmith with short flaxen hair cut near the jaw. She has an athletic, lithe build, pale complexion, expressive eyes, and neat facial features. She wears a clean, dark blue denim work shirt with fully unsoiled cuffs and crisp round black-rimmed safety goggles worn straight over her eyes."
+        },
+        "side": {
+          "path": "cases/t2v_mem_007/images/character_01/side.png",
+          "description": "side identity reference. A 24-year-old female assistant blacksmith with short flaxen hair cut near the jaw. She has an athletic, lithe build, pale complexion, expressive eyes, and neat facial features. She wears a clean, dark blue denim work shirt with fully unsoiled cuffs and crisp round black-rimmed safety goggles worn straight over her eyes."
+        },
+        "back": {
+          "path": "cases/t2v_mem_007/images/character_01/back.png",
+          "description": "back identity reference. A 24-year-old female assistant blacksmith with short flaxen hair cut near the jaw. She has an athletic, lithe build, pale complexion, expressive eyes, and neat facial features. She wears a clean, dark blue denim work shirt with fully unsoiled cuffs and crisp round black-rimmed safety goggles worn straight over her eyes."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_007:environment:0",
+      "kind": "environment",
+      "source_identifier": "aged_red_brick_blacksmith_shop",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "aged_red_brick_blacksmith_shop",
+        "location_type": "interior",
+        "static_features": "An aged red-brick vaulted workshop featuring a central coal hearth, a heavy oak trough positioned next to the hearth, a metal anvil, and an overhead skylight built into the vaulted ceiling structure.",
+        "state_description": "Dim industrial atmosphere illuminated predominantly by the central coal hearth blowing dark crimson flame tongues, casting deep shadows and warm charcoal lighting across the vaulted brick space.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_007/images/environment_00/primary.png",
+          "description": "primary identity reference. An aged red-brick vaulted workshop featuring a central coal hearth, a heavy oak trough positioned next to the hearth, a metal anvil, and an overhead skylight built into the vaulted ceiling structure. Dim industrial atmosphere illuminated predominantly by the central coal hearth blowing dark crimson flame tongues, casting deep shadows and warm charcoal lighting across the vaulted brick space."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_007:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "forge_tongs",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "forge_tongs",
+        "category": "prop",
+        "static_features": "A one-meter stainless steel extended forge tong.",
+        "state_description": "Held firmly by Goran, clamping the glowing orange-hot chopper blade.",
+        "state_features": {},
+        "associated_character": "Goran",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_007/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A one-meter stainless steel extended forge tong. Held firmly by Goran, clamping the glowing orange-hot chopper blade."
+        }
+      },
+      "associated_character_id": "t2v_mem_007:character:0"
+    },
+    {
+      "id": "t2v_mem_007:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "chopper_blade",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "chopper_blade",
+        "category": "prop",
+        "static_features": "A heavy iron chopper blade.",
+        "state_description": "Freshly hammered and glowing orange-hot, firmly clamped inside the forge tongs.",
+        "state_features": {},
+        "associated_character": "Goran",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_007/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A heavy iron chopper blade. Freshly hammered and glowing orange-hot, firmly clamped inside the forge tongs."
+        }
+      },
+      "associated_character_id": "t2v_mem_007:character:0"
+    },
+    {
+      "id": "t2v_mem_007:noteworthy:2",
+      "kind": "noteworthy",
+      "source_identifier": "quenching_trough",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "quenching_trough",
+        "category": "prop",
+        "static_features": "A heavy oak trough filled with oil-water quenching brine.",
+        "state_description": "Located next to the central coal hearth, filled with oil-water quenching liquid ready for quenching.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "aged_red_brick_blacksmith_shop"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_007/images/noteworthy_02/primary.png",
+          "description": "primary identity reference. A heavy oak trough filled with oil-water quenching brine. Located next to the central coal hearth, filled with oil-water quenching liquid ready for quenching."
+        }
+      },
+      "associated_environment_id": "t2v_mem_007:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_007:noteworthy:1",
+      "predicate": "clamped_by",
+      "object": "t2v_mem_007:noteworthy:0"
+    },
+    {
+      "subject": "t2v_mem_007:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_007:character:0"
+    },
+    {
+      "subject": "t2v_mem_007:noteworthy:2",
+      "predicate": "located_in",
+      "object": "t2v_mem_007:environment:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes.",
+  "reference_notes": "One pair of tongs holds one blade. The isolated blade and the blade shown between the tongs are the same object. The isolated trough is the same oak trough beside the hearth."
+}

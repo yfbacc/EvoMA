@@ -1,0 +1,16 @@
+# The paper runs used the CUDA 12.8 builds of torch and torchvision.
+torch==2.8.0
+torchvision==0.23.0
+transformers==5.13.0
+peft==0.19.1
+accelerate==1.14.0
+qwen-vl-utils==0.0.14
+openai==2.44.0
+PyYAML==6.0.3
+pydantic==2.13.4
+Pillow==12.2.0
+numpy==2.2.6
+opencv-python-headless==5.0.0.93
+langchain-core==0.3.86
+requests==2.34.2
+tenacity==9.1.4

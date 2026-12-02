@@ -1,0 +1,117 @@
+{
+  "case_id": "t2v_stream_edit_001",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_001:character:0",
+      "kind": "character",
+      "source_identifier": "Mara",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Mara",
+        "is_visible": true,
+        "static_features": "A woman in her early 30s with a warm olive complexion, dark brown hair woven into one neat braid, gentle almond-shaped brown eyes, a soft jawline, and a slender, medium build.",
+        "state_description": "She wears a long-sleeved light gray top under a navy cotton apron tied around her waist, with slight dustings of flour visible on her apron and sleeves.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_001/images/character_00/front.png",
+          "description": "front identity reference. A woman in her early 30s with a warm olive complexion, dark brown hair woven into one neat braid, gentle almond-shaped brown eyes, a soft jawline, and a slender, medium build. She wears a long-sleeved light gray top under a navy cotton apron tied around her waist, with slight dustings of flour visible on her apron and sleeves."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_001/images/character_00/side.png",
+          "description": "side identity reference. A woman in her early 30s with a warm olive complexion, dark brown hair woven into one neat braid, gentle almond-shaped brown eyes, a soft jawline, and a slender, medium build. She wears a long-sleeved light gray top under a navy cotton apron tied around her waist, with slight dustings of flour visible on her apron and sleeves."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_001/images/character_00/back.png",
+          "description": "back identity reference. A woman in her early 30s with a warm olive complexion, dark brown hair woven into one neat braid, gentle almond-shaped brown eyes, a soft jawline, and a slender, medium build. She wears a long-sleeved light gray top under a navy cotton apron tied around her waist, with slight dustings of flour visible on her apron and sleeves."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_001:environment:0",
+      "kind": "environment",
+      "source_identifier": "Bakery Interior",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Bakery Interior",
+        "location_type": "interior",
+        "static_features": "A traditional neighborhood bakery featuring a spacious oak counter and a large built-in copper baking oven.",
+        "state_description": "Warm cinematic atmospheric lighting during the final hour before opening, with glowing warmth emanating from the copper oven and a fine layer of flour dust across the oak counter surface.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_001/images/environment_00/primary.png",
+          "description": "primary identity reference. A traditional neighborhood bakery featuring a spacious oak counter and a large built-in copper baking oven. Warm cinematic atmospheric lighting during the final hour before opening, with glowing warmth emanating from the copper oven and a fine layer of flour dust across the oak counter surface."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_001:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "silver_baking_sheet",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "silver_baking_sheet",
+        "category": "prop",
+        "static_features": "A rectangular silver baking sheet.",
+        "state_description": "A rectangular silver baking sheet holding exactly eight crescent rolls arranged in two orderly rows of four as they bake inside the copper oven.",
+        "state_features": {},
+        "associated_character": "Mara",
+        "associated_environment": "Bakery Interior"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_001/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A rectangular silver baking sheet. A rectangular silver baking sheet holding exactly eight crescent rolls arranged in two orderly rows of four as they bake inside the copper oven."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_001:character:0",
+      "associated_environment_id": "t2v_stream_edit_001:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_001:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "crescent_rolls",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "crescent_rolls",
+        "category": "prop",
+        "static_features": "Crescent-shaped pastry rolls.",
+        "state_description": "Exactly eight crescent-shaped pastry rolls arranged in two orderly rows of four on the silver baking sheet while baking in the copper oven.",
+        "state_features": {},
+        "associated_character": "Mara",
+        "associated_environment": "Bakery Interior"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_001/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Crescent-shaped pastry rolls. Exactly eight crescent-shaped pastry rolls arranged in two orderly rows of four on the silver baking sheet while baking in the copper oven."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_001:character:0",
+      "associated_environment_id": "t2v_stream_edit_001:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_001:noteworthy:1",
+      "predicate": "rest_on",
+      "object": "t2v_stream_edit_001:noteworthy:0"
+    },
+    {
+      "subject": "t2v_stream_edit_001:noteworthy:0",
+      "predicate": "used_by",
+      "object": "t2v_stream_edit_001:character:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "The isolated pastry reference defines the canonical initial count and arrangement; it does not add a second set of pastries to the scene.",
+    "State 0 contains a navy apron and silver baking sheet only. Interactive replacements begin at shots 3 and 7 respectively."
+  ]
+}

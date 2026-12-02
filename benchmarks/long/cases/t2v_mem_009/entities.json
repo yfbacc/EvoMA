@@ -1,0 +1,85 @@
+{
+  "case_id": "t2v_mem_009",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_009:character:0",
+      "kind": "character",
+      "source_identifier": "The Janitor",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "The Janitor",
+        "is_visible": true,
+        "static_features": "A male janitor with an exhausted expression and prominent weariness around his face, sporting a very short cyan buzz cut hair and a standard medium build.",
+        "state_description": "Wears a completely dry, slightly faded blue work uniform and bright orange high-top rubber rain boots with thick black soles, standing upright.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_009/images/character_00/front.png",
+          "description": "front identity reference. A male janitor with an exhausted expression and prominent weariness around his face, sporting a very short cyan buzz cut hair and a standard medium build. Wears a completely dry, slightly faded blue work uniform and bright orange high-top rubber rain boots with thick black soles, standing upright."
+        },
+        "side": {
+          "path": "cases/t2v_mem_009/images/character_00/side.png",
+          "description": "side identity reference. A male janitor with an exhausted expression and prominent weariness around his face, sporting a very short cyan buzz cut hair and a standard medium build. Wears a completely dry, slightly faded blue work uniform and bright orange high-top rubber rain boots with thick black soles, standing upright."
+        },
+        "back": {
+          "path": "cases/t2v_mem_009/images/character_00/back.png",
+          "description": "back identity reference. A male janitor with an exhausted expression and prominent weariness around his face, sporting a very short cyan buzz cut hair and a standard medium build. Wears a completely dry, slightly faded blue work uniform and bright orange high-top rubber rain boots with thick black soles, standing upright."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_009:environment:0",
+      "kind": "environment",
+      "source_identifier": "aquarium_corridor",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "aquarium_corridor",
+        "location_type": "interior",
+        "static_features": "An interior hallway in an aquarium flanked by massive floor-to-ceiling glass wall tanks on both sides. High-gloss polished flooring spans the corridor, featuring built-in steps along the structural edges. Transparent glass panel seams mark the tank enclosures beneath an overhead ceiling structure.",
+        "state_description": "The corridor is filled with a profound, eerie deep blue glow emitted from within the glass water tanks. The polished floor is completely dry and spotless, reflecting the blue tank lights perfectly like a mirror under dim nocturnal ambient lighting.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_009/images/environment_00/primary.png",
+          "description": "primary identity reference. An interior hallway in an aquarium flanked by massive floor-to-ceiling glass wall tanks on both sides. High-gloss polished flooring spans the corridor, featuring built-in steps along the structural edges. Transparent glass panel seams mark the tank enclosures beneath an overhead ceiling structure. The corridor is filled with a profound, eerie deep blue glow emitted from within the glass water tanks. The polished floor is completely dry and spotless, reflecting the blue tank lights perfectly like a mirror under dim nocturnal ambient lighting."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_009:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "long_handled_mop",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "long_handled_mop",
+        "category": "prop",
+        "static_features": "A long mop with a straight metal handle and a square sponge head attached at the bottom.",
+        "state_description": "The metal handle is completely straight and intact, and the sponge head at the bottom is extremely pure white, perfectly square, and dry.",
+        "state_features": {},
+        "associated_character": "The Janitor",
+        "associated_environment": "aquarium_corridor"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_009/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A long mop with a straight metal handle and a square sponge head attached at the bottom. The metal handle is completely straight and intact, and the sponge head at the bottom is extremely pure white, perfectly square, and dry."
+        }
+      },
+      "associated_character_id": "t2v_mem_009:character:0",
+      "associated_environment_id": "t2v_mem_009:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_009:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_009:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

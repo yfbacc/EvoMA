@@ -1,0 +1,112 @@
+{
+  "case_id": "t2v_mem_012",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_012:character:0",
+      "kind": "character",
+      "source_identifier": "Medic",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Medic",
+        "is_visible": true,
+        "static_features": "A male rescue medic in his early 30s with an athletic and sturdy build, short cropped black hair, dark brown eyes, a strong jawline, and a broad nose bridge.",
+        "state_description": "Wears a bright pure orange waterproof poncho. At the start, the poncho is pristine, completely dry, and clean, with a smooth surface across the shoulders.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_012/images/character_00/front.png",
+          "description": "front identity reference. A male rescue medic in his early 30s with an athletic and sturdy build, short cropped black hair, dark brown eyes, a strong jawline, and a broad nose bridge. Wears a bright pure orange waterproof poncho. At the start, the poncho is pristine, completely dry, and clean, with a smooth surface across the shoulders."
+        },
+        "side": {
+          "path": "cases/t2v_mem_012/images/character_00/side.png",
+          "description": "side identity reference. A male rescue medic in his early 30s with an athletic and sturdy build, short cropped black hair, dark brown eyes, a strong jawline, and a broad nose bridge. Wears a bright pure orange waterproof poncho. At the start, the poncho is pristine, completely dry, and clean, with a smooth surface across the shoulders."
+        },
+        "back": {
+          "path": "cases/t2v_mem_012/images/character_00/back.png",
+          "description": "back identity reference. A male rescue medic in his early 30s with an athletic and sturdy build, short cropped black hair, dark brown eyes, a strong jawline, and a broad nose bridge. Wears a bright pure orange waterproof poncho. At the start, the poncho is pristine, completely dry, and clean, with a smooth surface across the shoulders."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_012:character:1",
+      "kind": "character",
+      "source_identifier": "Guide",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Guide",
+        "is_visible": true,
+        "static_features": "A male rainforest guide in his late 30s with a lean, muscular physique, weathered tan skin, sharp cheekbones, dark eyes, and short dark hair.",
+        "state_description": "Wears a dark green waterproof poncho. Initially, the poncho is entirely clean and dry, showing a smooth texture over the shoulder area.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_012/images/character_01/front.png",
+          "description": "front identity reference. A male rainforest guide in his late 30s with a lean, muscular physique, weathered tan skin, sharp cheekbones, dark eyes, and short dark hair. Wears a dark green waterproof poncho. Initially, the poncho is entirely clean and dry, showing a smooth texture over the shoulder area."
+        },
+        "side": {
+          "path": "cases/t2v_mem_012/images/character_01/side.png",
+          "description": "side identity reference. A male rainforest guide in his late 30s with a lean, muscular physique, weathered tan skin, sharp cheekbones, dark eyes, and short dark hair. Wears a dark green waterproof poncho. Initially, the poncho is entirely clean and dry, showing a smooth texture over the shoulder area."
+        },
+        "back": {
+          "path": "cases/t2v_mem_012/images/character_01/back.png",
+          "description": "back identity reference. A male rainforest guide in his late 30s with a lean, muscular physique, weathered tan skin, sharp cheekbones, dark eyes, and short dark hair. Wears a dark green waterproof poncho. Initially, the poncho is entirely clean and dry, showing a smooth texture over the shoulder area."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_012:environment:0",
+      "kind": "environment",
+      "source_identifier": "dense_rainforest_path",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "dense_rainforest_path",
+        "location_type": "exterior",
+        "static_features": "A narrow dirt path winding through an extremely dense rainforest, flanked by massive green broadleaf plants and heavy tree trunks. Countless thick vines hang suspended in mid-air beneath a dense overhead tree canopy, with dark red soil forming the ground.",
+        "state_description": "Beneath the massive broadleaves, the narrow dirt path on the dark red soil is completely dry. Dim green daylight filters through the suffocatingly dense canopy, establishing a quiet, dry atmosphere before any storm.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_012/images/environment_00/primary.png",
+          "description": "primary identity reference. A narrow dirt path winding through an extremely dense rainforest, flanked by massive green broadleaf plants and heavy tree trunks. Countless thick vines hang suspended in mid-air beneath a dense overhead tree canopy, with dark red soil forming the ground. Beneath the massive broadleaves, the narrow dirt path on the dark red soil is completely dry. Dim green daylight filters through the suffocatingly dense canopy, establishing a quiet, dry atmosphere before any storm."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_012:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "yellow_rescue_radio",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "yellow_rescue_radio",
+        "category": "prop",
+        "static_features": "Heavy bright yellow plastic shell rescue radio topped with a black rubber antenna and featuring a front digital screen panel.",
+        "state_description": "The radio is clean and intact; its screen emits an extremely bright, clear bright green light, and the black rubber antenna on top is straight.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_012/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Heavy bright yellow plastic shell rescue radio topped with a black rubber antenna and featuring a front digital screen panel. The radio is clean and intact; its screen emits an extremely bright, clear bright green light, and the black rubber antenna on top is straight."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_012:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_mem_012:environment:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

@@ -1,0 +1,131 @@
+{
+  "case_id": "t2v_mem_030",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_030:character:0",
+      "kind": "character",
+      "source_identifier": "Karl",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Karl",
+        "is_visible": true,
+        "static_features": "A 47-year-old man with a rugged, weathered complexion, dark eyes, and a thick, full beard.",
+        "state_description": "He wears a clean, pristine aluminized silver heavy heat-suit and a protective safety helmet fitted with a reflective gold heat-shield visor covering his face.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_030/images/character_00/front.png",
+          "description": "front identity reference. A 47-year-old man with a rugged, weathered complexion, dark eyes, and a thick, full beard. He wears a clean, pristine aluminized silver heavy heat-suit and a protective safety helmet fitted with a reflective gold heat-shield visor covering his face."
+        },
+        "side": {
+          "path": "cases/t2v_mem_030/images/character_00/side.png",
+          "description": "side identity reference. A 47-year-old man with a rugged, weathered complexion, dark eyes, and a thick, full beard. He wears a clean, pristine aluminized silver heavy heat-suit and a protective safety helmet fitted with a reflective gold heat-shield visor covering his face."
+        },
+        "back": {
+          "path": "cases/t2v_mem_030/images/character_00/back.png",
+          "description": "back identity reference. A 47-year-old man with a rugged, weathered complexion, dark eyes, and a thick, full beard. He wears a clean, pristine aluminized silver heavy heat-suit and a protective safety helmet fitted with a reflective gold heat-shield visor covering his face."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_030:character:1",
+      "kind": "character",
+      "source_identifier": "Zoe",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Zoe",
+        "is_visible": true,
+        "static_features": "A 28-year-old woman with an athletic build, clear skin, and dense dark curly hair.",
+        "state_description": "She wears crisp, unblemished dark blue anti-static industrial overalls and bright yellow foam earplugs inserted into her ears.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_030/images/character_01/front.png",
+          "description": "front identity reference. A 28-year-old woman with an athletic build, clear skin, and dense dark curly hair. She wears crisp, unblemished dark blue anti-static industrial overalls and bright yellow foam earplugs inserted into her ears."
+        },
+        "side": {
+          "path": "cases/t2v_mem_030/images/character_01/side.png",
+          "description": "side identity reference. A 28-year-old woman with an athletic build, clear skin, and dense dark curly hair. She wears crisp, unblemished dark blue anti-static industrial overalls and bright yellow foam earplugs inserted into her ears."
+        },
+        "back": {
+          "path": "cases/t2v_mem_030/images/character_01/back.png",
+          "description": "back identity reference. A 28-year-old woman with an athletic build, clear skin, and dense dark curly hair. She wears crisp, unblemished dark blue anti-static industrial overalls and bright yellow foam earplugs inserted into her ears."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_030:environment:0",
+      "kind": "environment",
+      "source_identifier": "Geothermal Wellhead Yard",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Geothermal Wellhead Yard",
+        "location_type": "exterior",
+        "static_features": "An industrial outdoor geothermal power plant yard with flat concrete walkways and an inspection pad. It features a dense network of insulated silver steam trunk pipes running along elevated pipe racks, tall silencer towers with overhead walkways, and adjacent boiling geothermal mud pools. A wellhead pipe assembly holds a 40-centimeter main steam shut-off handwheel painted bright yellow, positioned near a secondary bypass safety relief valve.",
+        "state_description": "Daylight outdoor environment with thick white sulfur steam billowing low across the flat concrete walkways. The yellow handwheel has its wire lead seals fully intact, and the concrete surface is clean without mineral crusts, scorched markings, or sheared debris.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_030/images/environment_00/primary.png",
+          "description": "primary identity reference. An industrial outdoor geothermal power plant yard with flat concrete walkways and an inspection pad. It features a dense network of insulated silver steam trunk pipes running along elevated pipe racks, tall silencer towers with overhead walkways, and adjacent boiling geothermal mud pools. A wellhead pipe assembly holds a 40-centimeter main steam shut-off handwheel painted bright yellow, positioned near a secondary bypass safety relief valve. Daylight outdoor environment with thick white sulfur steam billowing low across the flat concrete walkways. The yellow handwheel has its wire lead seals fully intact, and the concrete surface is clean without mineral crusts, scorched markings, or sheared debris."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_030:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "infrared_thermal_imager",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "infrared_thermal_imager",
+        "category": "prop",
+        "static_features": "Handheld portable thermal imaging device with a durable casing and an integrated LCD display screen.",
+        "state_description": "Held by Karl in the wellhead yard, displaying a controlled temperature reading of 200°C on its LCD screen.",
+        "state_features": {},
+        "associated_character": "Karl",
+        "associated_environment": "Geothermal Wellhead Yard"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_030/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Handheld portable thermal imaging device with a durable casing and an integrated LCD display screen. Held by Karl in the wellhead yard, displaying a controlled temperature reading of 200°C on its LCD screen."
+        }
+      },
+      "associated_character_id": "t2v_mem_030:character:0",
+      "associated_environment_id": "t2v_mem_030:environment:0"
+    },
+    {
+      "id": "t2v_mem_030:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "brass_non_sparking_box_wrench",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "brass_non_sparking_box_wrench",
+        "category": "prop",
+        "static_features": "Heavy brass non-sparking box wrench engineered to fit and turn high-pressure valve spokes.",
+        "state_description": "Sheathed at Zoe's hip as she approaches the main wellhead handwheel.",
+        "state_features": {},
+        "associated_character": "Zoe",
+        "associated_environment": "Geothermal Wellhead Yard"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_030/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Heavy brass non-sparking box wrench engineered to fit and turn high-pressure valve spokes. Sheathed at Zoe's hip as she approaches the main wellhead handwheel."
+        }
+      },
+      "associated_character_id": "t2v_mem_030:character:1",
+      "associated_environment_id": "t2v_mem_030:environment:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

@@ -1,0 +1,193 @@
+{
+  "case_id": "t2v_mem_014",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_014:character:0",
+      "kind": "character",
+      "source_identifier": "Tall Route Keeper",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Tall Route Keeper",
+        "is_visible": true,
+        "static_features": "An adult male route keeper with an extremely tall and slender build, noticeably long limbs, a lean frame, and sharp facial features.",
+        "state_description": "Wearing a highly textured grey tweed newsboy cap, a tailored grey vest over a light long-sleeved shirt, and charcoal trousers.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_014/images/character_00/front.png",
+          "description": "front identity reference. An adult male route keeper with an extremely tall and slender build, noticeably long limbs, a lean frame, and sharp facial features. Wearing a highly textured grey tweed newsboy cap, a tailored grey vest over a light long-sleeved shirt, and charcoal trousers."
+        },
+        "side": {
+          "path": "cases/t2v_mem_014/images/character_00/side.png",
+          "description": "side identity reference. An adult male route keeper with an extremely tall and slender build, noticeably long limbs, a lean frame, and sharp facial features. Wearing a highly textured grey tweed newsboy cap, a tailored grey vest over a light long-sleeved shirt, and charcoal trousers."
+        },
+        "back": {
+          "path": "cases/t2v_mem_014/images/character_00/back.png",
+          "description": "back identity reference. An adult male route keeper with an extremely tall and slender build, noticeably long limbs, a lean frame, and sharp facial features. Wearing a highly textured grey tweed newsboy cap, a tailored grey vest over a light long-sleeved shirt, and charcoal trousers."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_014:character:1",
+      "kind": "character",
+      "source_identifier": "Round-Faced Route Keeper",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Round-Faced Route Keeper",
+        "is_visible": true,
+        "static_features": "An adult route keeper characterized by a distinctly round face, soft facial contours, full cheeks, and a medium, well-proportioned body frame.",
+        "state_description": "Wearing a highly textured grey tweed newsboy cap, a grey vest layered over a light long-sleeved shirt, and charcoal trousers.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_014/images/character_01/front.png",
+          "description": "front identity reference. An adult route keeper characterized by a distinctly round face, soft facial contours, full cheeks, and a medium, well-proportioned body frame. Wearing a highly textured grey tweed newsboy cap, a grey vest layered over a light long-sleeved shirt, and charcoal trousers."
+        },
+        "side": {
+          "path": "cases/t2v_mem_014/images/character_01/side.png",
+          "description": "side identity reference. An adult route keeper characterized by a distinctly round face, soft facial contours, full cheeks, and a medium, well-proportioned body frame. Wearing a highly textured grey tweed newsboy cap, a grey vest layered over a light long-sleeved shirt, and charcoal trousers."
+        },
+        "back": {
+          "path": "cases/t2v_mem_014/images/character_01/back.png",
+          "description": "back identity reference. An adult route keeper characterized by a distinctly round face, soft facial contours, full cheeks, and a medium, well-proportioned body frame. Wearing a highly textured grey tweed newsboy cap, a grey vest layered over a light long-sleeved shirt, and charcoal trousers."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_014:character:2",
+      "kind": "character",
+      "source_identifier": "Short Route Keeper",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "Short Route Keeper",
+        "is_visible": true,
+        "static_features": "An adult route keeper of distinctly short stature with a compact frame, shorter limbs, and expressive, defined facial features.",
+        "state_description": "Wearing a highly textured grey tweed newsboy cap, a grey vest over a light long-sleeved shirt, and charcoal trousers.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_014/images/character_02/front.png",
+          "description": "front identity reference. An adult route keeper of distinctly short stature with a compact frame, shorter limbs, and expressive, defined facial features. Wearing a highly textured grey tweed newsboy cap, a grey vest over a light long-sleeved shirt, and charcoal trousers."
+        },
+        "side": {
+          "path": "cases/t2v_mem_014/images/character_02/side.png",
+          "description": "side identity reference. An adult route keeper of distinctly short stature with a compact frame, shorter limbs, and expressive, defined facial features. Wearing a highly textured grey tweed newsboy cap, a grey vest over a light long-sleeved shirt, and charcoal trousers."
+        },
+        "back": {
+          "path": "cases/t2v_mem_014/images/character_02/back.png",
+          "description": "back identity reference. An adult route keeper of distinctly short stature with a compact frame, shorter limbs, and expressive, defined facial features. Wearing a highly textured grey tweed newsboy cap, a grey vest over a light long-sleeved shirt, and charcoal trousers."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_014:environment:0",
+      "kind": "environment",
+      "source_identifier": "floating_archive",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "floating_archive",
+        "location_type": "exterior",
+        "static_features": "A vast aerial expanse situated above an expansive floor of thick, soft clouds, featuring numerous massive bookshelves, broad floating walkways, and stable platforms suspended in mid-air.",
+        "state_description": "The surrounding massive suspended bookshelves are hovering neatly in highly precise, perfectly straight linear arrays under calm, soft ambient lighting.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_014/images/environment_00/primary.png",
+          "description": "primary identity reference. A vast aerial expanse situated above an expansive floor of thick, soft clouds, featuring numerous massive bookshelves, broad floating walkways, and stable platforms suspended in mid-air. The surrounding massive suspended bookshelves are hovering neatly in highly precise, perfectly straight linear arrays under calm, soft ambient lighting."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_014:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "deep_red_leather_ancient_book",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "deep_red_leather_ancient_book",
+        "category": "prop",
+        "static_features": "An extremely heavy ancient book bound in deep-red leather with an inlaid, extremely thick square brass label frame on its cover.",
+        "state_description": "Resting on the short keeper's cart, shut tight, with an absolutely blank metal surface inside the brass label frame.",
+        "state_features": {},
+        "associated_character": "Short Route Keeper",
+        "associated_environment": "floating_archive"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_014/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. An extremely heavy ancient book bound in deep-red leather with an inlaid, extremely thick square brass label frame on its cover. Resting on the short keeper's cart, shut tight, with an absolutely blank metal surface inside the brass label frame."
+        }
+      },
+      "associated_character_id": "t2v_mem_014:character:2",
+      "associated_environment_id": "t2v_mem_014:environment:0"
+    },
+    {
+      "id": "t2v_mem_014:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "brown_utility_cargo_cords",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "brown_utility_cargo_cords",
+        "category": "prop",
+        "static_features": "Extremely thick brown utility cargo cords made of heavy hemp fibers.",
+        "state_description": "Tied extremely neatly and securely around each cart, with every knot tied neatly.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "floating_archive"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_014/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Extremely thick brown utility cargo cords made of heavy hemp fibers. Tied extremely neatly and securely around each cart, with every knot tied neatly."
+        }
+      },
+      "associated_environment_id": "t2v_mem_014:environment:0"
+    },
+    {
+      "id": "t2v_mem_014:noteworthy:2",
+      "kind": "noteworthy",
+      "source_identifier": "floating_book_carts",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "floating_book_carts",
+        "category": "prop",
+        "static_features": "Small floating book carts designed to carry heavy books and cargo across aerial archive spaces.",
+        "state_description": "Hovering steadily in mid-air above the cloud floor, with each cart being pushed by one of the route keepers.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "floating_archive"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_014/images/noteworthy_02/primary.png",
+          "description": "primary identity reference. Small floating book carts designed to carry heavy books and cargo across aerial archive spaces. Hovering steadily in mid-air above the cloud floor, with each cart being pushed by one of the route keepers."
+        }
+      },
+      "associated_environment_id": "t2v_mem_014:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_014:noteworthy:0",
+      "predicate": "initially_on_short_keepers_instance_of",
+      "object": "t2v_mem_014:noteworthy:2"
+    },
+    {
+      "subject": "t2v_mem_014:noteworthy:1",
+      "predicate": "secures_cargo_on",
+      "object": "t2v_mem_014:noteworthy:2"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes.",
+  "reference_notes": "The cart image is a type reference: the scene contains THREE carts, one per keeper, not one shared cart. The deep-red brass-label book is on the short keeper cart only. The brown cord image defines material, not a separate carried bundle; these cords are attached to the carts. Portrait canvas sizes do not define physical height."
+}

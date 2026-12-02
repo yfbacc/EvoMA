@@ -1,0 +1,87 @@
+{
+  "case_id": "t2v_stream_edit_010",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_010:character:0",
+      "kind": "character",
+      "source_identifier": "Gardener Mei",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Gardener Mei",
+        "is_visible": true,
+        "static_features": "An East Asian woman with warm olive skin, almond-shaped dark brown eyes, soft facial features, and gray hair gathered into one practical braid.",
+        "state_description": "She wears a wide natural-straw gardening hat, olive work shirt, durable green gardening overalls, a beige canvas utility apron, fitted green gardening gloves, and sturdy dark rubber boots.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_010/images/character_00/front.png",
+          "description": "front identity reference. An East Asian woman with warm olive skin, almond-shaped dark brown eyes, soft facial features, and gray hair gathered into one practical braid. She wears a wide natural-straw gardening hat, olive work shirt, durable green gardening overalls, a beige canvas utility apron, fitted green gardening gloves, and sturdy dark rubber boots."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_010/images/character_00/side.png",
+          "description": "side identity reference. An East Asian woman with warm olive skin, almond-shaped dark brown eyes, soft facial features, and gray hair gathered into one practical braid. She wears a wide natural-straw gardening hat, olive work shirt, durable green gardening overalls, a beige canvas utility apron, fitted green gardening gloves, and sturdy dark rubber boots."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_010/images/character_00/back.png",
+          "description": "back identity reference. An East Asian woman with warm olive skin, almond-shaped dark brown eyes, soft facial features, and gray hair gathered into one practical braid. She wears a wide natural-straw gardening hat, olive work shirt, durable green gardening overalls, a beige canvas utility apron, fitted green gardening gloves, and sturdy dark rubber boots."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_010:environment:0",
+      "kind": "environment",
+      "source_identifier": "Community Garden",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Community Garden",
+        "location_type": "exterior",
+        "static_features": "An outdoor community garden layout featuring orderly raised wooden vegetable beds lined with low green herbs, a central red brick path running between the beds, and a garden shed in a fixed position in the background.",
+        "state_description": "Fresh post-rain atmosphere immediately following a summer shower. The soil and red brick path are noticeably wet and glistening under soft, diffused post-shower daylight.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_010/images/environment_00/primary.png",
+          "description": "primary identity reference. An outdoor community garden layout featuring orderly raised wooden vegetable beds lined with low green herbs, a central red brick path running between the beds, and a garden shed in a fixed position in the background. Fresh post-rain atmosphere immediately following a summer shower. The soil and red brick path are noticeably wet and glistening under soft, diffused post-shower daylight."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_010:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "red_metal_wheelbarrow",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "red_metal_wheelbarrow",
+        "category": "prop",
+        "static_features": "Red metal gardening wheelbarrow",
+        "state_description": "Rests stationary beside the wet brick path.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Community Garden"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_010/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Red metal gardening wheelbarrow Rests stationary beside the wet brick path."
+        }
+      },
+      "associated_environment_id": "t2v_stream_edit_010:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_010:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_010:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 contains Mei's natural-straw hat, the red wheelbarrow, and only low green herbs. The hat, wheelbarrow, and tulip edits begin at shots 2, 5, and 8."
+  ]
+}

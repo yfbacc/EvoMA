@@ -1,0 +1,1 @@
+"""EvoVideo-Interactive benchmark."""
