@@ -1,0 +1,93 @@
+{
+  "case_id": "t2v_stream_edit_020",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_020:character:0",
+      "kind": "character",
+      "source_identifier": "June",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "June",
+        "is_visible": true,
+        "static_features": "A female emergency responder in her early 30s with an athletic, lean build, a strong jawline, sharp facial features, dark brown eyes, and dark hair tied back securely into a low bun.",
+        "state_description": "Wearing a bright high-visibility yellow waterproof rescue vest with silver reflective strips over a fitted dark-navy waterproof rescue top, dark cargo pants, and black flood boots.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_020/images/character_00/front.png",
+          "description": "front identity reference. A female emergency responder in her early 30s with an athletic, lean build, a strong jawline, sharp facial features, dark brown eyes, and dark hair tied back securely into a low bun. Wearing a bright high-visibility yellow waterproof rescue vest with silver reflective strips over a fitted dark-navy waterproof rescue top, dark cargo pants, and black flood boots."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_020/images/character_00/side.png",
+          "description": "side identity reference. A female emergency responder in her early 30s with an athletic, lean build, a strong jawline, sharp facial features, dark brown eyes, and dark hair tied back securely into a low bun. Wearing a bright high-visibility yellow waterproof rescue vest with silver reflective strips over a fitted dark-navy waterproof rescue top, dark cargo pants, and black flood boots."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_020/images/character_00/back.png",
+          "description": "back identity reference. A female emergency responder in her early 30s with an athletic, lean build, a strong jawline, sharp facial features, dark brown eyes, and dark hair tied back securely into a low bun. Wearing a bright high-visibility yellow waterproof rescue vest with silver reflective strips over a fitted dark-navy waterproof rescue top, dark cargo pants, and black flood boots."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_020:environment:0",
+      "kind": "environment",
+      "source_identifier": "Historic Library Reading Hall",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Historic Library Reading Hall",
+        "location_type": "interior",
+        "static_features": "A grand historic library reading hall with high ceilings, intricate woodwork, and tall oak bookcases arranged along a straight central aisle. A prominent clock is affixed to a prominent wall, establishing spatial continuity.",
+        "state_description": "The hall is inundated with clear, shallow floodwater rising just above ankle height across the floor. Floating books drift on the surface, creating crisp reflections of the tall wooden shelves under cinematic interior ambient lighting.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_020/images/environment_00/primary.png",
+          "description": "primary identity reference. A grand historic library reading hall with high ceilings, intricate woodwork, and tall oak bookcases arranged along a straight central aisle. A prominent clock is affixed to a prominent wall, establishing spatial continuity. The hall is inundated with clear, shallow floodwater rising just above ankle height across the floor. Floating books drift on the surface, creating crisp reflections of the tall wooden shelves under cinematic interior ambient lighting."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_020:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "red_inflatable_rescue_raft",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "red_inflatable_rescue_raft",
+        "category": "prop",
+        "static_features": "Red inflatable rescue raft.",
+        "state_description": "Floats beside the central aisle in shallow clear water.",
+        "state_features": {},
+        "associated_character": "June",
+        "associated_environment": "Historic Library Reading Hall"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_020/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Red inflatable rescue raft. Floats beside the central aisle in shallow clear water."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_020:character:0",
+      "associated_environment_id": "t2v_stream_edit_020:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_020:noteworthy:0",
+      "predicate": "used_by",
+      "object": "t2v_stream_edit_020:character:0"
+    },
+    {
+      "subject": "t2v_stream_edit_020:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_020:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 has June alone, the red raft, and clear ankle-deep water. Omar, skiff, high-water, and corrected-low-water edits begin at shots 2, 4, 6, and 8."
+  ]
+}

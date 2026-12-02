@@ -1,0 +1,159 @@
+{
+  "case_id": "t2v_mem_011",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_011:character:0",
+      "kind": "character",
+      "source_identifier": "Tallest Conservator",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Tallest Conservator",
+        "is_visible": true,
+        "static_features": "A young adult in their early twenties with a tall, slender physique, sharp facial features, short neat brown hair, warm brown eyes, and a fair complexion.",
+        "state_description": "Wears an extremely vibrant, chunky red knit sweater with prominent ribbed textures over dark utility trousers.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_011/images/character_00/front.png",
+          "description": "front identity reference. A young adult in their early twenties with a tall, slender physique, sharp facial features, short neat brown hair, warm brown eyes, and a fair complexion. Wears an extremely vibrant, chunky red knit sweater with prominent ribbed textures over dark utility trousers."
+        },
+        "side": {
+          "path": "cases/t2v_mem_011/images/character_00/side.png",
+          "description": "side identity reference. A young adult in their early twenties with a tall, slender physique, sharp facial features, short neat brown hair, warm brown eyes, and a fair complexion. Wears an extremely vibrant, chunky red knit sweater with prominent ribbed textures over dark utility trousers."
+        },
+        "back": {
+          "path": "cases/t2v_mem_011/images/character_00/back.png",
+          "description": "back identity reference. A young adult in their early twenties with a tall, slender physique, sharp facial features, short neat brown hair, warm brown eyes, and a fair complexion. Wears an extremely vibrant, chunky red knit sweater with prominent ribbed textures over dark utility trousers."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_011:character:1",
+      "kind": "character",
+      "source_identifier": "Medium-Height Conservator",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Medium-Height Conservator",
+        "is_visible": true,
+        "static_features": "A young adult of medium height with a lean athletic frame, rounded face, animated dark eyes, high cheekbones, and short wavy black hair.",
+        "state_description": "Wears a bright green down vest layered over a long-sleeved beige shirt and sturdy work pants.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_011/images/character_01/front.png",
+          "description": "front identity reference. A young adult of medium height with a lean athletic frame, rounded face, animated dark eyes, high cheekbones, and short wavy black hair. Wears a bright green down vest layered over a long-sleeved beige shirt and sturdy work pants."
+        },
+        "side": {
+          "path": "cases/t2v_mem_011/images/character_01/side.png",
+          "description": "side identity reference. A young adult of medium height with a lean athletic frame, rounded face, animated dark eyes, high cheekbones, and short wavy black hair. Wears a bright green down vest layered over a long-sleeved beige shirt and sturdy work pants."
+        },
+        "back": {
+          "path": "cases/t2v_mem_011/images/character_01/back.png",
+          "description": "back identity reference. A young adult of medium height with a lean athletic frame, rounded face, animated dark eyes, high cheekbones, and short wavy black hair. Wears a bright green down vest layered over a long-sleeved beige shirt and sturdy work pants."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_011:character:2",
+      "kind": "character",
+      "source_identifier": "Shortest Conservator",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "Shortest Conservator",
+        "is_visible": true,
+        "static_features": "A short-statured adult woman in her twenties with a compact adult physique, soft mature facial contours, brown eyes and shoulder-length brown hair.",
+        "state_description": "Wears a very wide long deep-blue wool scarf loosely draped over her shoulders, with both long ends hanging down the FRONT to around her knees. Tan long-sleeved top, fitted brown trousers and brown boots.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_011/images/character_02/front.png",
+          "description": "front identity reference. A short-statured adult woman in her twenties with a compact adult physique, soft mature facial contours, brown eyes and shoulder-length brown hair. Wears a very wide long deep-blue wool scarf loosely draped over her shoulders, with both long ends hanging down the FRONT to around her knees. Tan long-sleeved top, fitted brown trousers and brown boots."
+        },
+        "side": {
+          "path": "cases/t2v_mem_011/images/character_02/side.png",
+          "description": "side identity reference. A short-statured adult woman in her twenties with a compact adult physique, soft mature facial contours, brown eyes and shoulder-length brown hair. Wears a very wide long deep-blue wool scarf loosely draped over her shoulders, with both long ends hanging down the FRONT to around her knees. Tan long-sleeved top, fitted brown trousers and brown boots."
+        },
+        "back": {
+          "path": "cases/t2v_mem_011/images/character_02/back.png",
+          "description": "back identity reference. A short-statured adult woman in her twenties with a compact adult physique, soft mature facial contours, brown eyes and shoulder-length brown hair. Wears a very wide long deep-blue wool scarf loosely draped over her shoulders, with both long ends hanging down the FRONT to around her knees. Tan long-sleeved top, fitted brown trousers and brown boots."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_011:environment:0",
+      "kind": "environment",
+      "source_identifier": "clock_tower_terrace",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "clock_tower_terrace",
+        "location_type": "exterior",
+        "static_features": "A detailed clock-tower terrace featuring mossy stone steps, surrounding clock tower architectural elements, a roof lined with decorative tiles, and a massive antique brass bell hanging nearby.",
+        "state_description": "Bathed in high-saturation golden afternoon light under a light breeze. The massive antique brass bell hangs completely still.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_011/images/environment_00/primary.png",
+          "description": "primary identity reference. A detailed clock-tower terrace featuring mossy stone steps, surrounding clock tower architectural elements, a roof lined with decorative tiles, and a massive antique brass bell hanging nearby. Bathed in high-saturation golden afternoon light under a light breeze. The massive antique brass bell hangs completely still."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_011:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "yellow_display_kite",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "yellow_display_kite",
+        "category": "prop",
+        "static_features": "Massively huge, bright yellow display kite with a wooden frame and three long, distinct colored fabric tails (red, green, and blue) attached to the bottom.",
+        "state_description": "Held by the three conservators on the terrace; its three colored fabric tails flutter independently and completely separated in the light breeze.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "clock_tower_terrace"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_011/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Massively huge, bright yellow display kite with a wooden frame and three long, distinct colored fabric tails (red, green, and blue) attached to the bottom. Held by the three conservators on the terrace; its three colored fabric tails flutter independently and completely separated in the light breeze."
+        }
+      },
+      "associated_environment_id": "t2v_mem_011:environment:0"
+    },
+    {
+      "id": "t2v_mem_011:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "black_wooden_clock_pointer",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "black_wooden_clock_pointer",
+        "category": "prop",
+        "static_features": "Long, solid black wooden clock pointer featuring a rounded triangular decorative end.",
+        "state_description": "Perfectly intact, resting neatly beside the conservators on the mossy stone steps.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "clock_tower_terrace"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_011/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Long, solid black wooden clock pointer featuring a rounded triangular decorative end. Perfectly intact, resting neatly beside the conservators on the mossy stone steps."
+        }
+      },
+      "associated_environment_id": "t2v_mem_011:environment:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes.",
+  "reference_notes": "Portrait framing does not encode relative heights. In shared scenes Tallest Conservator is tallest, Medium-Height Conservator is medium height, Shortest Conservator is shortest. All three are adults."
+}

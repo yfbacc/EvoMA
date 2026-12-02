@@ -1,0 +1,89 @@
+{
+  "case_id": "t2v_stream_edit_011",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_011:character:0",
+      "kind": "character",
+      "source_identifier": "Mina",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Mina",
+        "is_visible": true,
+        "static_features": "A female figure skater with a slender, athletic build, smooth light skin, delicate facial features, and dark brown hair.",
+        "state_description": "Wearing a fitted silver sleeveless figure skating costume crafted from metallic shimmering fabric, with her hair neatly tied back into a secure bun.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_011/images/character_00/front.png",
+          "description": "front identity reference. A female figure skater with a slender, athletic build, smooth light skin, delicate facial features, and dark brown hair. Wearing a fitted silver sleeveless figure skating costume crafted from metallic shimmering fabric, with her hair neatly tied back into a secure bun."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_011/images/character_00/side.png",
+          "description": "side identity reference. A female figure skater with a slender, athletic build, smooth light skin, delicate facial features, and dark brown hair. Wearing a fitted silver sleeveless figure skating costume crafted from metallic shimmering fabric, with her hair neatly tied back into a secure bun."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_011/images/character_00/back.png",
+          "description": "back identity reference. A female figure skater with a slender, athletic build, smooth light skin, delicate facial features, and dark brown hair. Wearing a fitted silver sleeveless figure skating costume crafted from metallic shimmering fabric, with her hair neatly tied back into a secure bun."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_011:character:1",
+      "kind": "character",
+      "source_identifier": "Oren",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Oren",
+        "is_visible": true,
+        "static_features": "A male figure skater with a tall, lean, and muscular frame, sharp jawline, and short black hair.",
+        "state_description": "Wearing a form-fitting dark long-sleeved figure skating outfit tailored for athletic movement on the ice.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_011/images/character_01/front.png",
+          "description": "front identity reference. A male figure skater with a tall, lean, and muscular frame, sharp jawline, and short black hair. Wearing a form-fitting dark long-sleeved figure skating outfit tailored for athletic movement on the ice."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_011/images/character_01/side.png",
+          "description": "side identity reference. A male figure skater with a tall, lean, and muscular frame, sharp jawline, and short black hair. Wearing a form-fitting dark long-sleeved figure skating outfit tailored for athletic movement on the ice."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_011/images/character_01/back.png",
+          "description": "back identity reference. A male figure skater with a tall, lean, and muscular frame, sharp jawline, and short black hair. Wearing a form-fitting dark long-sleeved figure skating outfit tailored for athletic movement on the ice."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_011:environment:0",
+      "kind": "environment",
+      "source_identifier": "indoor_ice_rink",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "indoor_ice_rink",
+        "location_type": "interior",
+        "static_features": "An indoor ice arena featuring a large, smooth ice rink floor surrounded by standard perimeter rink boards with glass paneling above. The layout represents an empty indoor arena space with surrounding walls and fixed arena architecture.",
+        "state_description": "Bright, neutral arena overhead lighting illuminates the clear ice surface evenly, casting distinct reflections across the smooth ice.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_011/images/environment_00/primary.png",
+          "description": "primary identity reference. An indoor ice arena featuring a large, smooth ice rink floor surrounded by standard perimeter rink boards with glass paneling above. The layout represents an empty indoor arena space with surrounding walls and fixed arena architecture. Bright, neutral arena overhead lighting illuminates the clear ice surface evenly, casting distinct reflections across the smooth ice."
+        }
+      }
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 contains both skaters, Mina's silver sleeveless costume, an empty ice surface, and neutral arena light. The costume, lantern, and lighting edits begin at shots 2, 5, and 8.",
+    "Skate marks are a transient continuity trace and intentionally have no isolated object reference."
+  ]
+}

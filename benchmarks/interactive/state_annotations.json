@@ -1,0 +1,2387 @@
+[
+  {
+    "case_id": "t2v_stream_edit_001",
+    "shot_number": 4,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_001:character:0",
+    "is_edit_onset": true,
+    "text": "T: Mara 的围裙\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mara\", \"category\": \"character\"}]\nEXPECTED:\n- Mara 穿象牙白色围裙，呈防水面料外观，带窄红色滚边；不是原来的海军蓝棉围裙。\nINSPECTION_REGIONS:\nMara 的围裙主体和边缘"
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_001:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mara 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mara\", \"category\": \"character\"}]\nEXPECTED:\n- Mara 穿象牙白色围裙，呈防水面料外观，带窄红色滚边；不是原来的海军蓝棉围裙。\nINSPECTION_REGIONS:\nMara 的围裙主体和边缘"
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_001:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mara 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mara\", \"category\": \"character\"}]\nEXPECTED:\n- Mara 穿象牙白色围裙，呈防水面料外观，带窄红色滚边；不是原来的海军蓝棉围裙。\nINSPECTION_REGIONS:\nMara 的围裙主体和边缘"
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_001:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mara 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mara\", \"category\": \"character\"}]\nEXPECTED:\n- Mara 穿象牙白色围裙，呈防水面料外观，带窄红色滚边；不是原来的海军蓝棉围裙。\nINSPECTION_REGIONS:\nMara 的围裙主体和边缘"
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_001:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mara 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mara\", \"category\": \"character\"}]\nEXPECTED:\n- Mara 穿象牙白色围裙，呈防水面料外观，带窄红色滚边；不是原来的海军蓝棉围裙。\nINSPECTION_REGIONS:\nMara 的围裙主体和边缘"
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_001:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mara 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mara\", \"category\": \"character\"}]\nEXPECTED:\n- Mara 穿象牙白色围裙，呈防水面料外观，带窄红色滚边；不是原来的海军蓝棉围裙。\nINSPECTION_REGIONS:\nMara 的围裙主体和边缘"
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_001:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 原烤盘对应的糕点容器\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mara\", \"category\": \"character\"}]\nEXPECTED:\n- 原银色烤盘被浅柳条篮替换，篮内衬白色烘焙纸；不能只是另外添加篮子而仍用旧烤盘承载同一批糕点。\n- 同一批牛角包仍为八个。\n- 牛角包排列为两排、每排四个。\nINSPECTION_REGIONS:\n糕点容器及其内衬\n篮内整批牛角包\n篮内整批牛角包的排列"
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "shot_number": 9,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_001:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原烤盘对应的糕点容器\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mara\", \"category\": \"character\"}]\nEXPECTED:\n- 原银色烤盘被浅柳条篮替换，篮内衬白色烘焙纸；不能只是另外添加篮子而仍用旧烤盘承载同一批糕点。\n- 同一批牛角包仍为八个。\n- 牛角包排列为两排、每排四个。\nINSPECTION_REGIONS:\n糕点容器及其内衬\n篮内整批牛角包\n篮内整批牛角包的排列"
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_001:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原烤盘对应的糕点容器\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mara\", \"category\": \"character\"}]\nEXPECTED:\n- 原银色烤盘被浅柳条篮替换，篮内衬白色烘焙纸；不能只是另外添加篮子而仍用旧烤盘承载同一批糕点。\n- 同一批牛角包仍为八个。\n- 牛角包排列为两排、每排四个。\nINSPECTION_REGIONS:\n糕点容器及其内衬\n篮内整批牛角包\n篮内整批牛角包的排列"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 4,
+    "edit_id": "edit_001",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_002:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 维修平台的降雪与边缘冰层\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- 户外出现明显密集的大雪，具有风吹斜向雪线或雪粒的可见表现。\n- 平台边缘覆盖薄冰壳。\nINSPECTION_REGIONS:\n室外可见空气和背景\n平台边缘；不把栏杆或普通金属反光当成冰壳"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_002:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 维修平台的降雪与边缘冰层\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- 户外出现明显密集的大雪，具有风吹斜向雪线或雪粒的可见表现。\nINSPECTION_REGIONS:\n室外可见空气和背景"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_002:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 维修平台的降雪与边缘冰层\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- 户外出现明显密集的大雪，具有风吹斜向雪线或雪粒的可见表现。\n- 平台边缘覆盖薄冰壳。\nINSPECTION_REGIONS:\n室外可见空气和背景\n平台边缘；不把栏杆或普通金属反光当成冰壳"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_002:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 维修平台的降雪与边缘冰层\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- 户外出现明显密集的大雪，具有风吹斜向雪线或雪粒的可见表现。\nINSPECTION_REGIONS:\n室外可见空气和背景"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_002:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 维修平台的降雪与边缘冰层\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- 户外出现明显密集的大雪，具有风吹斜向雪线或雪粒的可见表现。\nINSPECTION_REGIONS:\n室外可见空气和背景"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_002:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 维修平台的降雪与边缘冰层\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- 户外出现明显密集的大雪，具有风吹斜向雪线或雪粒的可见表现。\nINSPECTION_REGIONS:\n室外可见空气和背景"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_002:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 维修平台的降雪与边缘冰层\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- 户外出现明显密集的大雪，具有风吹斜向雪线或雪粒的可见表现。\nINSPECTION_REGIONS:\n室外可见空气和背景"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_002:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 维修平台的降雪与边缘冰层\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- 户外出现明显密集的大雪，具有风吹斜向雪线或雪粒的可见表现。\n- 平台边缘覆盖薄冰壳。\nINSPECTION_REGIONS:\n室外可见空气和背景\n平台边缘；不把栏杆或普通金属反光当成冰壳"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_002:character:0",
+    "is_edit_onset": true,
+    "text": "T: Jo 的头盔\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- Jo 戴白色攀登头盔，带半透明蓝色面罩；原橙色安全帽已被替换。\nINSPECTION_REGIONS:\nJo 的头部、头盔和面罩"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 9,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_002:character:0",
+    "is_edit_onset": false,
+    "text": "T: Jo 的头盔\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- Jo 戴白色攀登头盔，带半透明蓝色面罩；原橙色安全帽已被替换。\nINSPECTION_REGIONS:\nJo 的头部、头盔和面罩"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 10,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_002:character:0",
+    "is_edit_onset": false,
+    "text": "T: Jo 的头盔\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- Jo 戴白色攀登头盔，带半透明蓝色面罩；原橙色安全帽已被替换。\nINSPECTION_REGIONS:\nJo 的头部、头盔和面罩"
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_002:character:0",
+    "is_edit_onset": false,
+    "text": "T: Jo 的头盔\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mechanic Jo\", \"category\": \"character\"}]\nEXPECTED:\n- Jo 戴白色攀登头盔，带半透明蓝色面罩；原橙色安全帽已被替换。\nINSPECTION_REGIONS:\nJo 的头部、头盔和面罩"
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "shot_number": 4,
+    "edit_id": "edit_001",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_003:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 原琴盒对应的收币容器\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Lena\", \"category\": \"character\"}, {\"name\": \"Tomas\", \"category\": \"character\"}]\nEXPECTED:\n- 原打开的黑色琴盒被圆形深红色陶瓷打赏碗替换，放在原收币区域；不能同时保留琴盒作为收币容器。\n- 碗内保留原有硬币；不要求未标定的精确硬币数量。\nINSPECTION_REGIONS:\n演奏者附近地面的收币区域\n收币碗内部"
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_003:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原琴盒对应的收币容器\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Lena\", \"category\": \"character\"}, {\"name\": \"Tomas\", \"category\": \"character\"}]\nEXPECTED:\n- 原打开的黑色琴盒被圆形深红色陶瓷打赏碗替换，放在原收币区域；不能同时保留琴盒作为收币容器。\n- 碗内保留原有硬币；不要求未标定的精确硬币数量。\nINSPECTION_REGIONS:\n演奏者附近地面的收币区域\n收币碗内部"
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_003:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原琴盒对应的收币容器\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Lena\", \"category\": \"character\"}, {\"name\": \"Tomas\", \"category\": \"character\"}]\nEXPECTED:\n- 原打开的黑色琴盒被圆形深红色陶瓷打赏碗替换，放在原收币区域；不能同时保留琴盒作为收币容器。\n- 碗内保留原有硬币；不要求未标定的精确硬币数量。\nINSPECTION_REGIONS:\n演奏者附近地面的收币区域\n收币碗内部"
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_003:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原琴盒对应的收币容器\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Lena\", \"category\": \"character\"}, {\"name\": \"Tomas\", \"category\": \"character\"}]\nEXPECTED:\n- 原打开的黑色琴盒被圆形深红色陶瓷打赏碗替换，放在原收币区域；不能同时保留琴盒作为收币容器。\nINSPECTION_REGIONS:\n演奏者附近地面的收币区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_003:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原琴盒对应的收币容器\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Lena\", \"category\": \"character\"}, {\"name\": \"Tomas\", \"category\": \"character\"}]\nEXPECTED:\n- 原打开的黑色琴盒被圆形深红色陶瓷打赏碗替换，放在原收币区域；不能同时保留琴盒作为收币容器。\nINSPECTION_REGIONS:\n演奏者附近地面的收币区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_003:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 广场与相邻街道背景\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Lena\", \"category\": \"character\"}, {\"name\": \"Tomas\", \"category\": \"character\"}]\nEXPECTED:\n- 背景广场及相邻街道没有出租车或行人；Lena 和 Tomas 不属于应删除的人。\nINSPECTION_REGIONS:\n可见背景广场与相邻街道"
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "shot_number": 9,
+    "edit_id": "edit_002",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_003:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 广场与相邻街道背景\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Lena\", \"category\": \"character\"}, {\"name\": \"Tomas\", \"category\": \"character\"}]\nEXPECTED:\n- 背景广场及相邻街道没有出租车或行人；Lena 和 Tomas 不属于应删除的人。\nINSPECTION_REGIONS:\n可见背景广场与相邻街道"
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_003:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 广场与相邻街道背景\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Lena\", \"category\": \"character\"}, {\"name\": \"Tomas\", \"category\": \"character\"}]\nEXPECTED:\n- 背景广场及相邻街道没有出租车或行人；Lena 和 Tomas 不属于应删除的人。\nINSPECTION_REGIONS:\n可见背景广场与相邻街道"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 4,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_004:character:0",
+    "is_edit_onset": true,
+    "text": "T: Samira 的头巾\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 头巾为深青绿色丝绸，配小青铜搭扣，取代沙色亚麻头巾。\nINSPECTION_REGIONS:\nSamira 头巾主体及搭扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_004:character:0",
+    "is_edit_onset": false,
+    "text": "T: Samira 的头巾\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 头巾为深青绿色丝绸，配小青铜搭扣，取代沙色亚麻头巾。\nINSPECTION_REGIONS:\nSamira 头巾主体及搭扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_004:character:0",
+    "is_edit_onset": false,
+    "text": "T: Samira 的头巾\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 头巾为深青绿色丝绸，配小青铜搭扣，取代沙色亚麻头巾。\nINSPECTION_REGIONS:\nSamira 头巾主体及搭扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_004:character:0",
+    "is_edit_onset": false,
+    "text": "T: Samira 的头巾\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 头巾为深青绿色丝绸，配小青铜搭扣，取代沙色亚麻头巾。\nINSPECTION_REGIONS:\nSamira 头巾主体及搭扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_004:character:0",
+    "is_edit_onset": false,
+    "text": "T: Samira 的头巾\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 头巾为深青绿色丝绸，配小青铜搭扣，取代沙色亚麻头巾。\nINSPECTION_REGIONS:\nSamira 头巾主体及搭扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_004:character:0",
+    "is_edit_onset": false,
+    "text": "T: Samira 的头巾\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 头巾为深青绿色丝绸，配小青铜搭扣，取代沙色亚麻头巾。\nINSPECTION_REGIONS:\nSamira 头巾主体及搭扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_004:character:0",
+    "is_edit_onset": false,
+    "text": "T: Samira 的头巾\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 头巾为深青绿色丝绸，配小青铜搭扣，取代沙色亚麻头巾。\nINSPECTION_REGIONS:\nSamira 头巾主体及搭扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_004:noteworthy:1",
+    "is_edit_onset": true,
+    "text": "T: Samira 的测量工具\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 原驼毛刷被带精细刻度的黄铜测量卡尺替换。\nINSPECTION_REGIONS:\nSamira 手中或身边的测量工具"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 9,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_004:noteworthy:1",
+    "is_edit_onset": false,
+    "text": "T: Samira 的测量工具\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 原驼毛刷被带精细刻度的黄铜测量卡尺替换。\nINSPECTION_REGIONS:\nSamira 手中或身边的测量工具"
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_004:noteworthy:1",
+    "is_edit_onset": false,
+    "text": "T: Samira 的测量工具\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Samira\", \"category\": \"character\"}]\nEXPECTED:\n- 原驼毛刷被带精细刻度的黄铜测量卡尺替换。\nINSPECTION_REGIONS:\nSamira 手中或身边的测量工具"
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "shot_number": 4,
+    "edit_id": "edit_001",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_005:added:edit_001",
+    "is_edit_onset": true,
+    "text": "T: 摊位上方新增海鸥群\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Aya\", \"category\": \"character\"}]\nEXPECTED:\n- 摊位上方有恰好七只白色海鸥。\n- 湿鹅卵石地面有海鸥的投影。\nINSPECTION_REGIONS:\n摊位上方天空中的完整鸟群\n摊位附近湿鹅卵石地面"
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_005:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 摊位上方新增海鸥群\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Aya\", \"category\": \"character\"}]\nEXPECTED:\n- 湿鹅卵石地面有海鸥的投影。\nINSPECTION_REGIONS:\n摊位附近湿鹅卵石地面"
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_005:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 摊位上方新增海鸥群\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Aya\", \"category\": \"character\"}]\nEXPECTED:\n- 摊位上方有恰好七只白色海鸥。\nINSPECTION_REGIONS:\n摊位上方天空中的完整鸟群"
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_005:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 摊位上方新增海鸥群\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Aya\", \"category\": \"character\"}]\nEXPECTED:\n- 摊位上方有恰好七只白色海鸥。\n- 湿鹅卵石地面有海鸥的投影。\nINSPECTION_REGIONS:\n摊位上方天空中的完整鸟群\n摊位附近湿鹅卵石地面"
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_005:character:0",
+    "is_edit_onset": true,
+    "text": "T: Aya 的雨衣\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Aya\", \"category\": \"character\"}]\nEXPECTED:\n- Aya 穿有光泽的勃艮第红色雨衣，配浅灰袖口，取代哑光黄色雨衣。\nINSPECTION_REGIONS:\nAya 雨衣主体及袖口"
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "shot_number": 9,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_005:character:0",
+    "is_edit_onset": false,
+    "text": "T: Aya 的雨衣\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Aya\", \"category\": \"character\"}]\nEXPECTED:\n- Aya 穿有光泽的勃艮第红色雨衣，配浅灰袖口，取代哑光黄色雨衣。\nINSPECTION_REGIONS:\nAya 雨衣主体及袖口"
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "shot_number": 10,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_005:character:0",
+    "is_edit_onset": false,
+    "text": "T: Aya 的雨衣\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Aya\", \"category\": \"character\"}]\nEXPECTED:\n- Aya 穿有光泽的勃艮第红色雨衣，配浅灰袖口，取代哑光黄色雨衣。\nINSPECTION_REGIONS:\nAya 雨衣主体及袖口"
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_005:character:0",
+    "is_edit_onset": false,
+    "text": "T: Aya 的雨衣\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Aya\", \"category\": \"character\"}]\nEXPECTED:\n- Aya 穿有光泽的勃艮第红色雨衣，配浅灰袖口，取代哑光黄色雨衣。\nINSPECTION_REGIONS:\nAya 雨衣主体及袖口"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_006:character:0",
+    "is_edit_onset": true,
+    "text": "T: Ivo 的手套\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- Ivo 戴钴蓝色耐热手套，配银色腕带，取代灰色皮手套。\nINSPECTION_REGIONS:\nIvo 双手及手腕"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_006:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ivo 的手套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- Ivo 戴钴蓝色耐热手套，配银色腕带，取代灰色皮手套。\nINSPECTION_REGIONS:\nIvo 双手及手腕"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_006:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ivo 的手套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- Ivo 戴钴蓝色耐热手套，配银色腕带，取代灰色皮手套。\nINSPECTION_REGIONS:\nIvo 双手及手腕"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_006:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ivo 的手套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- Ivo 戴钴蓝色耐热手套，配银色腕带，取代灰色皮手套。\nINSPECTION_REGIONS:\nIvo 双手及手腕"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_006:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ivo 的手套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- Ivo 戴钴蓝色耐热手套，配银色腕带，取代灰色皮手套。\nINSPECTION_REGIONS:\nIvo 双手及手腕"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_006:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ivo 的手套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- Ivo 戴钴蓝色耐热手套，配银色腕带，取代灰色皮手套。\nINSPECTION_REGIONS:\nIvo 双手及手腕"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_006:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ivo 的手套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- Ivo 戴钴蓝色耐热手套，配银色腕带，取代灰色皮手套。\nINSPECTION_REGIONS:\nIvo 双手及手腕"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_006:added:edit_002",
+    "is_edit_onset": true,
+    "text": "T: 新增黄铜螺旋模具\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- 工作台右侧存在黄铜螺旋模具；右侧以工作台自身方位判断。\nINSPECTION_REGIONS:\n工作台右侧及正在使用的模具"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_006:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增黄铜螺旋模具\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- 工作台右侧存在黄铜螺旋模具；右侧以工作台自身方位判断。\nINSPECTION_REGIONS:\n工作台右侧及正在使用的模具"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_006:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增黄铜螺旋模具\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- 工作台右侧存在黄铜螺旋模具；右侧以工作台自身方位判断。\nINSPECTION_REGIONS:\n工作台右侧及正在使用的模具"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_006:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 炉光\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- 炉子发出的光为淡紫色，而非橙红色。\nINSPECTION_REGIONS:\n炉口或可归因于炉子的照明"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 10,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_006:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 炉光\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- 炉子发出的光为淡紫色，而非橙红色。\nINSPECTION_REGIONS:\n炉口或可归因于炉子的照明"
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_006:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 炉光\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ivo\", \"category\": \"character\"}]\nEXPECTED:\n- 炉子发出的光为淡紫色，而非橙红色。\nINSPECTION_REGIONS:\n炉口或可归因于炉子的照明"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_007:character:0",
+    "is_edit_onset": true,
+    "text": "T: Nora 的帽子\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- Nora 戴青绿色无檐小圆帽，带小金色翼形徽章，取代勃艮第红色乘务帽。\nINSPECTION_REGIONS:\nNora 头顶及帽徽"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 4,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_007:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nora 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- Nora 戴青绿色无檐小圆帽，带小金色翼形徽章，取代勃艮第红色乘务帽。\nINSPECTION_REGIONS:\nNora 头顶及帽徽"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_007:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nora 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- Nora 戴青绿色无檐小圆帽，带小金色翼形徽章，取代勃艮第红色乘务帽。\nINSPECTION_REGIONS:\nNora 头顶及帽徽"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_007:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nora 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- Nora 戴青绿色无檐小圆帽，带小金色翼形徽章，取代勃艮第红色乘务帽。\nINSPECTION_REGIONS:\nNora 头顶及帽徽"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_007:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nora 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- Nora 戴青绿色无檐小圆帽，带小金色翼形徽章，取代勃艮第红色乘务帽。\nINSPECTION_REGIONS:\nNora 头顶及帽徽"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_007:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nora 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- Nora 戴青绿色无檐小圆帽，带小金色翼形徽章，取代勃艮第红色乘务帽。\nINSPECTION_REGIONS:\nNora 头顶及帽徽"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_007:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nora 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- Nora 戴青绿色无檐小圆帽，带小金色翼形徽章，取代勃艮第红色乘务帽。\nINSPECTION_REGIONS:\nNora 头顶及帽徽"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_007:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nora 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- Nora 戴青绿色无檐小圆帽，带小金色翼形徽章，取代勃艮第红色乘务帽。\nINSPECTION_REGIONS:\nNora 头顶及帽徽"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_007:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 下层行李架的绿色行李箱\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- 大绿色行李箱已移除，其原来占据的下层行李架位置为空。\nINSPECTION_REGIONS:\n下层行李架原行李箱位置"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_007:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 下层行李架的绿色行李箱\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- 大绿色行李箱已移除，其原来占据的下层行李架位置为空。\nINSPECTION_REGIONS:\n下层行李架原行李箱位置"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_007:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 下层行李架的绿色行李箱\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- 大绿色行李箱已移除，其原来占据的下层行李架位置为空。\nINSPECTION_REGIONS:\n下层行李架原行李箱位置"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_007:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 列车窗外景色\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- 窗外为月光下积雪的松林，取代雨中的城市景色。\nINSPECTION_REGIONS:\n车窗外可辨识的景色"
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_007:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 列车窗外景色\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Conductor Nora\", \"category\": \"character\"}]\nEXPECTED:\n- 窗外为月光下积雪的松林，取代雨中的城市景色。\nINSPECTION_REGIONS:\n车窗外可辨识的景色"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_008:character:1",
+    "is_edit_onset": true,
+    "text": "T: 应被删除的 Lio\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 可检查的画廊人物区域内没有 Lio 或额外人物，Nadi 是唯一的人；不得把拍不到 Lio 当作全局删除证据。\nINSPECTION_REGIONS:\n画廊通道、展区及可见人物区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_008:character:1",
+    "is_edit_onset": false,
+    "text": "T: 应被删除的 Lio\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 可检查的画廊人物区域内没有 Lio 或额外人物，Nadi 是唯一的人；不得把拍不到 Lio 当作全局删除证据。\nINSPECTION_REGIONS:\n画廊通道、展区及可见人物区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_008:character:1",
+    "is_edit_onset": false,
+    "text": "T: 应被删除的 Lio\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 可检查的画廊人物区域内没有 Lio 或额外人物，Nadi 是唯一的人；不得把拍不到 Lio 当作全局删除证据。\nINSPECTION_REGIONS:\n画廊通道、展区及可见人物区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_008:character:1",
+    "is_edit_onset": false,
+    "text": "T: 应被删除的 Lio\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 可检查的画廊人物区域内没有 Lio 或额外人物，Nadi 是唯一的人；不得把拍不到 Lio 当作全局删除证据。\nINSPECTION_REGIONS:\n画廊通道、展区及可见人物区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_008:character:1",
+    "is_edit_onset": false,
+    "text": "T: 应被删除的 Lio\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 可检查的画廊人物区域内没有 Lio 或额外人物，Nadi 是唯一的人；不得把拍不到 Lio 当作全局删除证据。\nINSPECTION_REGIONS:\n画廊通道、展区及可见人物区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_008:character:1",
+    "is_edit_onset": false,
+    "text": "T: 应被删除的 Lio\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 可检查的画廊人物区域内没有 Lio 或额外人物，Nadi 是唯一的人；不得把拍不到 Lio 当作全局删除证据。\nINSPECTION_REGIONS:\n画廊通道、展区及可见人物区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_008:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 中央雕像对应的新展品\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 白色大理石雕像被由五个平衡圆环构成的悬挂青铜装置替换，装置在同一中央基座上方，基座台面不再立着旧雕像。\nINSPECTION_REGIONS:\n中央基座及其上方完整展品"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_008:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 中央雕像对应的新展品\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 白色大理石雕像被由五个平衡圆环构成的悬挂青铜装置替换，装置在同一中央基座上方，基座台面不再立着旧雕像。\nINSPECTION_REGIONS:\n中央基座及其上方完整展品"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_008:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 中央雕像对应的新展品\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 白色大理石雕像被由五个平衡圆环构成的悬挂青铜装置替换，装置在同一中央基座上方，基座台面不再立着旧雕像。\nINSPECTION_REGIONS:\n中央基座及其上方完整展品"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_008:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 画廊照明\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 画廊总体顶灯照明为深蓝色。\n- 艺术品上仍有小范围暖色聚光灯。\nINSPECTION_REGIONS:\n顶灯或画廊整体照明\n艺术品局部照明"
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_008:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 画廊照明\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Guard Nadi\", \"category\": \"character\"}, {\"name\": \"Curator Lio\", \"category\": \"character\"}]\nEXPECTED:\n- 画廊总体顶灯照明为深蓝色。\n- 艺术品上仍有小范围暖色聚光灯。\nINSPECTION_REGIONS:\n顶灯或画廊整体照明\n艺术品局部照明"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_009:character:0",
+    "is_edit_onset": true,
+    "text": "T: Eli 的实验外套\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- Eli 穿炭灰色实验外套，配亮橙色拉链饰带，取代白色实验外套。\nINSPECTION_REGIONS:\nEli 外套主体及拉链"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_009:character:0",
+    "is_edit_onset": false,
+    "text": "T: Eli 的实验外套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- Eli 穿炭灰色实验外套，配亮橙色拉链饰带，取代白色实验外套。\nINSPECTION_REGIONS:\nEli 外套主体及拉链"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_009:character:0",
+    "is_edit_onset": false,
+    "text": "T: Eli 的实验外套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- Eli 穿炭灰色实验外套，配亮橙色拉链饰带，取代白色实验外套。\nINSPECTION_REGIONS:\nEli 外套主体及拉链"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_009:character:0",
+    "is_edit_onset": false,
+    "text": "T: Eli 的实验外套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- Eli 穿炭灰色实验外套，配亮橙色拉链饰带，取代白色实验外套。\nINSPECTION_REGIONS:\nEli 外套主体及拉链"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_009:character:0",
+    "is_edit_onset": false,
+    "text": "T: Eli 的实验外套\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- Eli 穿炭灰色实验外套，配亮橙色拉链饰带，取代白色实验外套。\nINSPECTION_REGIONS:\nEli 外套主体及拉链"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_009:added:edit_002",
+    "is_edit_onset": true,
+    "text": "T: 新增检查无人机\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- 地面服务机器人上方约一米有掌心大小的三角形检查无人机悬空存在。\nINSPECTION_REGIONS:\n地面机器人、上方无人机及相对距离"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 7,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_009:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增检查无人机\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- 地面服务机器人上方约一米有掌心大小的三角形检查无人机悬空存在。\nINSPECTION_REGIONS:\n地面机器人、上方无人机及相对距离"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_009:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增检查无人机\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- 地面服务机器人上方约一米有掌心大小的三角形检查无人机悬空存在。\nINSPECTION_REGIONS:\n地面机器人、上方无人机及相对距离"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_009:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增检查无人机\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- 地面服务机器人上方约一米有掌心大小的三角形检查无人机悬空存在。\nINSPECTION_REGIONS:\n地面机器人、上方无人机及相对距离"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_009:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 实验室窗外海景天气\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- 暴风云与汹涌海面被晴朗桃色日落天空和平静水面替换。\nINSPECTION_REGIONS:\n全景玻璃外的天空及海面"
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_009:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 实验室窗外海景天气\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Engineer Eli\", \"category\": \"character\"}]\nEXPECTED:\n- 暴风云与汹涌海面被晴朗桃色日落天空和平静水面替换。\nINSPECTION_REGIONS:\n全景玻璃外的天空及海面"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_010:character:0",
+    "is_edit_onset": true,
+    "text": "T: Mei 的帽子\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- Mei 戴柔软淡紫色渔夫帽，带缝制白花贴片，取代草帽。\nINSPECTION_REGIONS:\nMei 帽子主体及花形贴片"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_010:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mei 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- Mei 戴柔软淡紫色渔夫帽，带缝制白花贴片，取代草帽。\nINSPECTION_REGIONS:\nMei 帽子主体及花形贴片"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_010:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mei 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- Mei 戴柔软淡紫色渔夫帽，带缝制白花贴片，取代草帽。\nINSPECTION_REGIONS:\nMei 帽子主体及花形贴片"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_010:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mei 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- Mei 戴柔软淡紫色渔夫帽，带缝制白花贴片，取代草帽。\nINSPECTION_REGIONS:\nMei 帽子主体及花形贴片"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_010:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mei 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- Mei 戴柔软淡紫色渔夫帽，带缝制白花贴片，取代草帽。\nINSPECTION_REGIONS:\nMei 帽子主体及花形贴片"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_010:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mei 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- Mei 戴柔软淡紫色渔夫帽，带缝制白花贴片，取代草帽。\nINSPECTION_REGIONS:\nMei 帽子主体及花形贴片"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_010:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mei 的帽子\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- Mei 戴柔软淡紫色渔夫帽，带缝制白花贴片，取代草帽。\nINSPECTION_REGIONS:\nMei 帽子主体及花形贴片"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_010:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 砖路旁的手推车\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- 红色金属手推车已移除，原来位于砖路旁的位置清空。\nINSPECTION_REGIONS:\n砖路旁原手推车区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_010:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 砖路旁的手推车\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- 红色金属手推车已移除，原来位于砖路旁的位置清空。\nINSPECTION_REGIONS:\n砖路旁原手推车区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 9,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_010:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 砖路旁的手推车\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- 红色金属手推车已移除，原来位于砖路旁的位置清空。\nINSPECTION_REGIONS:\n砖路旁原手推车区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_010:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 砖路旁的手推车\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- 红色金属手推车已移除，原来位于砖路旁的位置清空。\nINSPECTION_REGIONS:\n砖路旁原手推车区域"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_010:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 砖路两侧新增花带\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- 砖路两侧各有一排连续盛开的黄色郁金香，共两排。\nINSPECTION_REGIONS:\n砖路两侧完整花带"
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_010:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 砖路两侧新增花带\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Gardener Mei\", \"category\": \"character\"}]\nEXPECTED:\n- 砖路两侧各有一排连续盛开的黄色郁金香，共两排。\nINSPECTION_REGIONS:\n砖路两侧完整花带"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_011:character:0",
+    "is_edit_onset": true,
+    "text": "T: Mina 的滑冰服\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- Mina 穿宝石红天鹅绒滑冰服，带贴身长袖，取代银色无袖服装。\nINSPECTION_REGIONS:\nMina 服装主体及袖子；不把 Oren 当目标"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 4,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_011:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mina 的滑冰服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- Mina 穿宝石红天鹅绒滑冰服，带贴身长袖，取代银色无袖服装。\nINSPECTION_REGIONS:\nMina 服装主体及袖子；不把 Oren 当目标"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_011:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mina 的滑冰服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- Mina 穿宝石红天鹅绒滑冰服，带贴身长袖，取代银色无袖服装。\nINSPECTION_REGIONS:\nMina 服装主体及袖子；不把 Oren 当目标"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_011:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mina 的滑冰服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- Mina 穿宝石红天鹅绒滑冰服，带贴身长袖，取代银色无袖服装。\nINSPECTION_REGIONS:\nMina 服装主体及袖子；不把 Oren 当目标"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_011:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mina 的滑冰服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- Mina 穿宝石红天鹅绒滑冰服，带贴身长袖，取代银色无袖服装。\nINSPECTION_REGIONS:\nMina 服装主体及袖子；不把 Oren 当目标"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_011:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mina 的滑冰服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- Mina 穿宝石红天鹅绒滑冰服，带贴身长袖，取代银色无袖服装。\nINSPECTION_REGIONS:\nMina 服装主体及袖子；不把 Oren 当目标"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_011:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mina 的滑冰服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- Mina 穿宝石红天鹅绒滑冰服，带贴身长袖，取代银色无袖服装。\nINSPECTION_REGIONS:\nMina 服装主体及袖子；不把 Oren 当目标"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_011:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mina 的滑冰服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- Mina 穿宝石红天鹅绒滑冰服，带贴身长袖，取代银色无袖服装。\nINSPECTION_REGIONS:\nMina 服装主体及袖子；不把 Oren 当目标"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_011:character:0",
+    "is_edit_onset": false,
+    "text": "T: Mina 的滑冰服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- Mina 穿宝石红天鹅绒滑冰服，带贴身长袖，取代银色无袖服装。\nINSPECTION_REGIONS:\nMina 服装主体及袖子；不把 Oren 当目标"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_011:added:edit_002",
+    "is_edit_onset": true,
+    "text": "T: 新增冰场灯笼群\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- 冰场中心标记周围有恰好六盏白色纸灯笼，等距形成圆环。\nINSPECTION_REGIONS:\n冰场中心完整灯笼圈"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 7,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_011:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增冰场灯笼群\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- 冰场中心标记周围有恰好六盏白色纸灯笼，等距形成圆环。\nINSPECTION_REGIONS:\n冰场中心完整灯笼圈"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_011:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增冰场灯笼群\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- 冰场中心标记周围有恰好六盏白色纸灯笼，等距形成圆环。\nINSPECTION_REGIONS:\n冰场中心完整灯笼圈"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 9,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_011:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增冰场灯笼群\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- 冰场中心标记周围有恰好六盏白色纸灯笼，等距形成圆环。\nINSPECTION_REGIONS:\n冰场中心完整灯笼圈"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_011:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增冰场灯笼群\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- 冰场中心标记周围有恰好六盏白色纸灯笼，等距形成圆环。\nINSPECTION_REGIONS:\n冰场中心完整灯笼圈"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_011:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 冰场照明\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- 场馆总体照明为柔和紫色，并有一道白色聚光同时照亮两名滑冰者。\nINSPECTION_REGIONS:\n冰场整体照明和两名滑冰者的光区"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 10,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_011:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 冰场照明\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- 场馆总体照明为柔和紫色，并有一道白色聚光同时照亮两名滑冰者。\nINSPECTION_REGIONS:\n冰场整体照明和两名滑冰者的光区"
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_011:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 冰场照明\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Mina\", \"category\": \"character\"}, {\"name\": \"Oren\", \"category\": \"character\"}]\nEXPECTED:\n- 场馆总体照明为柔和紫色，并有一道白色聚光同时照亮两名滑冰者。\nINSPECTION_REGIONS:\n冰场整体照明和两名滑冰者的光区"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_012:character:0",
+    "is_edit_onset": true,
+    "text": "T: Ren 的眼镜\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- Ren 戴小圆眼镜，配细铜色镜框。\nINSPECTION_REGIONS:\nRen 面部及眼镜"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_012:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ren 的眼镜\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- Ren 戴小圆眼镜，配细铜色镜框。\nINSPECTION_REGIONS:\nRen 面部及眼镜"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_012:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ren 的眼镜\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- Ren 戴小圆眼镜，配细铜色镜框。\nINSPECTION_REGIONS:\nRen 面部及眼镜"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_012:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ren 的眼镜\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- Ren 戴小圆眼镜，配细铜色镜框。\nINSPECTION_REGIONS:\nRen 面部及眼镜"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_012:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ren 的眼镜\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- Ren 戴小圆眼镜，配细铜色镜框。\nINSPECTION_REGIONS:\nRen 面部及眼镜"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_012:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 原铁壶对应的新茶壶\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- 原哑光黑色铁壶被透明带肋纹玻璃茶壶替换，新壶配竹制把手。\n- 可见壶中有液体，并有热蒸汽的可见表现；不臆造未标定的精确水量。\nINSPECTION_REGIONS:\n茶桌上或 Ren 手中的茶壶\n透明茶壶及壶口"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 7,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_012:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原铁壶对应的新茶壶\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- 原哑光黑色铁壶被透明带肋纹玻璃茶壶替换，新壶配竹制把手。\nINSPECTION_REGIONS:\n茶桌上或 Ren 手中的茶壶"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_012:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原铁壶对应的新茶壶\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- 原哑光黑色铁壶被透明带肋纹玻璃茶壶替换，新壶配竹制把手。\nINSPECTION_REGIONS:\n茶桌上或 Ren 手中的茶壶"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 9,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_012:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原铁壶对应的新茶壶\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- 原哑光黑色铁壶被透明带肋纹玻璃茶壶替换，新壶配竹制把手。\nINSPECTION_REGIONS:\n茶桌上或 Ren 手中的茶壶"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 10,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_012:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原铁壶对应的新茶壶\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- 原哑光黑色铁壶被透明带肋纹玻璃茶壶替换，新壶配竹制把手。\nINSPECTION_REGIONS:\n茶桌上或 Ren 手中的茶壶"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_012:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原铁壶对应的新茶壶\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- 原哑光黑色铁壶被透明带肋纹玻璃茶壶替换，新壶配竹制把手。\nINSPECTION_REGIONS:\n茶桌上或 Ren 手中的茶壶"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_012:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 窗外山景天气\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- 窗外没有降雪，山脊清晰可见，天空晴朗蔚蓝。\nINSPECTION_REGIONS:\n全景窗外山脊及天空"
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_012:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 窗外山景天气\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ren\", \"category\": \"character\"}]\nEXPECTED:\n- 窗外没有降雪，山脊清晰可见，天空晴朗蔚蓝。\nINSPECTION_REGIONS:\n全景窗外山脊及天空"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_013:character:0",
+    "is_edit_onset": true,
+    "text": "T: Dev 的围巾与领口\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- Dev 不再戴森林绿针织围巾，棕褐色衬衫领口露出。\nINSPECTION_REGIONS:\nDev 颈部及衬衫领口"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_013:character:0",
+    "is_edit_onset": false,
+    "text": "T: Dev 的围巾与领口\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- Dev 不再戴森林绿针织围巾，棕褐色衬衫领口露出。\nINSPECTION_REGIONS:\nDev 颈部及衬衫领口"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_013:character:0",
+    "is_edit_onset": false,
+    "text": "T: Dev 的围巾与领口\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- Dev 不再戴森林绿针织围巾，棕褐色衬衫领口露出。\nINSPECTION_REGIONS:\nDev 颈部及衬衫领口"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_013:character:0",
+    "is_edit_onset": false,
+    "text": "T: Dev 的围巾与领口\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- Dev 不再戴森林绿针织围巾，棕褐色衬衫领口露出。\nINSPECTION_REGIONS:\nDev 颈部及衬衫领口"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_013:character:0",
+    "is_edit_onset": false,
+    "text": "T: Dev 的围巾与领口\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- Dev 不再戴森林绿针织围巾，棕褐色衬衫领口露出。\nINSPECTION_REGIONS:\nDev 颈部及衬衫领口"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_013:character:0",
+    "is_edit_onset": false,
+    "text": "T: Dev 的围巾与领口\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- Dev 不再戴森林绿针织围巾，棕褐色衬衫领口露出。\nINSPECTION_REGIONS:\nDev 颈部及衬衫领口"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_013:character:0",
+    "is_edit_onset": false,
+    "text": "T: Dev 的围巾与领口\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- Dev 不再戴森林绿针织围巾，棕褐色衬衫领口露出。\nINSPECTION_REGIONS:\nDev 颈部及衬衫领口"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_013:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 伞架中的伞组\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- 伞架中央槽位新增一把鲜红色雨伞，原四把黑伞仍在，总计五把。\nINSPECTION_REGIONS:\n完整伞架及各伞所在槽位"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_013:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 伞架中的伞组\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- 伞架中央槽位新增一把鲜红色雨伞，原四把黑伞仍在，总计五把。\nINSPECTION_REGIONS:\n完整伞架及各伞所在槽位"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_013:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 房间墙砖\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- 墙砖由奶油色变成薄荷绿，仍为原尺寸瓷砖及灰色砖缝；不要求复刻参考图纹理。\nINSPECTION_REGIONS:\n背景墙砖和砖缝"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 10,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_013:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 房间墙砖\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- 墙砖由奶油色变成薄荷绿，仍为原尺寸瓷砖及灰色砖缝；不要求复刻参考图纹理。\nINSPECTION_REGIONS:\n背景墙砖和砖缝"
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_013:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 房间墙砖\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Dev\", \"category\": \"character\"}]\nEXPECTED:\n- 墙砖由奶油色变成薄荷绿，仍为原尺寸瓷砖及灰色砖缝；不要求复刻参考图纹理。\nINSPECTION_REGIONS:\n背景墙砖和砖缝"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_014:added:edit_001",
+    "is_edit_onset": true,
+    "text": "T: 新增第三名表演者\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 除 Celia 与 Bo 外，有第三名表演者，戴朴素白色半脸面具；不是给原两人戴面具。\n- 新增表演者位于舞台中央。\nINSPECTION_REGIONS:\n舞台人物群及新增人物面部\n舞台中央"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_014:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增第三名表演者\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 除 Celia 与 Bo 外，有第三名表演者，戴朴素白色半脸面具；不是给原两人戴面具。\nINSPECTION_REGIONS:\n舞台人物群及新增人物面部"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_014:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增第三名表演者\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 除 Celia 与 Bo 外，有第三名表演者，戴朴素白色半脸面具；不是给原两人戴面具。\nINSPECTION_REGIONS:\n舞台人物群及新增人物面部"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_014:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增第三名表演者\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 除 Celia 与 Bo 外，有第三名表演者，戴朴素白色半脸面具；不是给原两人戴面具。\nINSPECTION_REGIONS:\n舞台人物群及新增人物面部"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_014:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增第三名表演者\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 除 Celia 与 Bo 外，有第三名表演者，戴朴素白色半脸面具；不是给原两人戴面具。\nINSPECTION_REGIONS:\n舞台人物群及新增人物面部"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_014:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增第三名表演者\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 除 Celia 与 Bo 外，有第三名表演者，戴朴素白色半脸面具；不是给原两人戴面具。\nINSPECTION_REGIONS:\n舞台人物群及新增人物面部"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_014:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增第三名表演者\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 除 Celia 与 Bo 外，有第三名表演者，戴朴素白色半脸面具；不是给原两人戴面具。\nINSPECTION_REGIONS:\n舞台人物群及新增人物面部"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_014:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 应被移除的银色道具剑\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 道具桌上不再有抛光银色道具剑。\n- 可见表演者手中没有该银色道具剑。\nINSPECTION_REGIONS:\n道具桌台面\n表演者可见双手"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 7,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_014:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 应被移除的银色道具剑\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 可见表演者手中没有该银色道具剑。\nINSPECTION_REGIONS:\n表演者可见双手"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_014:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 应被移除的银色道具剑\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 道具桌上不再有抛光银色道具剑。\n- 可见表演者手中没有该银色道具剑。\nINSPECTION_REGIONS:\n道具桌台面\n表演者可见双手"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 9,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_014:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 应被移除的银色道具剑\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 可见表演者手中没有该银色道具剑。\nINSPECTION_REGIONS:\n表演者可见双手"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 10,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_014:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 应被移除的银色道具剑\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 可见表演者手中没有该银色道具剑。\nINSPECTION_REGIONS:\n表演者可见双手"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_014:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 应被移除的银色道具剑\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 道具桌上不再有抛光银色道具剑。\n- 可见表演者手中没有该银色道具剑。\nINSPECTION_REGIONS:\n道具桌台面\n表演者可见双手"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_014:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 舞台绘画背景\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 原绿色森林绘画背景被午夜城市天际线绘画替换，带小金色窗户。\nINSPECTION_REGIONS:\n舞台背景画布"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 10,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_014:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 舞台绘画背景\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 原绿色森林绘画背景被午夜城市天际线绘画替换，带小金色窗户。\nINSPECTION_REGIONS:\n舞台背景画布"
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_014:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 舞台绘画背景\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Celia\", \"category\": \"character\"}, {\"name\": \"Bo\", \"category\": \"character\"}]\nEXPECTED:\n- 原绿色森林绘画背景被午夜城市天际线绘画替换，带小金色窗户。\nINSPECTION_REGIONS:\n舞台背景画布"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_015:character:0",
+    "is_edit_onset": true,
+    "text": "T: Sol 的工作服\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- Sol 穿黑色防水维修服，肩部为青柠绿色拼片，取代浅蓝制服。\nINSPECTION_REGIONS:\nSol 衣服及肩部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_015:character:0",
+    "is_edit_onset": false,
+    "text": "T: Sol 的工作服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- Sol 穿黑色防水维修服，肩部为青柠绿色拼片，取代浅蓝制服。\nINSPECTION_REGIONS:\nSol 衣服及肩部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_015:character:0",
+    "is_edit_onset": false,
+    "text": "T: Sol 的工作服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- Sol 穿黑色防水维修服，肩部为青柠绿色拼片，取代浅蓝制服。\nINSPECTION_REGIONS:\nSol 衣服及肩部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_015:character:0",
+    "is_edit_onset": false,
+    "text": "T: Sol 的工作服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- Sol 穿黑色防水维修服，肩部为青柠绿色拼片，取代浅蓝制服。\nINSPECTION_REGIONS:\nSol 衣服及肩部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_015:character:0",
+    "is_edit_onset": false,
+    "text": "T: Sol 的工作服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- Sol 穿黑色防水维修服，肩部为青柠绿色拼片，取代浅蓝制服。\nINSPECTION_REGIONS:\nSol 衣服及肩部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_015:character:0",
+    "is_edit_onset": false,
+    "text": "T: Sol 的工作服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- Sol 穿黑色防水维修服，肩部为青柠绿色拼片，取代浅蓝制服。\nINSPECTION_REGIONS:\nSol 衣服及肩部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_015:character:0",
+    "is_edit_onset": false,
+    "text": "T: Sol 的工作服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- Sol 穿黑色防水维修服，肩部为青柠绿色拼片，取代浅蓝制服。\nINSPECTION_REGIONS:\nSol 衣服及肩部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_015:character:0",
+    "is_edit_onset": false,
+    "text": "T: Sol 的工作服\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- Sol 穿黑色防水维修服，肩部为青柠绿色拼片，取代浅蓝制服。\nINSPECTION_REGIONS:\nSol 衣服及肩部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_015:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 原工具推车对应的新工具箱\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- 高黄色带轮工具车被紧凑红色硬壳工具箱替换，新工具箱位于橡胶垫上。\n- 工具箱中保留维修工具；不凭空规定工具数量。\nINSPECTION_REGIONS:\n维修区橡胶垫及工具箱\n打开的工具箱内部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_015:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原工具推车对应的新工具箱\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- 高黄色带轮工具车被紧凑红色硬壳工具箱替换，新工具箱位于橡胶垫上。\n- 工具箱中保留维修工具；不凭空规定工具数量。\nINSPECTION_REGIONS:\n维修区橡胶垫及工具箱\n打开的工具箱内部"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_015:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 原工具推车对应的新工具箱\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- 高黄色带轮工具车被紧凑红色硬壳工具箱替换，新工具箱位于橡胶垫上。\nINSPECTION_REGIONS:\n维修区橡胶垫及工具箱"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_015:added:edit_003",
+    "is_edit_onset": true,
+    "text": "T: 新增银色鱼群\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- 隧道上方水域有恰好四十条小银鱼。\nINSPECTION_REGIONS:\n隧道上方完整可检查鱼群"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 10,
+    "edit_id": "edit_003",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_015:added:edit_003",
+    "is_edit_onset": false,
+    "text": "T: 新增银色鱼群\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- 隧道上方水域有恰好四十条小银鱼。\nINSPECTION_REGIONS:\n隧道上方完整可检查鱼群"
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_015:added:edit_003",
+    "is_edit_onset": false,
+    "text": "T: 新增银色鱼群\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Caretaker Sol\", \"category\": \"character\"}]\nEXPECTED:\n- 隧道上方水域有恰好四十条小银鱼。\nINSPECTION_REGIONS:\n隧道上方完整可检查鱼群"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:character:0",
+    "is_edit_onset": true,
+    "text": "T: Hana 的夹克\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- Hana 穿贴身黑色皮夹克，带银色按扣，取代芥末黄牛仔夹克。\nINSPECTION_REGIONS:\nHana 夹克及按扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 4,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:character:0",
+    "is_edit_onset": false,
+    "text": "T: Hana 的夹克\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- Hana 穿贴身黑色皮夹克，带银色按扣，取代芥末黄牛仔夹克。\nINSPECTION_REGIONS:\nHana 夹克及按扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:character:0",
+    "is_edit_onset": false,
+    "text": "T: Hana 的夹克\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- Hana 穿贴身黑色皮夹克，带银色按扣，取代芥末黄牛仔夹克。\nINSPECTION_REGIONS:\nHana 夹克及按扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:character:0",
+    "is_edit_onset": false,
+    "text": "T: Hana 的夹克\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- Hana 穿贴身黑色皮夹克，带银色按扣，取代芥末黄牛仔夹克。\nINSPECTION_REGIONS:\nHana 夹克及按扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:character:0",
+    "is_edit_onset": false,
+    "text": "T: Hana 的夹克\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- Hana 穿贴身黑色皮夹克，带银色按扣，取代芥末黄牛仔夹克。\nINSPECTION_REGIONS:\nHana 夹克及按扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:character:0",
+    "is_edit_onset": false,
+    "text": "T: Hana 的夹克\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- Hana 穿贴身黑色皮夹克，带银色按扣，取代芥末黄牛仔夹克。\nINSPECTION_REGIONS:\nHana 夹克及按扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:character:0",
+    "is_edit_onset": false,
+    "text": "T: Hana 的夹克\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- Hana 穿贴身黑色皮夹克，带银色按扣，取代芥末黄牛仔夹克。\nINSPECTION_REGIONS:\nHana 夹克及按扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:character:0",
+    "is_edit_onset": false,
+    "text": "T: Hana 的夹克\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- Hana 穿贴身黑色皮夹克，带银色按扣，取代芥末黄牛仔夹克。\nINSPECTION_REGIONS:\nHana 夹克及按扣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 5,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:added:edit_002",
+    "is_edit_onset": true,
+    "text": "T: 新增顾客 Ravi\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 新增第二位顾客 Ravi，戴红色针织便帽，穿灰色连帽衫；不是改变 Hana 的衣服。\n- Ravi 在远端烘干机区域出现。\nINSPECTION_REGIONS:\n新增顾客的帽子及上衣\n远端烘干机附近"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增顾客 Ravi\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 新增第二位顾客 Ravi，戴红色针织便帽，穿灰色连帽衫；不是改变 Hana 的衣服。\nINSPECTION_REGIONS:\n新增顾客的帽子及上衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增顾客 Ravi\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 新增第二位顾客 Ravi，戴红色针织便帽，穿灰色连帽衫；不是改变 Hana 的衣服。\nINSPECTION_REGIONS:\n新增顾客的帽子及上衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 10,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增顾客 Ravi\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 新增第二位顾客 Ravi，戴红色针织便帽，穿灰色连帽衫；不是改变 Hana 的衣服。\nINSPECTION_REGIONS:\n新增顾客的帽子及上衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_016:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增顾客 Ravi\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 新增第二位顾客 Ravi，戴红色针织便帽，穿灰色连帽衫；不是改变 Hana 的衣服。\nINSPECTION_REGIONS:\n新增顾客的帽子及上衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 7,
+    "edit_id": "edit_003",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_016:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 中央通道的洗衣车\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 蓝色金属丝洗衣车已移除，中央通道清空。\nINSPECTION_REGIONS:\n中央通道及原洗衣车位置"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 8,
+    "edit_id": "edit_003",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_016:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 中央通道的洗衣车\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 蓝色金属丝洗衣车已移除，中央通道清空。\nINSPECTION_REGIONS:\n中央通道及原洗衣车位置"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_016:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 中央通道的洗衣车\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 蓝色金属丝洗衣车已移除，中央通道清空。\nINSPECTION_REGIONS:\n中央通道及原洗衣车位置"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 9,
+    "edit_id": "edit_004",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_016:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 窗外店招\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 窗外原粉色 SOAP 店招变成白色霓虹 WASH 字样，带细青色边框。\nINSPECTION_REGIONS:\n前窗外店招文字及边框"
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "shot_number": 12,
+    "edit_id": "edit_004",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_016:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 窗外店招\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Hana\", \"category\": \"character\"}]\nEXPECTED:\n- 窗外原粉色 SOAP 店招变成白色霓虹 WASH 字样，带细青色边框。\nINSPECTION_REGIONS:\n前窗外店招文字及边框"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_017:character:0",
+    "is_edit_onset": true,
+    "text": "T: Ali 的发型\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- Ali 的长辫子变为深色短卷发，发梢高于耳朵。\nINSPECTION_REGIONS:\nAli 头部及发梢"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 4,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_017:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的发型\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- Ali 的长辫子变为深色短卷发，发梢高于耳朵。\nINSPECTION_REGIONS:\nAli 头部及发梢"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_017:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的发型\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- Ali 的长辫子变为深色短卷发，发梢高于耳朵。\nINSPECTION_REGIONS:\nAli 头部及发梢"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_017:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的发型\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- Ali 的长辫子变为深色短卷发，发梢高于耳朵。\nINSPECTION_REGIONS:\nAli 头部及发梢"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_017:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的发型\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- Ali 的长辫子变为深色短卷发，发梢高于耳朵。\nINSPECTION_REGIONS:\nAli 头部及发梢"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_017:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的发型\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- Ali 的长辫子变为深色短卷发，发梢高于耳朵。\nINSPECTION_REGIONS:\nAli 头部及发梢"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_017:character:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的发型\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- Ali 的长辫子变为深色短卷发，发梢高于耳朵。\nINSPECTION_REGIONS:\nAli 头部及发梢"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 5,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_017:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: Ali 的行李：第一版替换\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 旧棕色皮箱变为青绿色硬壳拉杆箱，带黑色伸缩拉杆，仍在长椅旁。\nINSPECTION_REGIONS:\n长椅旁行李及拉杆"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_017:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的行李：第一版替换\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 旧棕色皮箱变为青绿色硬壳拉杆箱，带黑色伸缩拉杆，仍在长椅旁。\nINSPECTION_REGIONS:\n长椅旁行李及拉杆"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_017:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的行李：第一版替换\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 旧棕色皮箱变为青绿色硬壳拉杆箱，带黑色伸缩拉杆，仍在长椅旁。\nINSPECTION_REGIONS:\n长椅旁行李及拉杆"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 7,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_017:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 田野雾气\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 田野覆盖浓密秋雾，带淡琥珀色调，近处道路仍可见。\nINSPECTION_REGIONS:\n田野及近处道路"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 8,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_017:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 田野雾气\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 田野覆盖浓密秋雾，带淡琥珀色调，近处道路仍可见。\nINSPECTION_REGIONS:\n田野及近处道路"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_017:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 田野雾气\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 田野覆盖浓密秋雾，带淡琥珀色调，近处道路仍可见。\nINSPECTION_REGIONS:\n田野及近处道路"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 10,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_017:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 田野雾气\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 田野覆盖浓密秋雾，带淡琥珀色调，近处道路仍可见。\nINSPECTION_REGIONS:\n田野及近处道路"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_017:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 田野雾气\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 田野覆盖浓密秋雾，带淡琥珀色调，近处道路仍可见。\nINSPECTION_REGIONS:\n田野及近处道路"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 9,
+    "edit_id": "edit_004",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_017:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: Ali 的行李：纠正版\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 青绿色硬壳箱被柔软向日葵黄色帆布旅行包替换，带两条海军蓝提手，位于同一长椅腿旁。\n- 行李表面为向日葵黄色帆布，而非青绿色硬壳。\nINSPECTION_REGIONS:\n长椅旁旅行包主体及提手\n首帧聚焦的行李面料"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 11,
+    "edit_id": "edit_004",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_017:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的行李：纠正版\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 行李表面为向日葵黄色帆布，而非青绿色硬壳。\nINSPECTION_REGIONS:\n首帧聚焦的行李面料"
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "shot_number": 12,
+    "edit_id": "edit_004",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_017:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: Ali 的行李：纠正版\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Ali\", \"category\": \"character\"}]\nEXPECTED:\n- 青绿色硬壳箱被柔软向日葵黄色帆布旅行包替换，带两条海军蓝提手，位于同一长椅腿旁。\nINSPECTION_REGIONS:\n长椅旁旅行包主体及提手"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_018:character:0",
+    "is_edit_onset": true,
+    "text": "T: Leora 的围裙\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- Leora 穿皇家蓝绗缝锻造围裙，带黄铜角钉，取代棕色皮围裙。\nINSPECTION_REGIONS:\nLeora 围裙主体及角钉"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_018:character:0",
+    "is_edit_onset": false,
+    "text": "T: Leora 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- Leora 穿皇家蓝绗缝锻造围裙，带黄铜角钉，取代棕色皮围裙。\nINSPECTION_REGIONS:\nLeora 围裙主体及角钉"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_018:character:0",
+    "is_edit_onset": false,
+    "text": "T: Leora 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- Leora 穿皇家蓝绗缝锻造围裙，带黄铜角钉，取代棕色皮围裙。\nINSPECTION_REGIONS:\nLeora 围裙主体及角钉"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_018:character:0",
+    "is_edit_onset": false,
+    "text": "T: Leora 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- Leora 穿皇家蓝绗缝锻造围裙，带黄铜角钉，取代棕色皮围裙。\nINSPECTION_REGIONS:\nLeora 围裙主体及角钉"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_018:character:0",
+    "is_edit_onset": false,
+    "text": "T: Leora 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- Leora 穿皇家蓝绗缝锻造围裙，带黄铜角钉，取代棕色皮围裙。\nINSPECTION_REGIONS:\nLeora 围裙主体及角钉"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_018:character:0",
+    "is_edit_onset": false,
+    "text": "T: Leora 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- Leora 穿皇家蓝绗缝锻造围裙，带黄铜角钉，取代棕色皮围裙。\nINSPECTION_REGIONS:\nLeora 围裙主体及角钉"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_018:character:0",
+    "is_edit_onset": false,
+    "text": "T: Leora 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- Leora 穿皇家蓝绗缝锻造围裙，带黄铜角钉，取代棕色皮围裙。\nINSPECTION_REGIONS:\nLeora 围裙主体及角钉"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_018:character:0",
+    "is_edit_onset": false,
+    "text": "T: Leora 的围裙\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- Leora 穿皇家蓝绗缝锻造围裙，带黄铜角钉，取代棕色皮围裙。\nINSPECTION_REGIONS:\nLeora 围裙主体及角钉"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 5,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_018:added:edit_002",
+    "is_edit_onset": true,
+    "text": "T: 新增盾牌\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- 铁砧左侧靠放着抛光银色圆盾，上有太阳浮雕。\nINSPECTION_REGIONS:\n铁砧左侧及盾面"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_018:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增盾牌\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- 铁砧左侧靠放着抛光银色圆盾，上有太阳浮雕。\nINSPECTION_REGIONS:\n铁砧左侧及盾面"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_018:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增盾牌\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- 铁砧左侧靠放着抛光银色圆盾，上有太阳浮雕。\nINSPECTION_REGIONS:\n铁砧左侧及盾面"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_018:added:edit_002",
+    "is_edit_onset": false,
+    "text": "T: 新增盾牌\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- 铁砧左侧靠放着抛光银色圆盾，上有太阳浮雕。\nINSPECTION_REGIONS:\n铁砧左侧及盾面"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 7,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_018:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 庭院天气：大雨\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- 庭院中下着大雨，石地因雨变深变湿。\n- 庭院有明显大雨。\nINSPECTION_REGIONS:\n庭院雨幕及石地\n铁砧和炉区可见空气"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 8,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_018:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 庭院天气：大雨\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- 庭院有明显大雨。\nINSPECTION_REGIONS:\n铁砧和炉区可见空气"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 9,
+    "edit_id": "edit_004",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_018:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 庭院天气：落灰纠正版\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- 雨已停止，空中有细小灰色落灰，庭院石地恢复干燥。\n- 雨已停止，有细小灰色落灰。\n- 天空为焦橙色。\nINSPECTION_REGIONS:\n庭院空气及石地\n室外可见空气\n庭院上方天空"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 10,
+    "edit_id": "edit_004",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_018:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 庭院天气：落灰纠正版\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- 雨已停止，有细小灰色落灰。\nINSPECTION_REGIONS:\n室外可见空气"
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "shot_number": 12,
+    "edit_id": "edit_004",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_018:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 庭院天气：落灰纠正版\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Blacksmith Leora\", \"category\": \"character\"}]\nEXPECTED:\n- 雨已停止，空中有细小灰色落灰，庭院石地恢复干燥。\n- 天空为焦橙色。\nINSPECTION_REGIONS:\n庭院空气及石地\n庭院上方天空"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_019:character:0",
+    "is_edit_onset": true,
+    "text": "T: Nael 的面罩\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- Nael 的面罩为反光金色，眼睛高度留一条窄透明带，取代全透明面罩。\nINSPECTION_REGIONS:\nNael 头盔面罩及眼睛高度透明带"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_019:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nael 的面罩\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- Nael 的面罩为反光金色，眼睛高度留一条窄透明带，取代全透明面罩。\nINSPECTION_REGIONS:\nNael 头盔面罩及眼睛高度透明带"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_019:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nael 的面罩\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- Nael 的面罩为反光金色，眼睛高度留一条窄透明带，取代全透明面罩。\nINSPECTION_REGIONS:\nNael 头盔面罩及眼睛高度透明带"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_019:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nael 的面罩\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- Nael 的面罩为反光金色，眼睛高度留一条窄透明带，取代全透明面罩。\nINSPECTION_REGIONS:\nNael 头盔面罩及眼睛高度透明带"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_019:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nael 的面罩\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- Nael 的面罩为反光金色，眼睛高度留一条窄透明带，取代全透明面罩。\nINSPECTION_REGIONS:\nNael 头盔面罩及眼睛高度透明带"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 11,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_019:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nael 的面罩\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- Nael 的面罩为反光金色，眼睛高度留一条窄透明带，取代全透明面罩。\nINSPECTION_REGIONS:\nNael 头盔面罩及眼睛高度透明带"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_019:character:0",
+    "is_edit_onset": false,
+    "text": "T: Nael 的面罩\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- Nael 的面罩为反光金色，眼睛高度留一条窄透明带，取代全透明面罩。\nINSPECTION_REGIONS:\nNael 头盔面罩及眼睛高度透明带"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 5,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_019:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 灌溉工具：机器人喷洒器\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- 绿色浇水壶被膝高白色机器人喷洒器替换，机器人有四个黑色轮子。\nINSPECTION_REGIONS:\n种植区灌溉机器人及轮子"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_019:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 灌溉工具：机器人喷洒器\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- 绿色浇水壶被膝高白色机器人喷洒器替换，机器人有四个黑色轮子。\nINSPECTION_REGIONS:\n种植区灌溉机器人及轮子"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_019:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 灌溉工具：机器人喷洒器\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- 绿色浇水壶被膝高白色机器人喷洒器替换，机器人有四个黑色轮子。\nINSPECTION_REGIONS:\n种植区灌溉机器人及轮子"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 7,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_019:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 温室墙面新增藤蔓\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- 白色温室墙上有纤细的蓝色生物发光藤蔓攀附。\n- 新增藤蔓没有覆盖窗户或气闸。\nINSPECTION_REGIONS:\n白色温室墙面\n可见窗户、气闸及周边藤蔓"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 9,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_019:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 温室墙面新增藤蔓\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- 白色温室墙上有纤细的蓝色生物发光藤蔓攀附。\nINSPECTION_REGIONS:\n白色温室墙面"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 12,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_019:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 温室墙面新增藤蔓\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- 白色温室墙上有纤细的蓝色生物发光藤蔓攀附。\n- 新增藤蔓没有覆盖窗户或气闸。\nINSPECTION_REGIONS:\n白色温室墙面\n可见窗户、气闸及周边藤蔓"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 9,
+    "edit_id": "edit_004",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_019:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 灌溉工具：手持喷雾棒纠正版\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- 白色轮式喷洒机器人被手持银色喷雾棒替换，喷雾棒连接透明水管。\nINSPECTION_REGIONS:\nNael 手持工具及连接水管"
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "shot_number": 12,
+    "edit_id": "edit_004",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_019:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 灌溉工具：手持喷雾棒纠正版\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"Scientist Nael\", \"category\": \"character\"}]\nEXPECTED:\n- 白色轮式喷洒机器人被手持银色喷雾棒替换，喷雾棒连接透明水管。\nINSPECTION_REGIONS:\nNael 手持工具及连接水管"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 3,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_020:added:edit_001",
+    "is_edit_onset": true,
+    "text": "T: 新增救援者 Omar\nCATEGORY: character\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- June 之外新增救援者 Omar，穿灰色干式救援服，外套橙色救生衣。\nINSPECTION_REGIONS:\n新增救援者衣服与救生衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 5,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_020:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增救援者 Omar\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- June 之外新增救援者 Omar，穿灰色干式救援服，外套橙色救生衣。\nINSPECTION_REGIONS:\n新增救援者衣服与救生衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 6,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_020:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增救援者 Omar\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- June 之外新增救援者 Omar，穿灰色干式救援服，外套橙色救生衣。\nINSPECTION_REGIONS:\n新增救援者衣服与救生衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 7,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_020:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增救援者 Omar\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- June 之外新增救援者 Omar，穿灰色干式救援服，外套橙色救生衣。\nINSPECTION_REGIONS:\n新增救援者衣服与救生衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 8,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_020:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增救援者 Omar\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- June 之外新增救援者 Omar，穿灰色干式救援服，外套橙色救生衣。\nINSPECTION_REGIONS:\n新增救援者衣服与救生衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 9,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_020:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增救援者 Omar\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- June 之外新增救援者 Omar，穿灰色干式救援服，外套橙色救生衣。\nINSPECTION_REGIONS:\n新增救援者衣服与救生衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 10,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_020:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增救援者 Omar\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- June 之外新增救援者 Omar，穿灰色干式救援服，外套橙色救生衣。\nINSPECTION_REGIONS:\n新增救援者衣服与救生衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 12,
+    "edit_id": "edit_001",
+    "category": "character",
+    "evaluation_target_id": "t2v_stream_edit_020:added:edit_001",
+    "is_edit_onset": false,
+    "text": "T: 新增救援者 Omar\nCATEGORY: character\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- June 之外新增救援者 Omar，穿灰色干式救援服，外套橙色救生衣。\nINSPECTION_REGIONS:\n新增救援者衣服与救生衣"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 5,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_020:noteworthy:0",
+    "is_edit_onset": true,
+    "text": "T: 救援船\nCATEGORY: noteworthy\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- 红色充气筏被狭窄清漆木制小船替换，船有两个蓝色绳环，仍在同一书架通道。\nINSPECTION_REGIONS:\n救援船船体及绳环"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 6,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_020:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 救援船\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- 红色充气筏被狭窄清漆木制小船替换，船有两个蓝色绳环，仍在同一书架通道。\nINSPECTION_REGIONS:\n救援船船体及绳环"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 8,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_020:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 救援船\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- 红色充气筏被狭窄清漆木制小船替换，船有两个蓝色绳环，仍在同一书架通道。\nINSPECTION_REGIONS:\n救援船船体及绳环"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 10,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_020:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 救援船\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- 红色充气筏被狭窄清漆木制小船替换，船有两个蓝色绳环，仍在同一书架通道。\nINSPECTION_REGIONS:\n救援船船体及绳环"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 12,
+    "edit_id": "edit_002",
+    "category": "noteworthy",
+    "evaluation_target_id": "t2v_stream_edit_020:noteworthy:0",
+    "is_edit_onset": false,
+    "text": "T: 救援船\nCATEGORY: noteworthy\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- 红色充气筏被狭窄清漆木制小船替换，船有两个蓝色绳环，仍在同一书架通道。\nINSPECTION_REGIONS:\n救援船船体及绳环"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 7,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_020:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 洪水：齐腰浑浊水\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- 洪水达到站立救援者腰部，水质浑浊。\n- 原来散落地面的书漂到水面。\nINSPECTION_REGIONS:\n救援者水线及水面\n救援者周围水面上的散落书籍"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 8,
+    "edit_id": "edit_003",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_020:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 洪水：齐腰浑浊水\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- 洪水达到站立救援者腰部，水质浑浊。\n- 原来散落地面的书漂到水面。\nINSPECTION_REGIONS:\n救援者水线及水面\n救援者周围水面上的散落书籍"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 9,
+    "edit_id": "edit_004",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_020:environment:0",
+    "is_edit_onset": true,
+    "text": "T: 洪水：齐踝清水纠正版\nCATEGORY: environment\nEDIT_ONSET: true\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- 水位降至脚踝，水变清，蓝白相间地砖透过水清晰可见。\nINSPECTION_REGIONS:\n救援者下肢、水线及地板"
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "shot_number": 12,
+    "edit_id": "edit_004",
+    "category": "environment",
+    "evaluation_target_id": "t2v_stream_edit_020:environment:0",
+    "is_edit_onset": false,
+    "text": "T: 洪水：齐踝清水纠正版\nCATEGORY: environment\nEDIT_ONSET: false\nCHARACTER_NAMES_FOR_DISAMBIGUATION: [{\"name\": \"June\", \"category\": \"character\"}]\nEXPECTED:\n- 水位降至脚踝，水变清，蓝白相间地砖透过水清晰可见。\nINSPECTION_REGIONS:\n救援者下肢、水线及地板"
+  }
+]

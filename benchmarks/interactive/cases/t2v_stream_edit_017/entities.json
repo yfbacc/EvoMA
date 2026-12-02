@@ -1,0 +1,120 @@
+{
+  "case_id": "t2v_stream_edit_017",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_017:character:0",
+      "kind": "character",
+      "source_identifier": "Ali",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Ali",
+        "is_visible": true,
+        "static_features": "A traveler of slender build with long dark hair styled into a distinct braid that hangs neatly over the right shoulder, featuring clear facial features and a subtle, composed expression.",
+        "state_description": "Wearing a practical medium-brown hooded travel coat, dark trousers, sturdy hiking shoes, and a long dark braid.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_017/images/character_00/front.png",
+          "description": "front identity reference. A traveler of slender build with long dark hair styled into a distinct braid that hangs neatly over the right shoulder, featuring clear facial features and a subtle, composed expression. Wearing a practical medium-brown hooded travel coat, dark trousers, sturdy hiking shoes, and a long dark braid."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_017/images/character_00/side.png",
+          "description": "side identity reference. A traveler of slender build with long dark hair styled into a distinct braid that hangs neatly over the right shoulder, featuring clear facial features and a subtle, composed expression. Wearing a practical medium-brown hooded travel coat, dark trousers, sturdy hiking shoes, and a long dark braid."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_017/images/character_00/back.png",
+          "description": "back identity reference. A traveler of slender build with long dark hair styled into a distinct braid that hangs neatly over the right shoulder, featuring clear facial features and a subtle, composed expression. Wearing a practical medium-brown hooded travel coat, dark trousers, sturdy hiking shoes, and a long dark braid."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_017:environment:0",
+      "kind": "environment",
+      "source_identifier": "Rural Bus Stop",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Rural Bus Stop",
+        "location_type": "exterior",
+        "static_features": "A simple rural roadside bus stop situated next to open fields bounded by field borders. A rustic wooden bench stands on the dirt roadside beside a paper bus timetable display. A paved road stretches straight toward the distant horizon.",
+        "state_description": "Late afternoon daylight under clear skies with crisp, clear air over the surrounding landscape.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_017/images/environment_00/primary.png",
+          "description": "primary identity reference. A simple rural roadside bus stop situated next to open fields bounded by field borders. A rustic wooden bench stands on the dirt roadside beside a paper bus timetable display. A paved road stretches straight toward the distant horizon. Late afternoon daylight under clear skies with crisp, clear air over the surrounding landscape."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_017:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "worn_brown_leather_suitcase",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "worn_brown_leather_suitcase",
+        "category": "prop",
+        "static_features": "A worn brown leather suitcase of medium size with visible age and wear.",
+        "state_description": "Standing upright on the ground beside the wooden bench at the rural bus stop.",
+        "state_features": {},
+        "associated_character": "Ali",
+        "associated_environment": "Rural Bus Stop"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_017/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A worn brown leather suitcase of medium size with visible age and wear. Standing upright on the ground beside the wooden bench at the rural bus stop."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_017:character:0",
+      "associated_environment_id": "t2v_stream_edit_017:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_017:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "paper_bus_timetable",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "paper_bus_timetable",
+        "category": "detail",
+        "static_features": "A paper schedule document displaying bus timetable information.",
+        "state_description": "Positioned beside the wooden bench at the bus stop.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Rural Bus Stop"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_017/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A paper schedule document displaying bus timetable information. Positioned beside the wooden bench at the bus stop."
+        }
+      },
+      "associated_environment_id": "t2v_stream_edit_017:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_017:noteworthy:0",
+      "predicate": "belongs_to",
+      "object": "t2v_stream_edit_017:character:0"
+    },
+    {
+      "subject": "t2v_stream_edit_017:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_017:environment:0"
+    },
+    {
+      "subject": "t2v_stream_edit_017:noteworthy:1",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_017:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 retains Ali's long braid, brown leather suitcase, and clear air. Hair, luggage, fog, and corrected-duffel edits begin at shots 2, 4, 6, and 8."
+  ]
+}

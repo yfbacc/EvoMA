@@ -1,0 +1,93 @@
+{
+  "case_id": "t2v_stream_edit_009",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_009:character:0",
+      "kind": "character",
+      "source_identifier": "Engineer Eli",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Engineer Eli",
+        "is_visible": true,
+        "static_features": "A male engineer in his early 30s with a lean build, short neatly-trimmed dark brown hair, clear hazel eyes, a straight nose bridge, and a clean-shaven, defined jawline.",
+        "state_description": "Kneeling on the floor, wearing a durable white canvas laboratory jacket, khaki work trousers, and fitted dark-gray antistatic technical work gloves.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_009/images/character_00/front.png",
+          "description": "front identity reference. A male engineer in his early 30s with a lean build, short neatly-trimmed dark brown hair, clear hazel eyes, a straight nose bridge, and a clean-shaven, defined jawline. Kneeling on the floor, wearing a durable white canvas laboratory jacket, khaki work trousers, and fitted dark-gray antistatic technical work gloves."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_009/images/character_00/side.png",
+          "description": "side identity reference. A male engineer in his early 30s with a lean build, short neatly-trimmed dark brown hair, clear hazel eyes, a straight nose bridge, and a clean-shaven, defined jawline. Kneeling on the floor, wearing a durable white canvas laboratory jacket, khaki work trousers, and fitted dark-gray antistatic technical work gloves."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_009/images/character_00/back.png",
+          "description": "back identity reference. A male engineer in his early 30s with a lean build, short neatly-trimmed dark brown hair, clear hazel eyes, a straight nose bridge, and a clean-shaven, defined jawline. Kneeling on the floor, wearing a durable white canvas laboratory jacket, khaki work trousers, and fitted dark-gray antistatic technical work gloves."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_009:environment:0",
+      "kind": "environment",
+      "source_identifier": "robotics_laboratory",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "robotics_laboratory",
+        "location_type": "interior",
+        "static_features": "A modern robotics laboratory featuring large floor-to-ceiling glass walls that overlook a rocky coast. Inside, workbenches with electronic components and organized cable runs line the workspace alongside clear floor area for robot testing.",
+        "state_description": "The outdoor view through the glass walls is filled with dark storm clouds and rough gray waves striking the coastal rocks. The interior is ambiently lit against the overcast weather outside.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_009/images/environment_00/primary.png",
+          "description": "primary identity reference. A modern robotics laboratory featuring large floor-to-ceiling glass walls that overlook a rocky coast. Inside, workbenches with electronic components and organized cable runs line the workspace alongside clear floor area for robot testing. The outdoor view through the glass walls is filled with dark storm clouds and rough gray waves striking the coastal rocks. The interior is ambiently lit against the overcast weather outside."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_009:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "compact_wheeled_robot",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "compact_wheeled_robot",
+        "category": "prop",
+        "static_features": "Compact wheeled service robot with a mechanical frame and wheels.",
+        "state_description": "Positioned on the laboratory floor beside Eli at the start of the scene.",
+        "state_features": {},
+        "associated_character": "Engineer Eli",
+        "associated_environment": "robotics_laboratory"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_009/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Compact wheeled service robot with a mechanical frame and wheels. Positioned on the laboratory floor beside Eli at the start of the scene."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_009:character:0",
+      "associated_environment_id": "t2v_stream_edit_009:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_009:noteworthy:0",
+      "predicate": "worked_on_by",
+      "object": "t2v_stream_edit_009:character:0"
+    },
+    {
+      "subject": "t2v_stream_edit_009:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_009:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 contains Eli's white jacket, no aerial drone, and stormy rough water. The jacket, drone, and weather edits begin at shots 2, 5, and 8."
+  ]
+}

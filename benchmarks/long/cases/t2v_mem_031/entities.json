@@ -1,0 +1,129 @@
+{
+  "case_id": "t2v_mem_031",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_031:character:0",
+      "kind": "character",
+      "source_identifier": "Jean",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Jean",
+        "is_visible": true,
+        "static_features": "A 56-year-old man with wavy greying hair, subtle laugh lines around his eyes, a well-defined jawline, light skin, and a solid medium build.",
+        "state_description": "Dressed in a deep burgundy twill wool vest layered over an immaculate white cotton shirt with clean white cuffs, wearing a polished brass tastevin suspended around his neck on a thin silver chain.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_031/images/character_00/front.png",
+          "description": "front identity reference. A 56-year-old man with wavy greying hair, subtle laugh lines around his eyes, a well-defined jawline, light skin, and a solid medium build. Dressed in a deep burgundy twill wool vest layered over an immaculate white cotton shirt with clean white cuffs, wearing a polished brass tastevin suspended around his neck on a thin silver chain."
+        },
+        "side": {
+          "path": "cases/t2v_mem_031/images/character_00/side.png",
+          "description": "side identity reference. A 56-year-old man with wavy greying hair, subtle laugh lines around his eyes, a well-defined jawline, light skin, and a solid medium build. Dressed in a deep burgundy twill wool vest layered over an immaculate white cotton shirt with clean white cuffs, wearing a polished brass tastevin suspended around his neck on a thin silver chain."
+        },
+        "back": {
+          "path": "cases/t2v_mem_031/images/character_00/back.png",
+          "description": "back identity reference. A 56-year-old man with wavy greying hair, subtle laugh lines around his eyes, a well-defined jawline, light skin, and a solid medium build. Dressed in a deep burgundy twill wool vest layered over an immaculate white cotton shirt with clean white cuffs, wearing a polished brass tastevin suspended around his neck on a thin silver chain."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_031:character:1",
+      "kind": "character",
+      "source_identifier": "Claire",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Claire",
+        "is_visible": true,
+        "static_features": "A 29-year-old woman with long chestnut hair, soft facial features, hazel eyes, fair skin, and a slender, poised frame.",
+        "state_description": "Wearing a long, crisp dark grey canvas sommelier apron over her clothing, with her chestnut hair neatly styled in a tight French braid.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_031/images/character_01/front.png",
+          "description": "front identity reference. A 29-year-old woman with long chestnut hair, soft facial features, hazel eyes, fair skin, and a slender, poised frame. Wearing a long, crisp dark grey canvas sommelier apron over her clothing, with her chestnut hair neatly styled in a tight French braid."
+        },
+        "side": {
+          "path": "cases/t2v_mem_031/images/character_01/side.png",
+          "description": "side identity reference. A 29-year-old woman with long chestnut hair, soft facial features, hazel eyes, fair skin, and a slender, poised frame. Wearing a long, crisp dark grey canvas sommelier apron over her clothing, with her chestnut hair neatly styled in a tight French braid."
+        },
+        "back": {
+          "path": "cases/t2v_mem_031/images/character_01/back.png",
+          "description": "back identity reference. A 29-year-old woman with long chestnut hair, soft facial features, hazel eyes, fair skin, and a slender, poised frame. Wearing a long, crisp dark grey canvas sommelier apron over her clothing, with her chestnut hair neatly styled in a tight French braid."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_031:environment:0",
+      "kind": "environment",
+      "source_identifier": "Vaulted Wine Cellar",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Vaulted Wine Cellar",
+        "location_type": "interior",
+        "static_features": "A thirteenth-century underground limestone wine cellar featuring ashlar stone vaults, an entry archway, cellar steps, and damp stone flagstone flooring. Tiers of dark oak wine barrels are stacked along the walls, with vintage wrought-iron sconces mounted to the masonry. An independent stone plinth rests in the vault, holding a centennial carved oak tun engraved with grapevines and '1924', fitted with a polished brass sampling spigot.",
+        "state_description": "Warm golden wrought-iron sconces illuminate the limestone vaults and oak barrels. Damp stone flagstones surround the central stone plinth; the intact 1924 oak tun has not leaked wine.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_031/images/environment_00/primary.png",
+          "description": "primary identity reference. A thirteenth-century underground limestone wine cellar featuring ashlar stone vaults, an entry archway, cellar steps, and damp stone flagstone flooring. Tiers of dark oak wine barrels are stacked along the walls, with vintage wrought-iron sconces mounted to the masonry. An independent stone plinth rests in the vault, holding a centennial carved oak tun engraved with grapevines and '1924', fitted with a polished brass sampling spigot. Warm golden wrought-iron sconces illuminate the limestone vaults and oak barrels. Damp stone flagstones surround the central stone plinth; the intact 1924 oak tun has not leaked wine."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_031:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "oak_tun_1924",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "oak_tun_1924",
+        "category": "prop",
+        "static_features": "A centennial carved dark oak wine tun engraved with '1924' and grapevine motifs, fitted with a polished brass sampling spigot and a top wooden bung.",
+        "state_description": "Rests on an independent stone plinth, intact and completely dry, with its spigot sealed and top wooden bung inserted.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Vaulted Wine Cellar"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_031/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A centennial carved dark oak wine tun engraved with '1924' and grapevine motifs, fitted with a polished brass sampling spigot and a top wooden bung. Rests on an independent stone plinth, intact and completely dry, with its spigot sealed and top wooden bung inserted."
+        }
+      },
+      "associated_environment_id": "t2v_mem_031:environment:0"
+    },
+    {
+      "id": "t2v_mem_031:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "stainless_steel_wine_thief",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "stainless_steel_wine_thief",
+        "category": "prop",
+        "static_features": "A long, slender stainless-steel wine thief sampling tube.",
+        "state_description": "Held by Claire, clean, dry, and empty.",
+        "state_features": {},
+        "associated_character": "Claire",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_031/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A long, slender stainless-steel wine thief sampling tube. Held by Claire, clean, dry, and empty."
+        }
+      },
+      "associated_character_id": "t2v_mem_031:character:1"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

@@ -1,0 +1,87 @@
+{
+  "case_id": "t2v_stream_edit_013",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_013:character:0",
+      "kind": "character",
+      "source_identifier": "Dev",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Dev",
+        "is_visible": true,
+        "static_features": "A man in his late 30s with short, neat dark brown hair, a lightly trimmed beard, warm brown skin tone, brown eyes, and a medium, slight build.",
+        "state_description": "Wearing thin dark rectangular prescription glasses, a muted tan long-sleeved clerk shirt, black trousers, and a thick forest-green knitted scarf.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_013/images/character_00/front.png",
+          "description": "front identity reference. A man in his late 30s with short, neat dark brown hair, a lightly trimmed beard, warm brown skin tone, brown eyes, and a medium, slight build. Wearing thin dark rectangular prescription glasses, a muted tan long-sleeved clerk shirt, black trousers, and a thick forest-green knitted scarf."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_013/images/character_00/side.png",
+          "description": "side identity reference. A man in his late 30s with short, neat dark brown hair, a lightly trimmed beard, warm brown skin tone, brown eyes, and a medium, slight build. Wearing thin dark rectangular prescription glasses, a muted tan long-sleeved clerk shirt, black trousers, and a thick forest-green knitted scarf."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_013/images/character_00/back.png",
+          "description": "back identity reference. A man in his late 30s with short, neat dark brown hair, a lightly trimmed beard, warm brown skin tone, brown eyes, and a medium, slight build. Wearing thin dark rectangular prescription glasses, a muted tan long-sleeved clerk shirt, black trousers, and a thick forest-green knitted scarf."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_013:environment:0",
+      "kind": "environment",
+      "source_identifier": "subway_lost_and_found_room",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "subway_lost_and_found_room",
+        "location_type": "interior",
+        "static_features": "Cream-colored wall tiles with gray grout, overhead fluorescent lighting fixtures, numbered shelving units, and a metal desk set within a compact subway office room layout.",
+        "state_description": "Near the end of service visual condition, illuminated by bright overhead fluorescent light, with shelves filled with tagged belongings and an umbrella rack containing four black umbrellas.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_013/images/environment_00/primary.png",
+          "description": "primary identity reference. Cream-colored wall tiles with gray grout, overhead fluorescent lighting fixtures, numbered shelving units, and a metal desk set within a compact subway office room layout. Near the end of service visual condition, illuminated by bright overhead fluorescent light, with shelves filled with tagged belongings and an umbrella rack containing four black umbrellas."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_013:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "four_black_umbrellas",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "four_black_umbrellas",
+        "category": "prop",
+        "static_features": "Four black umbrellas of standard size and color.",
+        "state_description": "Contained inside the umbrella rack in the lost-and-found room.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "subway_lost_and_found_room"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_013/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Four black umbrellas of standard size and color. Contained inside the umbrella rack in the lost-and-found room."
+        }
+      },
+      "associated_environment_id": "t2v_stream_edit_013:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_013:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_013:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 retains Dev's scarf, exactly four black umbrellas, and cream tiles. Their removal/addition/recolor edits begin at shots 2, 5, and 8."
+  ]
+}

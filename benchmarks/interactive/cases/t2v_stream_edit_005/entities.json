@@ -1,0 +1,93 @@
+{
+  "case_id": "t2v_stream_edit_005",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_005:character:0",
+      "kind": "character",
+      "source_identifier": "Aya",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Aya",
+        "is_visible": true,
+        "static_features": "A woman in her early 30s with a lean, practical physique, dark almond-shaped eyes, a straight nose bridge, and short naturally curly black hair kept entirely above the raincoat collar.",
+        "state_description": "Wearing a bright matte yellow rubber raincoat buttoned over dark working clothes, fitted dark waterproof work gloves, dark trousers, and black work boots.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_005/images/character_00/front.png",
+          "description": "front identity reference. A woman in her early 30s with a lean, practical physique, dark almond-shaped eyes, a straight nose bridge, and short naturally curly black hair kept entirely above the raincoat collar. Wearing a bright matte yellow rubber raincoat buttoned over dark working clothes, fitted dark waterproof work gloves, dark trousers, and black work boots."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_005/images/character_00/side.png",
+          "description": "side identity reference. A woman in her early 30s with a lean, practical physique, dark almond-shaped eyes, a straight nose bridge, and short naturally curly black hair kept entirely above the raincoat collar. Wearing a bright matte yellow rubber raincoat buttoned over dark working clothes, fitted dark waterproof work gloves, dark trousers, and black work boots."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_005/images/character_00/back.png",
+          "description": "back identity reference. A woman in her early 30s with a lean, practical physique, dark almond-shaped eyes, a straight nose bridge, and short naturally curly black hair kept entirely above the raincoat collar. Wearing a bright matte yellow rubber raincoat buttoned over dark working clothes, fitted dark waterproof work gloves, dark trousers, and black work boots."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_005:environment:0",
+      "kind": "environment",
+      "source_identifier": "Harbor Fish Market",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Harbor Fish Market",
+        "location_type": "exterior",
+        "static_features": "A wet cobblestone market lane bordering a harbor rail, featuring a fish stall positioned beneath a folded blue awning with surrounding fish crates.",
+        "state_description": "Dim pre-dawn twilight just before sunrise, with cool ambient morning light casting reflections across the damp cobblestones.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_005/images/environment_00/primary.png",
+          "description": "primary identity reference. A wet cobblestone market lane bordering a harbor rail, featuring a fish stall positioned beneath a folded blue awning with surrounding fish crates. Dim pre-dawn twilight just before sunrise, with cool ambient morning light casting reflections across the damp cobblestones."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_005:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "silver_fish",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "silver_fish",
+        "category": "prop",
+        "static_features": "Fresh fish with shiny silver scales and natural market size.",
+        "state_description": "Resting on crushed ice at the market stall while being arranged by Aya.",
+        "state_features": {},
+        "associated_character": "Aya",
+        "associated_environment": "Harbor Fish Market"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_005/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Fresh fish with shiny silver scales and natural market size. Resting on crushed ice at the market stall while being arranged by Aya."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_005:character:0",
+      "associated_environment_id": "t2v_stream_edit_005:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_005:noteworthy:0",
+      "predicate": "displayed_at",
+      "object": "t2v_stream_edit_005:environment:0"
+    },
+    {
+      "subject": "t2v_stream_edit_005:noteworthy:0",
+      "predicate": "arranged_by",
+      "object": "t2v_stream_edit_005:character:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 contains no birds and Aya wears the matte yellow raincoat. Seagulls and the burgundy raincoat begin at shots 3 and 7."
+  ]
+}

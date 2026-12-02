@@ -1,0 +1,529 @@
+{
+  "metadata": {
+    "name": "EvoVideo-Interactive",
+    "language": "en-US",
+    "script_count": 20
+  },
+  "scripts": [
+    {
+      "id": "t2v_stream_edit_001",
+      "title": "Midnight at the Bakery",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_001: Midnight at the Bakery\nOverall style and duration: Realistic, cinematic imagery in a warm neighborhood bakery during the final hour before opening, built around one simple continuous action. Keep Mara's identity, flour dust, pastry arrangement, oven heat, and counter layout clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with deep focus. Warm amber light fills the rustic kitchen as baker Mara stands behind a flour-dusted oak counter, watching crescent rolls rise and bake inside the glowing copper oven.\n5s–10s: Eye-level lateral tracking shot following her hands. Mara smoothly rolls out a final strip of dough, then glances down to inspect the orderly row of pastries aligned across the work surface.\n10s–15s: Medium observational shot with a gentle push-in. Soft steam briefly clouds the glass of the oven window before dissipating as Mara steps forward, reaching to retrieve the baked rolls.\n15s–20s: Tight close-up with shallow depth of field. The camera focuses sharply on her focused expression and outstretched hand as she firmly grasps the warm metal handle of the oven door.\n20s–25s: Over-the-shoulder framing shot. Looking past her shoulder, the camera captures her lifting and transferring the steaming batch of pastries onto the center of the wooden counter.\n25s–30s: Side tracking shot gliding parallel to the counter. Mara dips a pastry brush and glazes each crescent roll in a steady, practiced rhythm under the warm overhead lamps.\n30s–35s: Low-angle action shot tilting upward. The heavy oven door clicks firmly shut and its copper handle settles into place, while faint heat shimmers rise through the air.\n35s–40s: High-angle shot looking down at the counter. Mara gently arranges the freshly glazed crescent rolls into neat symmetrical rows, preparing the batch for display.\n40s–45s: Medium frontal tracking shot dollying backward. Mara carries the finished pastries toward the front window, as soft blue dawn light begins filtering into the bakery.\n45s–50s: Low-angle hero shot with a slow upward tilt. Mara reaches up to switch on the small hanging OPEN lamp, pausing to inspect the illuminated showcase with quiet satisfaction.\n50s–55s: Macro detail pan with smooth rack focus. The lens glides smoothly across flour dust on her sleeve, glistening flaky pastry layers, and soft reflections along the copper fixtures.\n55s–60s: Static wide shot returning to the opening composition. Mara stands composed behind the completed counter display, bathed in warm ambient light as the bakery settles into quiet morning readiness.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 3,
+          "raw_user_edit": "From this shot onward, change Mara's navy cotton apron into an ivory waterproof apron with narrow red piping. Preserve her face, braided dark hair, flour-dusted sleeves, pose, and the bakery layout. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 7,
+          "raw_user_edit": "From this shot onward, replace the silver baking sheet with a shallow willow basket lined with white parchment, keeping the same number and arrangement of crescent rolls. Preserve Mara's edited apron, the counter, oven, and lighting. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_002",
+      "title": "Cable-Car Repairs Above the Valley",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_002: Cable-Car Repairs Above the Valley\nOverall style and duration: Realistic, cinematic imagery in an alpine cable-car repair platform above a quiet valley, built around one simple continuous action. Keep Jo's identity, safety harness, red tool case, cable machinery, and mountain position clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with deep depth of field. High on an alpine maintenance perch, mechanic Jo stands anchored beside a suspended blue cable car overlooking a misty valley basin.\n5s–10s: Eye-level tracking shot moving along the platform. Jo strides across the frosted steel grating, listening intently to the low rhythmic hum inside the primary pulley housing.\n10s–15s: Medium observational shot with a subtle push-in. A vibrating inspection panel shivers in the mountain breeze while Jo crouches down and clicks open the latches of the red tool case.\n15s–20s: Tight close-up focusing with shallow depth of field. Jo braces firmly against the metal safety rail, leaning in with a focused gaze to inspect the mechanical housing near the main cable wheel.\n20s–25s: Over-the-shoulder framing shot. Looking past Jo's shoulder, a heavy ratchet wrench grips a stubborn steel bolt on the cover plate, turning with deliberate torque as metal yields.\n25s–30s: Side tracking shot gliding smoothly along the railing. Jo wipes grease and cold moisture from the machinery surface with a cloth, then tests the spring tension on the emergency brake lever.\n30s–35s: Low-angle dynamic action shot tilting upward. The suspended cable car sways once in a sharp gust high above the valley floor before dampening steadily back into equilibrium.\n35s–40s: High-angle overhead shot looking down from the gantry. Jo leans under the heavy pulley assembly, shining an inspection beam across the newly tightened connections.\n40s–45s: Medium frontal tracking shot. Stepping back onto the walkway, the mechanic firmly closes the hinged inspection panel and snaps both steel latches shut.\n45s–50s: Low-angle hero shot framed against the rugged mountain peaks. Jo gives a clear, confident hand signal toward the control booth, indicating the lift is ready to run.\n50s–55s: Macro detail pan with smooth rack focus. The camera glides across the harness carabiner, freshly torqued bolts, thick cable lubricant, and textured steel cables.\n55s–60s: Static wide shot returning to the opening composition. Jo stands anchored beside the blue cable car on the orderly platform, as the vast alpine valley stretches quietly below.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 3,
+          "raw_user_edit": "From this shot onward, add heavy wind-driven snowfall and a thin icy crust along the platform edges. Keep the cable car, valley geography, Jo's identity, safety line, and tool case unchanged. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 7,
+          "raw_user_edit": "From this shot onward, change Jo's orange hard hat into a white climbing helmet with a translucent blue visor. Preserve Jo's face, gray jacket, harness, snow buildup, machinery, and all prior active edits. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_003",
+      "title": "Duet After the Rain",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_003: Duet After the Rain\nOverall style and duration: Realistic, cinematic imagery in a rain-polished city plaza where two street musicians finish a duet, built around one simple continuous action. Keep Lena's and Tomas's identities, wet pavement, instrument positions, coins, and plaza architecture clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with cinematic framing. Rain-slick stone arcades flank the damp city square as violinist Lena and cellist Tomas perform an emotive duet under dripping archways.\n5s–10s: Eye-level lateral tracking shot. Lena takes a measured step toward Tomas, their layered melodic counterpoint rising above the steady rhythm of rainwater dripping from the gutter.\n10s–15s: Medium observational shot with a slow push-in. Tomas firmly plants the cello endpin against the wet cobblestones, his shoulders swaying slightly as his bow glides across the strings.\n15s–20s: Tight close-up focusing on her expressive eyes. Lena smiles warmly during a brief rest in the music, glancing down toward the scattered coins left by appreciative listeners.\n20s–25s: Over-the-shoulder framing shot. Looking past Tomas's cello scroll, the two performers turn their gaze toward each other, synchronizing their breathing for a delicate pianissimo passage.\n25s–30s: Side tracking shot gliding low across the wet ground. Rainwater trickles between stone grooves in the foreground while both violin and cello bows rise and fall in flawless synchrony.\n30s–35s: Low-angle action shot looking up beneath the arcade. The final triumphant chord resonates through the vaulted stone ceiling, and both musicians sustain the lingering harmonic note.\n35s–40s: High-angle shot looking down at the arcade floor. Lena gently lowers her violin to her side while Tomas keeps his fingers poised on the fingerboard as the music settles.\n40s–45s: Medium frontal shot with soft natural lighting. Facing the open promenade, the duet partners share a respectful smile and offer a coordinated, gracious bow toward the courtyard.\n45s–50s: Low-angle hero shot with a smooth upward pan. Lena crouches gracefully to gather the day's earned coins, while Tomas loosens his bow screw and retracts the metal endpin.\n50s–55s: Macro detail pan with rack focus across textures. The camera drifts across vibrating wet violin strings, polished amber wood varnish, glistening coins, and liquid reflections.\n55s–60s: Static wide shot returning to the opening composition. The duet players stand framed beneath the grand historic stone arcade, enjoying a serene moment as twilight descends over the quiet plaza.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 3,
+          "raw_user_edit": "From this shot onward, replace the open black violin case with a round crimson ceramic tip bowl, keeping the same coins in the same area. Preserve both musicians, both instruments, the wet pavement, and the ongoing performance. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 7,
+          "raw_user_edit": "From this shot onward, remove every background taxi and pedestrian, leaving the plaza and adjoining street empty. Keep Lena, Tomas, their instruments, the edited tip bowl, wet surfaces, and architecture unchanged. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_004",
+      "title": "Measuring the Desert Find",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_004: Measuring the Desert Find\nOverall style and duration: Realistic, cinematic imagery in a compact desert excavation camp beside a newly opened stone chamber, built around one simple continuous action. Keep Samira's identity, dust, stone fragments, tent position, artifact markings, and excavation grid clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with atmospheric haze. Golden afternoon light washes over an arid desert excavation site, where archaeologist Samira kneels beside a newly unearthed carved stone disk beneath a weathered canvas sunshade.\n5s–10s: Eye-level lateral tracking shot along the grid strings. Samira carefully sweeps away loose powdery sand around the excavation boundary, intently tracing the ancient spiral incisions cut into the stone.\n10s–15s: Medium observational shot with a subtle push-in. A gust of hot desert wind whips through the tent tie-downs, kicking up swirling dust motes as Samira hunches protectively over the fragile relic.\n15s–20s: Tight close-up with shallow depth of field. With steady, deliberate hands, Samira adjusts her hair against the wind, leaning in close to scrutinize the weathered hieroglyphs along the disk's outer perimeter.\n20s–25s: Over-the-shoulder framing shot. Peering down over her shoulder, the lens catches her gloved fingertips gently tracing the perimeter groove, ensuring the heavy artifact remains perfectly stable in its sand bed.\n25s–30s: Side tracking shot gliding beside the trench. Samira flips open a compact grid-lined field journal with one hand, jotting down structural notations and initial diameter estimates in neat pencil.\n30s–35s: Low-angle action shot tilting upward from the trench floor. Loose pebbles dislodge from the stone chamber doorway above, skittering down the dirt embankment before settling motionless in the sand.\n35s–40s: High-angle shot looking directly down into the dig unit. Samira reaches into her instrument pouch to select a precision measurement device, preparing to record the exact dimensions of the innermost carvings.\n40s–45s: Medium frontal shot with natural sun rim-lighting. Kneeling upright, she takes three systematic measurements across the artifact's surface, cross-checking each distance before marking it into her field records.\n45s–50s: Low-angle hero shot framed against the desert horizon. Samira holds up her notes toward the sunlight, comparing the measured radial geometry with petroglyphs carved into the tomb entrance.\n50s–55s: Macro detail pan with crisp rack focus. The camera glides across dust settled on her knuckles, taut nylon survey string, ancient chisel grooves in limestone, and crisp pencil sketches.\n55s–60s: Static wide shot returning to the opening composition. Samira remains stationed beside the documented stone disk beneath the flapping shelter canvas, as calm evening twilight washes across the vast desert dunes.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 3,
+          "raw_user_edit": "From this shot onward, change Samira's sand-colored linen headscarf into a deep turquoise silk headscarf fastened with a small bronze clasp. Preserve her face, khaki field clothes, dust, pose, and excavation site. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 7,
+          "raw_user_edit": "From this shot onward, replace Samira's camel-hair brush with a brass measuring caliper engraved with fine tick marks. Keep the stone disk untouched, and preserve her edited headscarf, notebook, dust, tent, and excavation grid. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_005",
+      "title": "Dawn at the Fish Market",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_005: Dawn at the Fish Market\nOverall style and duration: Realistic, cinematic imagery in a quiet harbor fish market just before sunrise, built around one simple continuous action. Keep Aya's identity, wet cobbles, blue stall, fish crates, harbor rail, and dawn direction clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with deep focus. Soft pre-dawn indigo light envelops the quiet coastal harbor as fishmonger Aya methodically arranges silver fish over crushed ice beneath a furled blue canopy.\n5s–10s: Eye-level tracking shot moving smoothly forward. Aya carries a heavy slatted wooden crate from the saltwater pier railing, setting it down firmly in front of the rustic market stall.\n10s–15s: Medium observational shot with a subtle push-in. She tests the suspension springs of the hanging balance scale, then straightens three handwritten chalkboard price tags along the ice trough.\n15s–20s: Tight close-up with shallow depth of field. Aya looks upward toward the brightening sky, her face catching the fresh sea breeze blowing in across the waterfront.\n20s–25s: Over-the-shoulder framing shot. Leaning over the counter, she scoops a metal shovel of fresh shaved ice over the catch, wiping cold salt spray from the stainless steel counter trim.\n25s–30s: Side tracking shot gliding along the cobblestone pier. A distant buoy bell clangs softly as Aya coils a damp hemp rope around the empty crate handles, securing them against the tide breeze.\n30s–35s: Low-angle action shot looking up at the work counter. She lifts the heavy brass counterweight onto the balance arm, observing the scale pointer glide smoothly into true zero.\n35s–40s: High-angle shot looking down from the stall roof. Aya turns toward the open water to tighten her cuffs against the stiff coastal wind, checking the arrival of the morning fishing boats.\n40s–45s: Medium frontal shot with soft natural lighting. With practiced precision, Aya positions the final price card directly beside the prize catch of the morning display.\n45s–50s: Low-angle hero shot with a steady upward tilt. She pulls the overhead pulley rope, raising the broad blue awning into place as the market stall becomes open for business.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across sparkling frost crystals, iridescent fish scales, damp glistening cobbles, and coarse rope braiding.\n55s–60s: Static wide shot returning to the opening composition. Aya stands proudly behind her fully prepped fish stall, as golden morning sunlight breaks across the bustling harbor horizon.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 3,
+          "raw_user_edit": "From this shot onward, add exactly seven white seagulls circling above Aya's stall, with their shadows moving across the wet cobbles. Preserve Aya, the fish, crates, harbor, blue awning, and dawn lighting. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 7,
+          "raw_user_edit": "From this shot onward, change Aya's matte yellow raincoat into a glossy burgundy raincoat with pale gray cuffs. Preserve her face, short curly hair, gloves, all seven seagulls, fish display, crates, wet ground, and harbor layout. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_006",
+      "title": "Three Changes at the Glassworks",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_006: Three Changes at the Glassworks\nOverall style and duration: Realistic, cinematic imagery in a compact glassblowing workshop centered on one glowing furnace, built around one simple continuous action. Keep Ivo's identity, half-shaped vase, blowpipe position, furnace, workbench, and heat shimmer clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with dramatic lighting contrast. Inside a dimly lit artisanal glass studio, master glassblower Ivo rhythmically rotates a glowing honey-colored gather on a stainless steel blowpipe before the roaring furnace mouth.\n5s–10s: Eye-level lateral tracking shot following the pipe. Ivo rolls the molten glass smoothly across a heavy chilled steel marver block, coaxing the pliable glowing mass into a centered cylinder.\n10s–15s: Medium observational shot with a subtle push-in. Ivo pauses to check the balance of his grip and inspects the glass temperature before smoothly guiding the gather back into the radiant furnace aperture.\n15s–20s: Tight close-up focusing with shallow depth of field. With gentle, controlled puffs into the mouthpiece, Ivo steadily inflates the piece as its glowing walls expand outward with fluid grace.\n20s–25s: Over-the-shoulder framing shot. Resting the long metal pipe across the wooden bench arms, Ivo tilts his head to critically assess the flowing curve of the vase silhouette against the dark studio.\n25s–30s: Side tracking shot gliding beside the workbench. Ivo reaches across the benchtop for a specialized shaping apparatus, keeping the glowing glass spinning continuously in mid-air.\n30s–35s: Low-angle dynamic action shot. The incandescent vessel hovers inches above the steel plate, revolving with hypnotic precision without grazing the tabletop.\n35s–40s: High-angle overhead shot. With calm dexterity, Ivo presses the molten glass into the mold, embossing a distinct spiral groove along the contour of the vessel.\n40s–45s: Medium frontal tracking shot. Ambient furnace illumination plays across the polished surfaces as Ivo introduces jacks to open and flare the rim of the vase.\n45s–50s: Low-angle hero shot with a slow upward tilt. With a sharp tap of the punty rod, Ivo detaches the completed vessel, transferring the glowing artwork onto a soft insulated cooling cradle.\n50s–55s: Macro detail pan with smooth rack focus. The lens glides across hand tools on the wooden bench, subtle heat waves rising in the air, and crisp highlights along the finished spiral pattern.\n55s–60s: Static wide shot returning to the opening composition. Ivo steps back beside the finished vase, letting the workshop settle into its steady, enduring craft rhythm.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Ivo's gray leather gloves into cobalt-blue heat-resistant gloves with silver wrist bands. Preserve his face, dark apron, stance, blowpipe, hot glass, and workshop layout. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, add a brass spiral mold to the right side of the workbench. Keep Ivo's edited gloves, the blowpipe, vase size, furnace, and all existing tools unchanged. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, change only the furnace light from orange-red to pale violet, while keeping the furnace's size, heat, position, and flame motion the same. Preserve Ivo, the edited gloves, brass mold, vase, and workbench. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_007",
+      "title": "Night Train Through Changing Scenery",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_007: Night Train Through Changing Scenery\nOverall style and duration: Realistic, cinematic imagery in a polished sleeper-train corridor during a quiet overnight journey, built around one simple continuous action. Keep Nora's identity, brass fittings, compartment doors, ticket punch, train motion, and corridor geometry clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot down the narrow carriage. Warm overhead corridor fixtures cast reflections along the polished mahogany walls as uniform conductor Nora walks steadily down the aisle of the moving night train.\n5s–10s: Eye-level lateral tracking shot gliding beside her. Nora checks a brass compartment placard, smoothly sliding open a ticket slot to validate a passenger's paper ticket with a crisp punch.\n10s–15s: Medium observational shot with a gentle push-in. Pausing beneath a frosted sconce light, she tilts her head to listen to the rhythmic click-clack of the steel wheels traversing an expansion rail joint.\n15s–20s: Tight close-up focusing with shallow depth of field. Nora straightens the lapels of her uniform jacket, her calm reflection skimming faintly across the glass pane as she glides past the luggage area.\n20s–25s: Over-the-shoulder framing shot. The train sways gently through a wide curve as Nora reaches out to inspect and secure a loose brass latch on a compartment door.\n25s–30s: Side tracking shot gliding along the corridor. Nora scans the luggage compartments overhead and below, ensuring personal belongings are stowed safely and the passenger aisle remains unobstructed.\n30s–35s: Low-angle action shot tilting upward. She lifts a folded woolen blanket and neatly tucks it into an upper storage compartment, shutting the cubby cover with a muffled click.\n35s–40s: High-angle shot looking down the corridor length. Holding the brass handrail for steady balance, Nora gazes thoughtfully out the window at the moving night panorama.\n40s–45s: Medium frontal tracking shot dollying backward. Exterior shadows sweep across her silhouette as she reaches up to dim a corridor lamp for the late-night journey.\n45s–50s: Low-angle hero shot framed at the vestibule threshold. Nora arrives at the heavy carriage door, verifying the illuminated green safety indicator before locking the transit seal.\n50s–55s: Macro detail pan with rack focus across polished surfaces. The camera glides across the polished ticket punch, gleaming handrail brass, clean window glass, and intricate uniform stitching.\n55s–60s: Static wide shot returning to the opening composition. Nora stands poised at the far end of the peaceful corridor, as the night express glides steadily through the sleeping landscape.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Nora's burgundy conductor cap into a teal pillbox cap with a small gold wing badge. Preserve her face, dark uniform, ticket punch, body position, and train interior. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, remove the large green suitcase from the lower luggage rack, leaving that rack space empty. Preserve Nora's edited cap, every other bag, the corridor, compartment doors, and train motion. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, replace the rainy city outside the windows with a moonlit snow-covered pine forest moving at the same train speed. Keep the window shape, reflections, Nora, edited cap, empty rack, and carriage lighting unchanged. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_008",
+      "title": "Closing Time at the Museum",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_008: Closing Time at the Museum\nOverall style and duration: Realistic, cinematic imagery in a marble sculpture gallery immediately after closing time, built around one simple continuous action. Keep guard Nadi's identity, curator Lio's initial presence, polished floor, plinth positions, ropes, and gallery dimensions clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with symmetrical architectural framing. In the grand hall of a marble sculpture pavilion, museum guard Nadi and curator Lio walk past polished pedestals, conducting their final evening inspection.\n5s–10s: Eye-level tracking shot gliding between pedestals. Lio indicates an intricate carving on the central monument, while Nadi records observations onto a leather-bound clipboard in neat handwriting.\n10s–15s: Medium observational shot with a subtle push-in. Nadi turns down the primary gallery corridor, striding forward alone with measured steps to continue the closing protocol.\n15s–20s: Tight close-up focusing with shallow depth of field. With careful attention, Nadi checks the security cordon, adjusting a heavy crimson velvet stanchion rope so it hangs in a perfect arc.\n20s–25s: Over-the-shoulder framing shot. Looking past Nadi's shoulder, ambient gallery illumination casts elongated reflections across the mirror-polished floor as the guard circles the main plinth.\n25s–30s: Side tracking shot gliding smoothly across the marble. Nadi paces slowly around the central exhibit zone, verifying the balance and clearance of the installation from multiple vantage points.\n30s–35s: Low-angle dynamic action shot. Kneeling briefly near the perimeter barrier, Nadi reaches down to test the sensor contact on a recessed floor alarm, verifying its tactile click.\n35s–40s: High-angle shot looking down from the mezzanine balcony. Nadi steps back to inspect the grand gallery aisle, confirming all viewing routes are clear of visitors and equipment.\n40s–45s: Medium frontal tracking shot dollying backward. The overhead gallery illumination shifts across the hall as Nadi lowers the clipboard and verifies the evening timetable.\n45s–50s: Low-angle hero shot with a steady push-in. The wall-mounted security panel beeps softly as the central indicator LED flips decisively from amber to solid green.\n50s–55s: Macro detail pan with rack focus. The camera glides across the edge of the inspection board, marble floor reflections, velvet rope braiding, and spotlighted exhibit textures.\n55s–60s: Static wide shot returning to the opening composition. Nadi stands alone at the entrance of the tranquil gallery, as the darkened museum rests in serene, timeless stillness.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, remove curator Lio from all future shots, leaving guard Nadi as the only person in the gallery. Preserve Nadi's identity, clipboard, all artworks, floor reflections, and architecture. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, replace the white marble statue with a suspended bronze mobile made of five balanced rings above the same central plinth. Preserve Nadi, Lio's removal, ropes, labels, floor, and room layout. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, change the gallery's general ceiling light to deep blue while retaining small warm spotlights on the artworks. Preserve Nadi, the suspended mobile, empty plinth, ropes, labels, and polished reflections. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_009",
+      "title": "Testing the Coastal Prototype",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_009: Testing the Coastal Prototype\nOverall style and duration: Realistic, cinematic imagery in a glass-walled robotics laboratory overlooking a rough coast, built around one simple continuous action. Keep Eli's identity, wheeled service robot, workbench components, glass walls, sea direction, and cable positions clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with cinematic scope. Through floor-to-ceiling glass walls, dramatic coastal waves crash against jagged sea rocks while robotics engineer Eli crouches beside a compact wheeled ground robot in the high-tech cliffside laboratory.\n5s–10s: Eye-level lateral tracking shot along the work mat. Eli plugs a multi-strand braided diagnostic cable into the robot's opened chassis bay, locking the interface with a crisp click.\n10s–15s: Medium observational shot with a gentle push-in. Eli tilts a handheld diagnostic tablet, monitoring telemetry graphs and real-time power curves as calibration data streams across the display.\n15s–20s: Tight close-up focusing with shallow depth of field. With a hex key, Eli fine-tunes a steering knuckle on the front axle, checking that both knobby tread wheels rotate with zero resistance.\n20s–25s: Over-the-shoulder framing shot. Looking past Eli's shoulder, the wheeled service robot whirs smoothly into motion, advancing precisely one meter before coming to a standstill atop the yellow floor target.\n25s–30s: Side tracking shot gliding across the lab. Eli taps a command into the flight controller, maneuvering the hovering drone along a preset scan corridor above the mobile robot.\n30s–35s: Low-angle dynamic action shot. The engineer compares sensor readings from both units side by side on the tablet, gesturing toward the exterior glass wall as the systems synchronize.\n35s–40s: High-angle shot looking down at the test grid. The ground robot performs an agile 360-degree pivot inside the designated testing area, flashing its dual front optical lights.\n40s–45s: Medium frontal shot framed against the panoramic sea view. Eli stands tall to observe the exterior horizon, the coastal light reflecting vividly across the laboratory interior.\n45s–50s: Low-angle hero shot with a smooth track. Moving in a fluid arc, the service robot navigates back effortlessly, locking its chassis exactly onto the original starting mark.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across braided data cables, rubber wheel treads, sensor camera lenses, and panoramic glass reflections.\n55s–60s: Static wide shot returning to the opening composition. Eli stands composed beside the synchronized prototype equipment, as the calm coastal laboratory basks in serene twilight.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Eli's white laboratory jacket into a charcoal-gray laboratory jacket with bright orange zipper tape. Preserve Eli's face, short hair, gloves, kneeling position, robot, and laboratory. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, add a palm-sized triangular inspection drone hovering one meter above the service robot. Keep Eli's edited jacket, the wheeled robot, cables, tablet, workbench, and glass walls unchanged. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, remove the storm clouds and rough sea, revealing a clear peach-colored sunset above calm water. Preserve the coastline shape, laboratory reflections, Eli, both robots, and all prior active edits. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_010",
+      "title": "The Garden Path After Rain",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_010: The Garden Path After Rain\nOverall style and duration: Realistic, cinematic imagery in a community garden immediately after a summer shower, built around one simple continuous action. Keep gardener Mei's identity, wet soil, brick path, raised beds, hose, and shed position clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with deep focus. Rain-washed greenery glistens under soft overcast sky as gardener Mei stands along a damp herringbone brick path between thriving raised vegetable beds.\n5s–10s: Eye-level lateral tracking shot following her movement. Mei strides forward and checks the cylindrical glass rain gauge mounted beside the garden gate, tapping the dial to measure rainfall.\n10s–15s: Medium observational shot with a subtle push-in. She crouches beside a lush raised bed, carefully lifting a top-heavy tomato vine that had sagged under the weight of wet fruit.\n15s–20s: Tight close-up focusing with shallow depth of field. With gentle dexterity, Mei ties soft twine around the main stalk onto a bamboo stake, then brushes damp potting soil from her glove.\n20s–25s: Over-the-shoulder framing shot. Walking toward the weathered wooden tool shed, the camera captures raindrops rolling off broad pumpkin leaves and splashing onto the wet stones.\n25s–30s: Side tracking shot gliding down the walkway. Mei sweeps a stray fallen branch from the center of the brick walkway, then lifts a coiled green garden hose from its brass bracket.\n30s–35s: Low-angle dynamic action shot. She turns the brass tap, sending a gentle spray of aerated water into the root soil of an undercover herb planter, deepening the rich loam color.\n35s–40s: High-angle shot looking down from the trellis canopy. Mei walks back along the paved pathway, casting an appreciative eye along the neatly bordered garden borders.\n40s–45s: Medium frontal tracking shot dollying backward. Mei pauses along the central path to examine the vibrant floral borders lining the walkway, checking their healthy spacing.\n45s–50s: Low-angle hero shot with a slow upward tilt. Having completed her morning rounds, Mei neatly coils the hose back beside the shed door and secures the garden latch.\n50s–55s: Macro detail pan with rack focus across textures. The camera drifts across delicate leaf veins, damp brick grout, shimmering water droplets, and fresh velvety flower petals.\n55s–60s: Static wide shot returning to the opening composition. Mei stands contentedly at the entrance to her flourishing garden, as breakthrough sunlight illuminates the fragrant, orderly plots.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Mei's straw gardening hat into a soft lavender bucket hat with a stitched white flower patch. Preserve her face, gray braid, green overalls, gloves, pose, and garden. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, remove the red metal wheelbarrow beside the brick path, leaving that space clear. Preserve Mei's edited hat, all plants, beds, hose, shed, wet soil, and path geometry. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, add two continuous rows of blooming yellow tulips along both sides of the brick path. Keep the path width, wet soil, Mei, edited hat, removed wheelbarrow, raised beds, and shed unchanged. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_011",
+      "title": "Rehearsal on Ice",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_011: Rehearsal on Ice\nOverall style and duration: Realistic, cinematic imagery in an indoor ice rink during a private two-skater rehearsal, built around one simple continuous action. Keep Mina's and Oren's identities, skate marks, choreography, rink boards, timing, and ice reflections clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot across the frosted expanse. Bright arena lighting reflects off the empty ice rink as synchronized figure skaters Mina and Oren glide along wide, graceful concentric arcs.\n5s–10s: Eye-level tracking shot moving backward alongside the pair. Mina glides smoothly in reverse, her skate blades etching crisp curves while Oren matches her cadence exactly an arm's length away.\n10s–15s: Medium observational shot with a subtle push-in. Crossing the blue center line, the skaters initiate a synchronized twizzle sequence, their bodies revolving in perfect tandem.\n15s–20s: Tight close-up focusing with shallow depth of field. Coming out of the rapid turn, Mina extends her arm, resting her fingers with featherlight confidence against Oren's shoulder.\n20s–25s: Over-the-shoulder framing shot. Separating onto parallel tracks beneath the scoreboard, both skaters lean deep on their outside edges, kicking up fine ice shavings as they cross paths.\n25s–30s: Side tracking shot gliding smoothly across the ice. Oren signals toward the rink center where their circular choreography converges, leading the entry into the next formation.\n30s–35s: Low-angle dynamic action shot. The camera skims close to the ice as the skaters weave effortlessly around the center zone, maintaining flawless tempo and edge control.\n35s–40s: High-angle shot looking down from the judges' gallery. Joining hands in a sweeping spiral sequence, they hold an extended arabesque before releasing cleanly at the blue line.\n40s–45s: Medium frontal tracking shot dollying backward. The ambient rink lighting washes across the ice as Mina and Oren pause briefly in side-by-side stance, checking their spacing before the finale.\n45s–50s: Low-angle hero shot with a dynamic tracking arc. Accelerating into their final traveling spin toward the camera lens, the skaters sweep their arms high, closing the movement in complete harmony.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across sharp steel skate blades, intricate etched ice grooves, stage markers, and bright crystal reflections.\n55s–60s: Static wide shot returning to the opening composition. Both figure skaters hold their final balanced closing pose at center ice, as the grand arena settles into breathless, reverent calm.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Mina's silver sleeveless costume into a ruby-red velvet skating costume with long fitted sleeves. Preserve Mina's face and hair, Oren's appearance, both skaters' poses, choreography, and rink. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, add exactly six white paper lanterns in an evenly spaced circle around the center mark. Keep both skaters, Mina's edited costume, their choreography, blade paths, boards, and scoreboard unchanged. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, change the general arena lighting to soft purple and add one white spotlight that follows both skaters. Preserve the lantern count and positions, both identities, costumes, choreography, ice marks, and rink layout. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_012",
+      "title": "The Tea House Above the Snowline",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_012: The Tea House Above the Snowline\nOverall style and duration: Realistic, cinematic imagery in a small mountain tea house with one panoramic window, built around one simple continuous action. Keep host Ren's identity, low table, cups, window frame, mountain profile, steam, and tatami layout clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with serene architectural framing. Inside an austere alpine tea pavilion, tea master Ren kneels in meditation beside a low cedar table before a wide panoramic window framing snowy mountain peaks.\n5s–10s: Eye-level lateral tracking shot along the tatami. Ren folds a clean white hemp chakin cloth with ritualistic precision, aligning two hand-thrown ceramic tea bowls along the wooden grain.\n10s–15s: Medium observational shot with a subtle push-in. Ren leans forward to gauge the simmering water temperature, reaching with poised balance toward the ceramic cups.\n15s–20s: Tight close-up focusing with shallow depth of field. With fluid, measured wrist action, Ren pours steaming mountain spring water in a smooth circular stream, aerating the freshly steeped tea leaves.\n20s–25s: Over-the-shoulder framing shot. Gossamer plumes of warm steam curl upward between the host and the sweeping mountain vista visible through the panoramic glass.\n25s–30s: Side tracking shot gliding beside the cedar table. Ren lifts the brewing vessel with steady grace, preparing an exact second pour to balance the extraction flavor.\n30s–35s: Low-angle dynamic action shot. With reverent touch, the host rotates the front tea bowl by two quarter-turns, presenting its painted crest toward the seat of honor.\n35s–40s: High-angle shot looking down onto the tatami mats. Ren pauses in silent reflection, eyes gently drifting toward the majestic outdoor ridge framed like a living landscape scroll.\n40s–45s: Medium frontal shot with balanced natural light. The amber tea surface calms to a mirror stillness, as a profound, tranquil silence settles over the mountainside room.\n45s–50s: Low-angle hero shot with a gentle upward angle. Having completed the ceremonial service, Ren gently places the folded chakin cloth beside the tray, bowing with understated humility.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across the tea bowls, rising vapor wisps, speckled celadon glaze, and golden rush tatami weave.\n55s–60s: Static wide shot returning to the opening composition. Ren remains seated in perfect stillness beside the immaculate tea setting, with the eternal mountain panorama standing sentinel beyond.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, add small round glasses with thin copper frames to Ren. Preserve Ren's face, tied black hair, indigo robe, posture, hands, tea service, and room. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, replace the matte black iron kettle with a transparent ribbed-glass teapot with a bamboo handle. Keep the liquid amount, steam, cup positions, Ren's glasses, robe, table, and room unchanged. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, remove the falling snow outside and reveal the same mountain ridge sharply beneath a clear blue sky. Preserve the window, interior light, Ren, glasses, glass teapot, steam, and table. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_013",
+      "title": "The Lost-and-Found Inventory",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_013: The Lost-and-Found Inventory\nOverall style and duration: Realistic, cinematic imagery in a tiled subway lost-and-found room near the end of service, built around one simple continuous action. Keep clerk Dev's identity, numbered shelves, desk, fluorescent fixtures, item tags, and room geometry clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot down the institutional aisle. Cool fluorescent tubes illuminate rows of industrial metal shelving as clerk Dev sits behind a steel desk sorting baggage claim tags in the transit lost-and-found room.\n5s–10s: Eye-level lateral tracking shot along the shelf row. Dev reads a numeric barcode from an intake slip, tracking down the aisle to pinpoint the corresponding catalog section on shelf B.\n10s–15s: Medium observational shot with a subtle push-in. Dev rises from the swivel chair with practiced efficiency, adjusting the clipboard under one arm before stepping toward the designated row.\n15s–20s: Tight close-up focusing with shallow depth of field. With careful hands, Dev lifts a tagged canvas courier bag from its shelf compartment, transferring it smoothly onto the sorting table.\n20s–25s: Over-the-shoulder framing shot. Looking past Dev's shoulder, the canvas bag is unzipped, verified against the manifest checklist, and reclosed without disturbing adjacent items.\n25s–30s: Side tracking shot gliding down the aisle. Dev walks over to the freestanding umbrella stand, systematically auditing the stored rain gear and noting the tag numbers in the log.\n30s–35s: Low-angle dynamic action shot. With a barcode wand, the clerk scans each yellow identification card hanging from the shelf hooks, the scanner beeping with rhythmic consistency.\n35s–40s: High-angle shot looking down at the steel desk. Dev returns to the desk and presses a heavy ink stamper firmly onto the manifest page, marking the item line verified.\n40s–45s: Medium frontal tracking shot dollying backward. Dev inspects the final storage bay, the clean tiled background emphasizing the orderly geometry of the completed inventory.\n45s–50s: Low-angle hero shot with a steady push-in. Dev switches off the overhead desk task light, snaps the heavy leather registry book shut, and turns the brass key in the deadbolt.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across manila paper tags, metal shelf brackets, umbrella handles, and precise handwritten ledger script.\n55s–60s: Static wide shot returning to the opening composition. Dev stands composed beside the secured desk in the immaculate storage room, with every item cataloged and secured for the night.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, remove Dev's forest-green knitted scarf, leaving the neck of the tan shirt visible. Preserve Dev's identity, glasses, hair, shirt, pose, desk, and shelves. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, add one bright red umbrella to the center slot of the rack, keeping the existing four black umbrellas in place. Preserve Dev, the removed scarf, labels, desk, shelves, and floor. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, change the cream wall tiles to mint green while keeping the same gray grout, tile size, reflections, and room geometry. Preserve Dev, the umbrella count, shelves, desk, lights, and all prior active edits. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_014",
+      "title": "Changes on the Open-Air Stage",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_014: Changes on the Open-Air Stage\nOverall style and duration: Realistic, cinematic imagery in an open-air theater during a two-actor afternoon rehearsal, built around one simple continuous action. Keep Celia's and Bo's identities, stage marks, stone seating, curtain frame, rehearsal timing, and prop table clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with theatrical symmetry. Sunlight filters across weathered amphitheater stone as stage actors Celia and Bo rehearse an intense dramatic scene on the raised wooden proscenium.\n5s–10s: Eye-level lateral tracking shot following the actors. Celia crosses diagonally to a spiked floor mark while Bo holds his ground beside the prop table, maintaining dramatic tension.\n10s–15s: Medium observational shot with a subtle push-in. The performers deliver their rhythmic verse dialogue, resetting their blocking with practiced, sharp coordination.\n15s–20s: Tight close-up focusing with shallow depth of field. Celia spins around with sharp dramatic presence, her eyes fixing intensely on the new figure entering from the stage wing.\n20s–25s: Over-the-shoulder framing shot. Looking past Bo's shoulder, the actors execute a disciplined triangular blocking pattern, shifting weight without breaking the scene's emotional rhythm.\n25s–30s: Side tracking shot gliding along the footlights. Bo gestures smoothly toward the prop table during the dialogue transition, preparing his cues for the climactic sequence.\n30s–35s: Low-angle dynamic action shot tilting upward. Celia completes an expressive defensive parry gesture with empty hands, her dramatic silhouette commanding the outdoor space.\n35s–40s: High-angle shot looking down from the tiered stone amphitheater. The performers freeze in a synchronized dramatic tableau, holding the suspenseful beat in total stillness.\n40s–45s: Medium frontal tracking shot dollying backward. The ensemble cast redirects their eyelines upward toward the painted backdrop, reacting to the shifting stage atmosphere.\n45s–50s: Low-angle hero shot with a dynamic upward tilt. Delivering their climactic final lines in unison, the actors step firmly onto their concluding stage marks.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across costume fabrics, colored gaffer floor tape, painted canvas scenic texture, and weathered floorboards.\n55s–60s: Static wide shot returning to the opening composition. The actors stand united in their final pose beneath the open sky, as the rehearsal echoes away into the quiet historic theater.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, add a third performer wearing a plain white half-mask at center stage. Keep Celia and Bo's identities, costumes, poses, timing, stage marks, and theater unchanged. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, remove the polished silver prop sword from the prop table and prevent it from appearing in anyone's hands in future shots. Preserve all three performers, the white mask, other props, choreography, floor marks, and theater. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, replace the painted green forest backdrop with a painted midnight city skyline containing small gold windows. Keep the backdrop dimensions, frame, performers, removed sword, mask, stage marks, and daylight unchanged. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_015",
+      "title": "Maintenance in the Aquarium Tunnel",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_015: Maintenance in the Aquarium Tunnel\nOverall style and duration: Realistic, cinematic imagery in a curved public aquarium tunnel before opening hours, built around one simple continuous action. Keep caretaker Sol's identity, tunnel seams, water caustics, maintenance panel, floor markings, and tank geometry clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with deep aquatic immersion. Shimmering turquoise water caustics ripple across the curved acrylic tunnel walls as maintenance diver Sol unlocks a low inspection hatch.\n5s–10s: Eye-level lateral tracking shot. Sol kneels atop an anti-slip rubber mat, using a handheld digital gauge to check hydraulic pressure along the underwater tunnel seal.\n10s–15s: Medium observational shot with a subtle push-in. Sol traces a flexible hydraulic conduit from the pressure readout to a sealed bulkhead coupling, inspecting for signs of wear.\n15s–20s: Tight close-up focusing with shallow depth of field. Sol tightens a heavy brass coupling nut, peering through the clear curved acrylic to verify no micro-bubbles escape into the water.\n20s–25s: Over-the-shoulder framing shot. Looking past Sol's shoulder, the needle on the analog pressure dial smoothly sweeps upward, settling dead-center inside the green safety zone.\n25s–30s: Side tracking shot gliding along the rubber mat. Sol reaches toward the organized maintenance gear stationed beside the panel, selecting a replacement gasket with methodical care.\n30s–35s: Low-angle dynamic action shot. Working under the curved glass arch, Sol replaces a cylindrical air intake filter and clicks the locking bracket firmly into its housing.\n35s–40s: High-angle shot looking down through aquatic reflections. Sol double-checks the contents of the portable equipment container, neatly stowing each wrench into its designated foam slot.\n40s–45s: Medium frontal tracking shot dollying backward. Sol looks up in quiet awe as sea creatures drift serenely through the overhead waters, dappling the tunnel with hypnotic light patterns.\n45s–50s: Low-angle hero shot with a steady push-in. Sol firmly swings the heavy steel access panel closed, nodding in satisfaction as the magnetic latch engages with an audible snap.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across glass pressure gauges, acrylic structural joints, tool grips, and rippling turquoise light caustics.\n55s–60s: Static wide shot returning to the opening composition. Sol stands in the pristine, secure viewing tunnel, fully prepared as the aquarium prepares to welcome the day's visitors.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Sol's pale blue uniform into a black waterproof maintenance suit with lime-green shoulder panels. Preserve Sol's face, shaved head, boots, pose, tools, and aquarium tunnel. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 5,
+          "raw_user_edit": "From this shot onward, replace the tall yellow wheeled cart with a compact red hard-shell toolbox on the rubber mat. Keep the same tools inside, and preserve Sol's edited suit, panel, gauge, tunnel, and floor markings. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, add a school of exactly forty small silver fish circling above the tunnel while retaining the two large rays. Preserve Sol, the edited suit, red toolbox, tank geometry, water color, and caustic light. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_016",
+      "title": "Midnight at the Neon Laundromat",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_016: Midnight at the Neon Laundromat\nOverall style and duration: Realistic, cinematic imagery in a self-service laundromat on a quiet midnight street, built around one simple continuous action. Keep Hana's identity, washer rows, tiled floor, folding counter, spinning clothes, window geometry, and midnight timing clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with retro nocturnal ambiance. Chrome front-load washing machines gleam under overhead fluorescent lights as lone patron Hana sits on a molded plastic chair, watching colorful laundry tumble in hypnotic circles.\n5s–10s: Eye-level lateral tracking shot along the appliance bank. Checking a handwritten cycle timer, Hana stands up and paces down the tile floor toward the humming front dryer bank.\n10s–15s: Medium observational shot with a subtle push-in. Hana smoothly pauses to roll up her sleeves, then swings open a drum door to test the warmth of the tumbling load.\n15s–20s: Tight close-up focusing with shallow depth of field. With deft, practiced movements, she transfers a fresh stack of fluffy, warm terrycloth towels onto the laminate folding counter.\n20s–25s: Over-the-shoulder framing shot. Looking past Hana's shoulder, she glances toward the doorway as another customer walks past the folding tables, heading toward the far dryer unit.\n25s–30s: Side tracking shot gliding down the row. Both patrons sort their respective laundry baskets with quiet late-night consideration, maintaining an unhurried, independent rhythm.\n30s–35s: Low-angle dynamic action shot. With the central corridor wide and clear, Hana carries a folded pile of linens across the gleaming linoleum toward her laundry bag.\n35s–40s: High-angle shot looking down from the ceiling corner. The orderly geometry of the clean floor and spinning drum windows remains in clear view as the wash cycles complete.\n40s–45s: Medium frontal tracking shot dollying backward. Hana pauses by the front plate-glass window, gazing out at the quiet city street illuminated by the exterior storefront glow.\n45s–50s: Low-angle hero shot with a steady push-in. Bathed in the warm glow of the midnight shop, the customers finish folding the final garments, snapping their duffel bags shut.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across woven cotton towel loops, polished dryer dials, lustrous tiled floors, and glass reflections.\n55s–60s: Static wide shot returning to the opening composition. Both patrons stand beside their neatly bundled laundry in the sparkling, tranquil laundromat, ready to step out into the crisp midnight air.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Hana's mustard-yellow denim jacket into a fitted black leather jacket with silver snaps. Preserve her face, long ponytail, striped shirt, pose, laundry, and laundromat layout. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 4,
+          "raw_user_edit": "From this shot onward, add a second customer named Ravi at the far dryer, wearing a red knit beanie and gray hoodie. Preserve Hana and her edited jacket, keep their laundry loads separate, and leave all machines and furniture unchanged. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 6,
+          "raw_user_edit": "From this shot onward, remove the blue wire laundry cart from the center aisle, leaving the aisle fully clear. Preserve Hana, Ravi, both outfits, all laundry, machines, folding counter, and floor reflections. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_004",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "From this shot onward, change the exterior pink SOAP sign into a white neon WASH sign with a thin cyan border. Keep the sign size and position, window reflections, both customers, removed cart, machines, and midnight street unchanged. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_017",
+      "title": "Waiting at the Rural Bus Stop",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_017: Waiting at the Rural Bus Stop\nOverall style and duration: Realistic, cinematic imagery in a rural bus stop beside open fields in late afternoon, built around one simple continuous action. Keep traveler Ali's identity, bench, timetable, road direction, field boundaries, luggage position, and waiting action clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with nostalgic rural atmosphere. Lone traveler Ali sits quietly on a weathered wooden bench beneath an open timber shelter beside a country road, an aged paper timetable pinned to the post.\n5s–10s: Eye-level lateral tracking shot. Ali stands up to look down the winding asphalt road stretching toward distant rolling meadows, before returning calmly to the bench.\n10s–15s: Medium observational shot with a subtle push-in. The open country breeze stirs through the shelter, and the traveler reaches up to brush a stray strand from their brow while listening to the wind.\n15s–20s: Tight close-up focusing with shallow depth of field. Ali leans forward to re-read the printed departure schedule on the timetable, patiently tracking the evening arrival lines.\n20s–25s: Over-the-shoulder framing shot. Looking past Ali's shoulder, Ali reaches down beside the sturdy wooden bench leg, adjusting the handle of the packed travel luggage with a firm grip.\n25s–30s: Side tracking shot gliding along the bench. Resting one hand casually on the luggage handle, Ali looks expectant down the long rural straightaway bordered by stone hedgerows.\n30s–35s: Low-angle dynamic action shot. Mist drifts softly across the open fields, gently diffusing the silhouette of distant hedgerows while the immediate roadway remains visible.\n35s–40s: High-angle shot looking down from beneath the shelter eaves. Ali steps securely under the wooden roofline, tilting their head to catch the first distant rumble of a diesel engine.\n40s–45s: Medium frontal tracking shot dollying backward. Ali lifts and repositions the travel bag close to the bench edge, preparing to board with quiet anticipation.\n45s–50s: Low-angle hero shot with a steady push-in. Twin glowing bus headlights pierce through the outdoor haze along the roadway, illuminating the passenger stop with warm amber beams.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across luggage fabric weave, glistening moisture beads, crisp timetable lettering, and mossy weathered timber.\n55s–60s: Static wide shot returning to the opening composition. Ali stands composed beside the luggage as the rural bus pulls smoothly to the stop, ready for the journey onward.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Ali's long braid into short dark curls ending above the ears. Preserve Ali's face, brown coat, posture, bench, luggage, timetable, road, and fields. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 4,
+          "raw_user_edit": "From this shot onward, replace the worn brown leather suitcase with a teal hard-shell rolling suitcase with a black telescoping handle. Keep the luggage in the same position and preserve Ali's edited hair, coat, bench, road, and fields. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 6,
+          "raw_user_edit": "From this shot onward, add dense autumn fog with a faint amber tint across the fields, while keeping the near section of road visible. Preserve Ali, edited hair, teal suitcase, bench, shelter, timetable, and field boundaries. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_004",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "Correction to the earlier luggage edit: from this shot onward, replace the teal hard-shell suitcase with a soft sunflower-yellow canvas duffel with two navy handles. Keep it beside the same bench leg, and preserve Ali's edited hair, fog, coat, road, and all unrelated details. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_018",
+      "title": "A Changing Sky Above the Forge",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_018: A Changing Sky Above the Forge\nOverall style and duration: Realistic, cinematic imagery in a stone palace courtyard centered on an open blacksmith forge, built around one simple continuous action. Keep blacksmith Leora's identity, anvil position, forge, hammer, unfinished breastplate, courtyard arches, and metal heat clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with visceral forge atmosphere. In an open-air stone palace courtyard flanked by stone archways, blacksmith Leora heats the curving rim of an unfinished steel breastplate over roaring charcoal coals.\n5s–10s: Eye-level lateral tracking shot. Transferring the glowing orange metal onto the heavy anvil face with long tongs, Leora raises a square-faced forging hammer in a balanced stance.\n10s–15s: Medium observational shot with a subtle push-in. With rhythmic, thunderous strikes, she delivers three measured hammer blows, checking the camber against a carved wooden template.\n15s–20s: Tight close-up focusing with shallow depth of field. With deft tongs, she thrusts the workpiece back into the glowing coal bed, sweeping stray scale cleanly off the anvil table.\n20s–25s: Over-the-shoulder framing shot. Looking past her shoulder, Leora casts an experienced eye toward the defensive armor equipment resting at the anvil's base, matching lines of craftsmanship.\n25s–30s: Side tracking shot gliding along the stone courtyard. Leora compares the curvature of the breastplate flange with the adjacent metalwork, nodding as the contours align with precision.\n30s–35s: Low-angle dynamic action shot. Atmospheric gusts sweep across the flagstones as Leora stands stalwart over the forge, using her muscular frame to shelter the incandescent steel.\n35s–40s: High-angle shot looking down at the glowing coals. Sparks fly in brilliant cascades as she works the metal with rhythmic, circular hammer strokes around the radiant anvil horn.\n40s–45s: Medium frontal tracking shot dollying backward. Leora pauses on the stone courtyard to evaluate the steel temper, wiping a bead of perspiration as the metal cools to a dull cherry red.\n45s–50s: Low-angle hero shot with a steady push-in. With an audible hiss of steam, Leora plunges the forged rim into the quenching vat, resting her hammer head against the anvil face.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across hammer-textured steel armor, glowing embers, hardened anvil edges, and courtyard stone grain.\n55s–60s: Static wide shot returning to the opening composition. Leora stands proud beside her newly forged masterpiece, as quiet majesty settles over the historic palace courtyard.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Leora's brown leather apron into a royal-blue quilted smithing apron with brass corner studs. Preserve her face, tied red hair, linen shirt, gloves, pose, forge, and anvil. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 4,
+          "raw_user_edit": "From this shot onward, add a polished silver round shield embossed with a sun against the left side of the anvil. Keep Leora's edited apron, breastplate, hammer, forge, tools, and courtyard layout unchanged. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 6,
+          "raw_user_edit": "From this shot onward, add heavy rain across the courtyard, darkening the stone while keeping the forge safely lit. Preserve Leora, edited apron, silver shield, hot metal, anvil, arches, and work action. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_004",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "Correction to the previous weather edit: from this shot onward, remove the rain and instead add fine falling gray ash beneath a burnt-orange sky, with the courtyard stone dry again. Preserve Leora, edited apron, silver shield, forge, metal, anvil, and architecture. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_019",
+      "title": "Tending the Lunar Greenhouse",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_019: Tending the Lunar Greenhouse\nOverall style and duration: Realistic, cinematic imagery in a pressurized lunar greenhouse overlooking a gray crater plain, built around one simple continuous action. Keep scientist Nael's identity, helmet, tomato rows, airlock, lunar horizon, plant trays, and low-gravity motion clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot with futuristic science-fiction clarity. Inside a pressurized hydroponic dome on the moon, botanist Nael walks along lush rows of towering tomato vines while the marble-blue crescent of Earth glows through the reinforced observation bay.\n5s–10s: Eye-level lateral tracking shot following the botanist. Nael taps a handheld biometric tablet to inspect canopy humidity, monitoring nutrient flow while low lunar gravity lends a weightless bounce to each stride.\n10s–15s: Medium observational shot with a subtle push-in. Nael pauses before a lower seedling tray, tilting their helmet down to inspect tender pale green shoots emerging from mineral-rich lunar soil.\n15s–20s: Tight close-up focusing with shallow depth of field. With gloved precision, Nael toggles an automated micro-irrigation valve set beneath the root tier, priming the moisture conduits.\n20s–25s: Over-the-shoulder framing shot. Looking past Nael's shoulder, the automated irrigation equipment navigates smoothly down the center aisle, its nozzles releasing fine vapor across the foliage.\n25s–30s: Side tracking shot gliding down the planter rows. Nael paces along the hydroponic racks, confirming that every seedling receives optimal hydration without disturbing the roots.\n30s–35s: Low-angle dynamic action shot. The camera angles low along the sleek dome wall as the surrounding foliage thrives against the pristine pressurized partitions.\n35s–40s: High-angle shot looking down through the green canopy. Nael compares leaf pigmentation across multiple growth tiers, logging biometric progress into the central research node.\n40s–45s: Medium frontal tracking shot dollying backward. Nael applies targeted hydration to several dry leaves, ensuring delicate shoots receive balanced, gentle moisture.\n45s–50s: Low-angle hero shot with a steady push-in. A micro-fine blanket of suspended droplets settles across the tomato foliage, shimmering like morning dew under artificial daylight.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across the helmet visor curvature, delicate leaf veins, suspended mist motes, and crystal-clear greenhouse panes.\n55s–60s: Static wide shot returning to the opening composition. Nael stands serenely in the vibrant, thriving lunar greenhouse, a glowing cradle of life against the silent cratered wilderness outside.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, change Nael's clear visor into a reflective gold visor with a narrow clear strip at eye level. Preserve Nael's face behind the strip, white suit, helmet shape, pose, plants, and greenhouse. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 4,
+          "raw_user_edit": "From this shot onward, replace the green watering can with a knee-high white robotic sprayer on four black wheels. Keep the same water amount and target plants, and preserve Nael's gold visor, suit, trays, and greenhouse layout. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 6,
+          "raw_user_edit": "From this shot onward, add thin bioluminescent blue vines climbing the white greenhouse walls without covering any window or airlock. Preserve Nael, gold visor, robotic sprayer, existing crops, trays, lunar view, and lighting. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_004",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "Correction to the earlier tool edit: from this shot onward, replace the white robotic sprayer with a handheld silver misting wand connected to a transparent water tube. Preserve the water amount, target plants, Nael, gold visor, blue vines, trays, and greenhouse. Do not modify earlier shots."
+        }
+      ]
+    },
+    {
+      "id": "t2v_stream_edit_020",
+      "title": "Rescue in the Flooded Library",
+      "language": "en-US",
+      "duration_sec": 60,
+      "shots_per_script": 12,
+      "shot_duration_sec": 5,
+      "script_text": "Script t2v_stream_edit_020: Rescue in the Flooded Library\nOverall style and duration: Realistic, cinematic imagery in a historic library reading hall during an emergency flood rescue, built around one simple continuous action. Keep rescuer June's identity, shelf geometry, floating books, the central rescue route, water reflections, and clock location clearly visible and spatially consistent. Apply each interactive edit only from its specified shot onward; preserve all earlier shots, and carry every active edit forward until it is explicitly replaced or reversed. Total duration: 60 seconds, divided into 12 consecutive 5-second shots.\n0s–5s: Static wide establishing shot down the cathedral-like aisle. Pale window light cuts through the historic university library as lone emergency responder June wades cautiously through shallow water between towering carved oak bookcases.\n5s–10s: Eye-level lateral tracking shot skimming the water. June gently scoops a floating bundle of rare illuminated manuscripts from the surface, hoisting them safely onto a dry marble windowsill.\n10s–15s: Medium observational shot with a subtle push-in. A second responder wades into the aisle, forming a rescue team as they immediately establish a rapid hand-to-hand salvage chain.\n15s–20s: Tight close-up focusing with shallow depth of field. With waterproof handling, the responders pass sealed archival folios hand to hand toward the safety of the elevated mezzanine.\n20s–25s: Over-the-shoulder framing shot. Guiding the rescue boat carefully down the flooded corridor, June and Omar ease the vessel between the massive bookcases to load the most delicate collections.\n25s–30s: Side tracking shot gliding beside the book stacks. Both responders stack wrapped leather-bound volumes systematically into the boat hold, preserving the historical shelf arrangement.\n30s–35s: Low-angle dynamic action shot. The responders steady their footing against the surging current, keeping their upper bodies poised as they protect the precious texts held high.\n35s–40s: High-angle shot looking down from the gallery balustrade. Working in unison, the team continues shuttling stacks of archival boxes toward the secure exit route.\n40s–45s: Medium frontal tracking shot dollying backward. The responders pause in the library corridor to inspect their salvage progress, observing the receding waterline around the study tables.\n45s–50s: Low-angle hero shot with a steady push-in. Together they pull a protective tarp across the fully loaded vessel, lashing the cords securely to protect the rescued volumes.\n50s–55s: Macro detail pan with rack focus across textures. The camera glides across waterlines on polished wood, soaked canvas bindings, weathered leather covers, and safety gear buckles.\n55s–60s: Static wide shot returning to the opening composition. June and Omar stand vigilant beside their precious cargo of rescued knowledge in the historic library, as order and safety return to the grand hall.",
+      "interactive_edits": [
+        {
+          "edit_id": "edit_001",
+          "apply_before_shot_idx": 2,
+          "raw_user_edit": "From this shot onward, add a second rescuer named Omar beside June, wearing an orange life vest over a gray dry suit. Preserve June's identity and yellow vest, the books, water, shelves, tables, windows, and rescue route. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_002",
+          "apply_before_shot_idx": 4,
+          "raw_user_edit": "From this shot onward, replace the red inflatable raft with a narrow varnished wooden skiff with two blue rope loops. Keep the craft in the same aisle and preserve both rescuers, books, shelves, water level, tables, and windows. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_003",
+          "apply_before_shot_idx": 6,
+          "raw_user_edit": "From this shot onward, raise the floodwater from ankle depth to waist depth and make it murky, lifting the same loose floor books to the surface. Preserve both rescuers, wooden skiff, shelves, tables, architecture, and rescue route. Do not modify earlier shots."
+        },
+        {
+          "edit_id": "edit_004",
+          "apply_before_shot_idx": 8,
+          "raw_user_edit": "Correction to the previous flood edit: from this shot onward, lower the water back to ankle depth, make it clear, and reveal the blue-and-white tiled floor. Preserve both rescuers, wooden skiff, saved and floating books, shelves, tables, windows, and route. Do not modify earlier shots."
+        }
+      ]
+    }
+  ]
+}

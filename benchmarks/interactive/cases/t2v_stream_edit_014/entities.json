@@ -1,0 +1,116 @@
+{
+  "case_id": "t2v_stream_edit_014",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_014:character:0",
+      "kind": "character",
+      "source_identifier": "Celia",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Celia",
+        "is_visible": true,
+        "static_features": "A woman in her late 20s with an athletic build, sharp facial features, defined jawline, dark arched eyebrows, and shoulder-length wavy dark brown hair.",
+        "state_description": "Dressed in a beige rehearsal tunic, dark brown leggings, and knee-high leather boots, with her hair styled in a half-up ponytail.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_014/images/character_00/front.png",
+          "description": "front identity reference. A woman in her late 20s with an athletic build, sharp facial features, defined jawline, dark arched eyebrows, and shoulder-length wavy dark brown hair. Dressed in a beige rehearsal tunic, dark brown leggings, and knee-high leather boots, with her hair styled in a half-up ponytail."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_014/images/character_00/side.png",
+          "description": "side identity reference. A woman in her late 20s with an athletic build, sharp facial features, defined jawline, dark arched eyebrows, and shoulder-length wavy dark brown hair. Dressed in a beige rehearsal tunic, dark brown leggings, and knee-high leather boots, with her hair styled in a half-up ponytail."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_014/images/character_00/back.png",
+          "description": "back identity reference. A woman in her late 20s with an athletic build, sharp facial features, defined jawline, dark arched eyebrows, and shoulder-length wavy dark brown hair. Dressed in a beige rehearsal tunic, dark brown leggings, and knee-high leather boots, with her hair styled in a half-up ponytail."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_014:character:1",
+      "kind": "character",
+      "source_identifier": "Bo",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Bo",
+        "is_visible": true,
+        "static_features": "A man in his early 30s with a tall, broad-shouldered frame, a square jawline, deep-set hazel eyes, and short-cropped light brown hair.",
+        "state_description": "Dressed in a casual grey linen rehearsal shirt with sleeves rolled up to his forearms, dark trousers, and dark leather shoes.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_014/images/character_01/front.png",
+          "description": "front identity reference. A man in his early 30s with a tall, broad-shouldered frame, a square jawline, deep-set hazel eyes, and short-cropped light brown hair. Dressed in a casual grey linen rehearsal shirt with sleeves rolled up to his forearms, dark trousers, and dark leather shoes."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_014/images/character_01/side.png",
+          "description": "side identity reference. A man in his early 30s with a tall, broad-shouldered frame, a square jawline, deep-set hazel eyes, and short-cropped light brown hair. Dressed in a casual grey linen rehearsal shirt with sleeves rolled up to his forearms, dark trousers, and dark leather shoes."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_014/images/character_01/back.png",
+          "description": "back identity reference. A man in his early 30s with a tall, broad-shouldered frame, a square jawline, deep-set hazel eyes, and short-cropped light brown hair. Dressed in a casual grey linen rehearsal shirt with sleeves rolled up to his forearms, dark trousers, and dark leather shoes."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_014:environment:0",
+      "kind": "environment",
+      "source_identifier": "Open-Air Theater",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Open-Air Theater",
+        "location_type": "exterior",
+        "static_features": "An outdoor open-air theater featuring a elevated wooden stage flanked by a curtain frame. Tiered stone amphitheater seating extends out in front of the stage. The rear of the stage is framed with a painted green forest backdrop, and a prop table is set up adjacent to the stage area.",
+        "state_description": "Illuminated by natural afternoon daylight, creating a clear outdoor rehearsal atmosphere over the empty stone seating.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_014/images/environment_00/primary.png",
+          "description": "primary identity reference. An outdoor open-air theater featuring a elevated wooden stage flanked by a curtain frame. Tiered stone amphitheater seating extends out in front of the stage. The rear of the stage is framed with a painted green forest backdrop, and a prop table is set up adjacent to the stage area. Illuminated by natural afternoon daylight, creating a clear outdoor rehearsal atmosphere over the empty stone seating."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_014:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "polished_silver_prop_sword",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "polished_silver_prop_sword",
+        "category": "prop",
+        "static_features": "Polished silver prop sword.",
+        "state_description": "Rests on the prop table on stage during the opening shot.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Open-Air Theater"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_014/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Polished silver prop sword. Rests on the prop table on stage during the opening shot."
+        }
+      },
+      "associated_environment_id": "t2v_stream_edit_014:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_014:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_014:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 has only Celia and Bo, the silver sword, and green forest backdrop. The third performer, sword removal, and skyline edits begin at shots 2, 5, and 8."
+  ]
+}

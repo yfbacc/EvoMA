@@ -1,0 +1,116 @@
+{
+  "case_id": "t2v_stream_edit_004",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_004:character:0",
+      "kind": "character",
+      "source_identifier": "Samira",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Samira",
+        "is_visible": true,
+        "static_features": "A female archaeologist in her early 30s with a lean, athletic physique, sun-kissed olive skin, expressive dark almond-shaped eyes, a straight nose bridge, and a sharp, defined jawline.",
+        "state_description": "Kneeling under the shade, wearing a sand-colored linen headscarf neatly wrapped around her head, a lightweight khaki long-sleeve field shirt with sleeves rolled up to her forearms, and durable earth-toned desert trousers, with a light dusting of soil on her clothes.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_004/images/character_00/front.png",
+          "description": "front identity reference. A female archaeologist in her early 30s with a lean, athletic physique, sun-kissed olive skin, expressive dark almond-shaped eyes, a straight nose bridge, and a sharp, defined jawline. Kneeling under the shade, wearing a sand-colored linen headscarf neatly wrapped around her head, a lightweight khaki long-sleeve field shirt with sleeves rolled up to her forearms, and durable earth-toned desert trousers, with a light dusting of soil on her clothes."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_004/images/character_00/side.png",
+          "description": "side identity reference. A female archaeologist in her early 30s with a lean, athletic physique, sun-kissed olive skin, expressive dark almond-shaped eyes, a straight nose bridge, and a sharp, defined jawline. Kneeling under the shade, wearing a sand-colored linen headscarf neatly wrapped around her head, a lightweight khaki long-sleeve field shirt with sleeves rolled up to her forearms, and durable earth-toned desert trousers, with a light dusting of soil on her clothes."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_004/images/character_00/back.png",
+          "description": "back identity reference. A female archaeologist in her early 30s with a lean, athletic physique, sun-kissed olive skin, expressive dark almond-shaped eyes, a straight nose bridge, and a sharp, defined jawline. Kneeling under the shade, wearing a sand-colored linen headscarf neatly wrapped around her head, a lightweight khaki long-sleeve field shirt with sleeves rolled up to her forearms, and durable earth-toned desert trousers, with a light dusting of soil on her clothes."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_004:environment:0",
+      "kind": "environment",
+      "source_identifier": "Desert Excavation Camp",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Desert Excavation Camp",
+        "location_type": "mixed",
+        "static_features": "A compact desert excavation site marked with a grid layout on the sandy terrain, featuring a canvas shade structure anchored overhead. Scattered stone fragments lie around the site, situated beside the structural entrance to a newly opened ancient stone chamber.",
+        "state_description": "Warm, bright natural desert sunlight filtered beneath the canvas shade canopy, with subtle airborne dust in a dry, sunlit atmospheric environment.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_004/images/environment_00/primary.png",
+          "description": "primary identity reference. A compact desert excavation site marked with a grid layout on the sandy terrain, featuring a canvas shade structure anchored overhead. Scattered stone fragments lie around the site, situated beside the structural entrance to a newly opened ancient stone chamber. Warm, bright natural desert sunlight filtered beneath the canvas shade canopy, with subtle airborne dust in a dry, sunlit atmospheric environment."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_004:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "carved_stone_disk",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "carved_stone_disk",
+        "category": "prop",
+        "static_features": "A carved stone disk featuring ancient markings.",
+        "state_description": "Lying on the ground in the excavation area beside Samira under the canvas shade.",
+        "state_features": {},
+        "associated_character": "Samira",
+        "associated_environment": "Desert Excavation Camp"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_004/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A carved stone disk featuring ancient markings. Lying on the ground in the excavation area beside Samira under the canvas shade."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_004:character:0",
+      "associated_environment_id": "t2v_stream_edit_004:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_004:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "camel_hair_brush",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "camel_hair_brush",
+        "category": "prop",
+        "static_features": "A soft camel-hair brush.",
+        "state_description": "Held or used by Samira as an inspection tool beside the carved stone disk.",
+        "state_features": {},
+        "associated_character": "Samira",
+        "associated_environment": "Desert Excavation Camp"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_004/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A soft camel-hair brush. Held or used by Samira as an inspection tool beside the carved stone disk."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_004:character:0",
+      "associated_environment_id": "t2v_stream_edit_004:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_004:noteworthy:1",
+      "predicate": "held_by",
+      "object": "t2v_stream_edit_004:character:0"
+    },
+    {
+      "subject": "t2v_stream_edit_004:noteworthy:0",
+      "predicate": "located_at",
+      "object": "t2v_stream_edit_004:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 contains the sand-colored linen headscarf and camel-hair brush only. Their replacements begin at shots 3 and 7."
+  ]
+}

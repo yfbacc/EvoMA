@@ -1,0 +1,78 @@
+{
+  "case_id": "t2v_mem_029",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_029:character:0",
+      "kind": "character",
+      "source_identifier": "Elena",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Elena",
+        "is_visible": true,
+        "static_features": "A 31-year-old woman with hazel hair styled in a side ponytail and clear eyes behind thin, round metal-wire spectacles. She has a slender build and fair skin.",
+        "state_description": "She wears a spotless pale grass-green ripstop field jacket with a wind hood, dark grey waterproof cargo pants, high-top rubber field boots, and protective dark field gloves. Her side ponytail is neatly tied and her metal-wire glasses are clean and aligned straight on her face.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_029/images/character_00/front.png",
+          "description": "front identity reference. A 31-year-old woman with hazel hair styled in a side ponytail and clear eyes behind thin, round metal-wire spectacles. She has a slender build and fair skin. She wears a spotless pale grass-green ripstop field jacket with a wind hood, dark grey waterproof cargo pants, high-top rubber field boots, and protective dark field gloves. Her side ponytail is neatly tied and her metal-wire glasses are clean and aligned straight on her face."
+        },
+        "side": {
+          "path": "cases/t2v_mem_029/images/character_00/side.png",
+          "description": "side identity reference. A 31-year-old woman with hazel hair styled in a side ponytail and clear eyes behind thin, round metal-wire spectacles. She has a slender build and fair skin. She wears a spotless pale grass-green ripstop field jacket with a wind hood, dark grey waterproof cargo pants, high-top rubber field boots, and protective dark field gloves. Her side ponytail is neatly tied and her metal-wire glasses are clean and aligned straight on her face."
+        },
+        "back": {
+          "path": "cases/t2v_mem_029/images/character_00/back.png",
+          "description": "back identity reference. A 31-year-old woman with hazel hair styled in a side ponytail and clear eyes behind thin, round metal-wire spectacles. She has a slender build and fair skin. She wears a spotless pale grass-green ripstop field jacket with a wind hood, dark grey waterproof cargo pants, high-top rubber field boots, and protective dark field gloves. Her side ponytail is neatly tied and her metal-wire glasses are clean and aligned straight on her face."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_029:environment:0",
+      "kind": "environment",
+      "source_identifier": "Arctic Tundra Peatland",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Arctic Tundra Peatland",
+        "location_type": "exterior",
+        "static_features": "An expansive open high-latitude Arctic tundra peatland terrain covered in a thick carpet of red-and-green sphagnum moss, interspersed with decayed black timber stumps, muddy peat soil, and stagnant dark marsh pools.",
+        "state_description": "Wrapped in thick, freezing white fog gliding low across the ground under a cold, solemn atmosphere and gloomy grey ambient lighting.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_029/images/environment_00/primary.png",
+          "description": "primary identity reference. An expansive open high-latitude Arctic tundra peatland terrain covered in a thick carpet of red-and-green sphagnum moss, interspersed with decayed black timber stumps, muddy peat soil, and stagnant dark marsh pools. Wrapped in thick, freezing white fog gliding low across the ground under a cold, solemn atmosphere and gloomy grey ambient lighting."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_029:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "handheld_peat_carbon_flux_analyzer",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "handheld_peat_carbon_flux_analyzer",
+        "category": "prop",
+        "static_features": "A professional handheld infrared peat carbon flux analyzer equipped with a transparent cylindrical plexiglass chamber at its base, an surrounding LED ring, a side canister bay, and an LCD display screen.",
+        "state_description": "Cradled by Elena. The plexiglass chamber is clear and undamaged, the surrounding LED ring emits a steady warm green calibration glow, and the LCD screen displays baseline readings.",
+        "state_features": {},
+        "associated_character": "Elena",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_029/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A professional handheld infrared peat carbon flux analyzer equipped with a transparent cylindrical plexiglass chamber at its base, an surrounding LED ring, a side canister bay, and an LCD display screen. Cradled by Elena. The plexiglass chamber is clear and undamaged, the surrounding LED ring emits a steady warm green calibration glow, and the LCD screen displays baseline readings."
+        }
+      },
+      "associated_character_id": "t2v_mem_029:character:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

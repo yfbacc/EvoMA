@@ -1,0 +1,92 @@
+{
+  "case_id": "t2v_stream_edit_015",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_015:character:0",
+      "kind": "character",
+      "source_identifier": "Caretaker Sol",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Caretaker Sol",
+        "is_visible": true,
+        "static_features": "A lean maintenance caretaker in their late 30s with a fully shaved clean scalp, dark-brown eyes, straight nose bridge, and defined jawline.",
+        "state_description": "Wearing a pale blue short-sleeved maintenance uniform shirt with front chest pockets, dark blue work trousers, and heavy-duty black work boots.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_015/images/character_00/front.png",
+          "description": "front identity reference. A lean maintenance caretaker in their late 30s with a fully shaved clean scalp, dark-brown eyes, straight nose bridge, and defined jawline. Wearing a pale blue short-sleeved maintenance uniform shirt with front chest pockets, dark blue work trousers, and heavy-duty black work boots."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_015/images/character_00/side.png",
+          "description": "side identity reference. A lean maintenance caretaker in their late 30s with a fully shaved clean scalp, dark-brown eyes, straight nose bridge, and defined jawline. Wearing a pale blue short-sleeved maintenance uniform shirt with front chest pockets, dark blue work trousers, and heavy-duty black work boots."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_015/images/character_00/back.png",
+          "description": "back identity reference. A lean maintenance caretaker in their late 30s with a fully shaved clean scalp, dark-brown eyes, straight nose bridge, and defined jawline. Wearing a pale blue short-sleeved maintenance uniform shirt with front chest pockets, dark blue work trousers, and heavy-duty black work boots."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_015:environment:0",
+      "kind": "environment",
+      "source_identifier": "aquarium tunnel",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "aquarium tunnel",
+        "location_type": "interior",
+        "static_features": "A curved acrylic public aquarium tunnel featuring clear structural seams, floor markings, a built-in low maintenance wall panel, and an overhead tank structure.",
+        "state_description": "Early morning before-opening-hours atmosphere with soft ambient underwater illumination and water caustics dancing across the floor and tunnel walls.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_015/images/environment_00/primary.png",
+          "description": "primary identity reference. A curved acrylic public aquarium tunnel featuring clear structural seams, floor markings, a built-in low maintenance wall panel, and an overhead tank structure. Early morning before-opening-hours atmosphere with soft ambient underwater illumination and water caustics dancing across the floor and tunnel walls."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_015:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "yellow_wheeled_tool_cart",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "yellow_wheeled_tool_cart",
+        "category": "prop",
+        "static_features": "Tall, yellow, wheeled tool cart.",
+        "state_description": "Stands beside the low maintenance panel beneath the curved tank.",
+        "state_features": {},
+        "associated_character": "Caretaker Sol",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_015/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Tall, yellow, wheeled tool cart. Stands beside the low maintenance panel beneath the curved tank."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_015:character:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_015:noteworthy:0",
+      "predicate": "used_by",
+      "object": "t2v_stream_edit_015:character:0"
+    },
+    {
+      "subject": "t2v_stream_edit_015:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_015:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 retains Sol's pale-blue uniform, yellow cart, and exactly two large rays. The suit, toolbox, and forty-fish edits begin at shots 2, 5, and 8."
+  ]
+}

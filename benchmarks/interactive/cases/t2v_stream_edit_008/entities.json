@@ -1,0 +1,144 @@
+{
+  "case_id": "t2v_stream_edit_008",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_008:character:0",
+      "kind": "character",
+      "source_identifier": "Guard Nadi",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Guard Nadi",
+        "is_visible": true,
+        "static_features": "A man in his late 30s with a square jawline, short neatly trimmed dark brown hair, clear brown eyes, strong brows, and a sturdy athletic build.",
+        "state_description": "Dressed in a dark navy blue security uniform shirt with neat collar detail, dark navy trousers, and polished black leather duty boots.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_008/images/character_00/front.png",
+          "description": "front identity reference. A man in his late 30s with a square jawline, short neatly trimmed dark brown hair, clear brown eyes, strong brows, and a sturdy athletic build. Dressed in a dark navy blue security uniform shirt with neat collar detail, dark navy trousers, and polished black leather duty boots."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_008/images/character_00/side.png",
+          "description": "side identity reference. A man in his late 30s with a square jawline, short neatly trimmed dark brown hair, clear brown eyes, strong brows, and a sturdy athletic build. Dressed in a dark navy blue security uniform shirt with neat collar detail, dark navy trousers, and polished black leather duty boots."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_008/images/character_00/back.png",
+          "description": "back identity reference. A man in his late 30s with a square jawline, short neatly trimmed dark brown hair, clear brown eyes, strong brows, and a sturdy athletic build. Dressed in a dark navy blue security uniform shirt with neat collar detail, dark navy trousers, and polished black leather duty boots."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_008:character:1",
+      "kind": "character",
+      "source_identifier": "Curator Lio",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Curator Lio",
+        "is_visible": true,
+        "static_features": "A man in his early 40s with a lean slender frame, short side-parted dark hair, thin black-rimmed eyeglasses, hazel eyes, and a pale complexion.",
+        "state_description": "Wearing a tailored charcoal grey blazer over a buttoned white dress shirt, fitted dark trousers, and black leather dress shoes.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_008/images/character_01/front.png",
+          "description": "front identity reference. A man in his early 40s with a lean slender frame, short side-parted dark hair, thin black-rimmed eyeglasses, hazel eyes, and a pale complexion. Wearing a tailored charcoal grey blazer over a buttoned white dress shirt, fitted dark trousers, and black leather dress shoes."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_008/images/character_01/side.png",
+          "description": "side identity reference. A man in his early 40s with a lean slender frame, short side-parted dark hair, thin black-rimmed eyeglasses, hazel eyes, and a pale complexion. Wearing a tailored charcoal grey blazer over a buttoned white dress shirt, fitted dark trousers, and black leather dress shoes."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_008/images/character_01/back.png",
+          "description": "back identity reference. A man in his early 40s with a lean slender frame, short side-parted dark hair, thin black-rimmed eyeglasses, hazel eyes, and a pale complexion. Wearing a tailored charcoal grey blazer over a buttoned white dress shirt, fitted dark trousers, and black leather dress shoes."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_008:environment:0",
+      "kind": "environment",
+      "source_identifier": "Marble Sculpture Gallery",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Marble Sculpture Gallery",
+        "location_type": "interior",
+        "static_features": "A spacious, elegant gallery room featuring polished, highly reflective floors and white walls. Multiple white plinths are arranged across the floor, including a prominent central square plinth supporting a white marble statue. Velvet ropes and protective stanchions are set up around the display areas.",
+        "state_description": "Illuminated by neutral white ceiling lights providing bright, even illumination across the room. The atmosphere is quiet and undisturbed immediately after closing time.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_008/images/environment_00/primary.png",
+          "description": "primary identity reference. A spacious, elegant gallery room featuring polished, highly reflective floors and white walls. Multiple white plinths are arranged across the floor, including a prominent central square plinth supporting a white marble statue. Velvet ropes and protective stanchions are set up around the display areas. Illuminated by neutral white ceiling lights providing bright, even illumination across the room. The atmosphere is quiet and undisturbed immediately after closing time."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_008:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "white_marble_statue",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "white_marble_statue",
+        "category": "prop",
+        "static_features": "White marble sculpture carved from smooth white stone.",
+        "state_description": "Stands upright on the central square plinth in the gallery under neutral white ceiling light.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Marble Sculpture Gallery"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_008/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. White marble sculpture carved from smooth white stone. Stands upright on the central square plinth in the gallery under neutral white ceiling light."
+        }
+      },
+      "associated_environment_id": "t2v_stream_edit_008:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_008:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "gallery_labels",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "gallery_labels",
+        "category": "detail",
+        "static_features": "Small informative gallery text plaques.",
+        "state_description": "Mounted near or on the white plinths beside the sculptures.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Marble Sculpture Gallery"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_008/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Small informative gallery text plaques. Mounted near or on the white plinths beside the sculptures."
+        }
+      },
+      "associated_environment_id": "t2v_stream_edit_008:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_008:noteworthy:0",
+      "predicate": "displayed_in",
+      "object": "t2v_stream_edit_008:environment:0"
+    },
+    {
+      "subject": "t2v_stream_edit_008:noteworthy:1",
+      "predicate": "mounted_in",
+      "object": "t2v_stream_edit_008:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "Curator Lio is present in state 0 and is removed only from shot 2 onward. The statue and lighting replacements begin at shots 5 and 8.",
+    "Nadi's clipboard remains a scripted action prop rather than a separately frozen noteworthy identity."
+  ]
+}

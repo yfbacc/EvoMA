@@ -1,0 +1,149 @@
+{
+  "case_id": "t2v_stream_edit_012",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_012:character:0",
+      "kind": "character",
+      "source_identifier": "Ren",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Ren",
+        "is_visible": true,
+        "static_features": "A lean man in his late 30s with calm dark-brown eyes, olive-toned skin, and neatly swept-back black hair tied in a small low knot; he wears no glasses.",
+        "state_description": "Kneeling in formal seiza with hands on his thighs, wearing a dark indigo samue robe and matching waist tie.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_012/images/character_00/front.png",
+          "description": "front identity reference. A lean man in his late 30s with calm dark-brown eyes, olive-toned skin, and neatly swept-back black hair tied in a small low knot; he wears no glasses. Kneeling in formal seiza with hands on his thighs, wearing a dark indigo samue robe and matching waist tie."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_012/images/character_00/side.png",
+          "description": "side identity reference. A lean man in his late 30s with calm dark-brown eyes, olive-toned skin, and neatly swept-back black hair tied in a small low knot; he wears no glasses. Kneeling in formal seiza with hands on his thighs, wearing a dark indigo samue robe and matching waist tie."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_012/images/character_00/back.png",
+          "description": "back identity reference. A lean man in his late 30s with calm dark-brown eyes, olive-toned skin, and neatly swept-back black hair tied in a small low knot; he wears no glasses. Kneeling in formal seiza with hands on his thighs, wearing a dark indigo samue robe and matching waist tie."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_012:environment:0",
+      "kind": "environment",
+      "source_identifier": "mountain_tea_house",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "mountain_tea_house",
+        "location_type": "interior",
+        "static_features": "Small, minimalist mountain tea house interior featuring traditional tatami mat floor layout, a low cedar wood table, and a large panoramic window frame looking out toward a distant mountain ridge profile.",
+        "state_description": "Cold, soft daylight filtering through the panoramic window, with thick falling snow outside partially obscuring the mountain ridge beyond, creating a serene and quiet atmosphere.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_012/images/environment_00/primary.png",
+          "description": "primary identity reference. Small, minimalist mountain tea house interior featuring traditional tatami mat floor layout, a low cedar wood table, and a large panoramic window frame looking out toward a distant mountain ridge profile. Cold, soft daylight filtering through the panoramic window, with thick falling snow outside partially obscuring the mountain ridge beyond, creating a serene and quiet atmosphere."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_012:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "matte_black_iron_kettle",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "matte_black_iron_kettle",
+        "category": "prop",
+        "static_features": "Matte black iron tea kettle.",
+        "state_description": "Used by tea host Ren beside the low cedar table.",
+        "state_features": {},
+        "associated_character": "Ren",
+        "associated_environment": "mountain_tea_house"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_012/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Matte black iron tea kettle. Used by tea host Ren beside the low cedar table."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_012:character:0",
+      "associated_environment_id": "t2v_stream_edit_012:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_012:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "low_cedar_table",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "low_cedar_table",
+        "category": "prop",
+        "static_features": "Low wooden table made of cedar.",
+        "state_description": "Placed on the tatami floor in front of tea host Ren.",
+        "state_features": {},
+        "associated_character": "Ren",
+        "associated_environment": "mountain_tea_house"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_012/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Low wooden table made of cedar. Placed on the tatami floor in front of tea host Ren."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_012:character:0",
+      "associated_environment_id": "t2v_stream_edit_012:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_012:noteworthy:2",
+      "kind": "noteworthy",
+      "source_identifier": "tea_cups",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "tea_cups",
+        "category": "prop",
+        "static_features": "Small traditional tea cups.",
+        "state_description": "Arranged on the low cedar table.",
+        "state_features": {},
+        "associated_character": "Ren",
+        "associated_environment": "mountain_tea_house"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_012/images/noteworthy_02/primary.png",
+          "description": "primary identity reference. Small traditional tea cups. Arranged on the low cedar table."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_012:character:0",
+      "associated_environment_id": "t2v_stream_edit_012:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_012:noteworthy:0",
+      "predicate": "used_by",
+      "object": "t2v_stream_edit_012:character:0"
+    },
+    {
+      "subject": "t2v_stream_edit_012:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_012:environment:0"
+    },
+    {
+      "subject": "t2v_stream_edit_012:noteworthy:1",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_012:environment:0"
+    },
+    {
+      "subject": "t2v_stream_edit_012:noteworthy:2",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_012:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 has no glasses, uses the matte-black iron kettle, and retains falling snow. The glasses, teapot, and clear-sky edits begin at shots 2, 5, and 8."
+  ]
+}

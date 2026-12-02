@@ -1,0 +1,84 @@
+{
+  "case_id": "t2v_mem_019",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_019:character:0",
+      "kind": "character",
+      "source_identifier": "Matthew",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Matthew",
+        "is_visible": true,
+        "static_features": "A 36-year-old male boiler mechanic with a rugged physique, dark curly hair pomaded back, a firm jawline, and a distinct two-centimeter pale white scar across his right brow.",
+        "state_description": "Dressed in a bone-dry white sleeveless ribbed undershirt and dark grey denim overalls, right bib strap buckled and left strap hanging at his hip. One healed pale two-centimeter scar crosses his right brow; no new burns, wetness or dirt.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_019/images/character_00/front.png",
+          "description": "front identity reference. A 36-year-old male boiler mechanic with a rugged physique, dark curly hair pomaded back, a firm jawline, and a distinct two-centimeter pale white scar across his right brow. Dressed in a bone-dry white sleeveless ribbed undershirt and dark grey denim overalls, right bib strap buckled and left strap hanging at his hip. One healed pale two-centimeter scar crosses his right brow; no new burns, wetness or dirt."
+        },
+        "side": {
+          "path": "cases/t2v_mem_019/images/character_00/side.png",
+          "description": "side identity reference. A 36-year-old male boiler mechanic with a rugged physique, dark curly hair pomaded back, a firm jawline, and a distinct two-centimeter pale white scar across his right brow. Dressed in a bone-dry white sleeveless ribbed undershirt and dark grey denim overalls, right bib strap buckled and left strap hanging at his hip. One healed pale two-centimeter scar crosses his right brow; no new burns, wetness or dirt."
+        },
+        "back": {
+          "path": "cases/t2v_mem_019/images/character_00/back.png",
+          "description": "back identity reference. A 36-year-old male boiler mechanic with a rugged physique, dark curly hair pomaded back, a firm jawline, and a distinct two-centimeter pale white scar across his right brow. Dressed in a bone-dry white sleeveless ribbed undershirt and dark grey denim overalls, right bib strap buckled and left strap hanging at his hip. One healed pale two-centimeter scar crosses his right brow; no new burns, wetness or dirt."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_019:environment:0",
+      "kind": "environment",
+      "source_identifier": "Locomotive Service Pit",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Locomotive Service Pit",
+        "location_type": "interior",
+        "static_features": "A 1.5-meter-deep industrial service pit featuring red brick walls, a floor paved with red brick and iron walkway plates, and a brick drainage trench. Suspended directly overhead is the massive black iron chassis of a steam locomotive, complete with heavy connecting rods, brake shoes, large drive wheels, and thick high-pressure copper pipes. Fixed low-voltage explosion-proof bulkhead lamps are mounted along the brick walls, and a roof skylight is located in the structure high above.",
+        "state_description": "In its initial state, the pit environment has clear visibility and a quiet atmosphere heavy with mineral grease. The space is illuminated by the dim, warm glow of yellow explosion-proof bulkhead lamps lining the brick walls, and the brick floor and iron walkway plates are dry.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_019/images/environment_00/primary.png",
+          "description": "primary identity reference. A 1.5-meter-deep industrial service pit featuring red brick walls, a floor paved with red brick and iron walkway plates, and a brick drainage trench. Suspended directly overhead is the massive black iron chassis of a steam locomotive, complete with heavy connecting rods, brake shoes, large drive wheels, and thick high-pressure copper pipes. Fixed low-voltage explosion-proof bulkhead lamps are mounted along the brick walls, and a roof skylight is located in the structure high above. In its initial state, the pit environment has clear visibility and a quiet atmosphere heavy with mineral grease. The space is illuminated by the dim, warm glow of yellow explosion-proof bulkhead lamps lining the brick walls, and the brick floor and iron walkway plates are dry."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_019:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "boiler_test_hammer",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "boiler_test_hammer",
+        "category": "prop",
+        "static_features": "An 80-centimeter cast-steel boiler test hammer featuring a steel head with a pointed peen and a golden hickory wooden handle.",
+        "state_description": "Held in Matthew's right hand in pristine, intact condition with an unmodified golden wooden handle.",
+        "state_features": {},
+        "associated_character": "Matthew",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_019/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. An 80-centimeter cast-steel boiler test hammer featuring a steel head with a pointed peen and a golden hickory wooden handle. Held in Matthew's right hand in pristine, intact condition with an unmodified golden wooden handle."
+        }
+      },
+      "associated_character_id": "t2v_mem_019:character:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_019:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_019:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

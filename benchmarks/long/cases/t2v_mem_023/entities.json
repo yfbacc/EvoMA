@@ -1,0 +1,140 @@
+{
+  "case_id": "t2v_mem_023",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_023:character:0",
+      "kind": "character",
+      "source_identifier": "Olaf",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Olaf",
+        "is_visible": true,
+        "static_features": "46-year-old man with a frost-caked tawny beard, weather-beaten sunburnt skin, and a rugged facial structure.",
+        "state_description": "Dressed in an intact heavy dark blue polar parka with polarized anti-snowblind goggles pulled over his eyes.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_023/images/character_00/front.png",
+          "description": "front identity reference. 46-year-old man with a frost-caked tawny beard, weather-beaten sunburnt skin, and a rugged facial structure. Dressed in an intact heavy dark blue polar parka with polarized anti-snowblind goggles pulled over his eyes."
+        },
+        "side": {
+          "path": "cases/t2v_mem_023/images/character_00/side.png",
+          "description": "side identity reference. 46-year-old man with a frost-caked tawny beard, weather-beaten sunburnt skin, and a rugged facial structure. Dressed in an intact heavy dark blue polar parka with polarized anti-snowblind goggles pulled over his eyes."
+        },
+        "back": {
+          "path": "cases/t2v_mem_023/images/character_00/back.png",
+          "description": "back identity reference. 46-year-old man with a frost-caked tawny beard, weather-beaten sunburnt skin, and a rugged facial structure. Dressed in an intact heavy dark blue polar parka with polarized anti-snowblind goggles pulled over his eyes."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_023:character:1",
+      "kind": "character",
+      "source_identifier": "Nora",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Nora",
+        "is_visible": true,
+        "static_features": "33-year-old woman with blonde hair, a pale complexion, and sharp facial features.",
+        "state_description": "Blonde hair tucked neatly inside a red-and-grey knit ski hat, wearing a fully fastened bright yellow polar expedition suit and black touchscreen thermal gloves.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_023/images/character_01/front.png",
+          "description": "front identity reference. 33-year-old woman with blonde hair, a pale complexion, and sharp facial features. Blonde hair tucked neatly inside a red-and-grey knit ski hat, wearing a fully fastened bright yellow polar expedition suit and black touchscreen thermal gloves."
+        },
+        "side": {
+          "path": "cases/t2v_mem_023/images/character_01/side.png",
+          "description": "side identity reference. 33-year-old woman with blonde hair, a pale complexion, and sharp facial features. Blonde hair tucked neatly inside a red-and-grey knit ski hat, wearing a fully fastened bright yellow polar expedition suit and black touchscreen thermal gloves."
+        },
+        "back": {
+          "path": "cases/t2v_mem_023/images/character_01/back.png",
+          "description": "back identity reference. 33-year-old woman with blonde hair, a pale complexion, and sharp facial features. Blonde hair tucked neatly inside a red-and-grey knit ski hat, wearing a fully fastened bright yellow polar expedition suit and black touchscreen thermal gloves."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_023:environment:0",
+      "kind": "environment",
+      "source_identifier": "Geodesic Laboratory Dome",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Geodesic Laboratory Dome",
+        "location_type": "interior",
+        "static_features": "An insulated orange geodesic dome structure featuring sweeping glass skylights, portholes, and an inner airlock door with a manual latch. The floor is lined with patterned silver anti-slip aluminum plates. The space is anchored by an electric vertical drill rig, a V-shaped measurement trough workbench, overhead work lamp fixtures, and cryogenic storage lockers along the perimeter walls.",
+        "state_description": "The interior is lit in stark white light by two overhead incandescent work lamps, creating a calm, quiet atmosphere with clear viewing conditions through the skylights and portholes.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_023/images/environment_00/primary.png",
+          "description": "primary identity reference. An insulated orange geodesic dome structure featuring sweeping glass skylights, portholes, and an inner airlock door with a manual latch. The floor is lined with patterned silver anti-slip aluminum plates. The space is anchored by an electric vertical drill rig, a V-shaped measurement trough workbench, overhead work lamp fixtures, and cryogenic storage lockers along the perimeter walls. The interior is lit in stark white light by two overhead incandescent work lamps, creating a calm, quiet atmosphere with clear viewing conditions through the skylights and portholes."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_023:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "ice_core",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "ice_core",
+        "category": "prop",
+        "static_features": "One-meter long and ten-centimeter thick cylindrical core made of pure, transparent optical-crystal ancient ice containing trapped minute needle-like prehistoric air bubbles.",
+        "state_description": "Being slowly extracted by the drill head at the vertical drill rig inside the laboratory dome, pristine and unmarked.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Geodesic Laboratory Dome"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_023/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. One-meter long and ten-centimeter thick cylindrical core made of pure, transparent optical-crystal ancient ice containing trapped minute needle-like prehistoric air bubbles. Being slowly extracted by the drill head at the vertical drill rig inside the laboratory dome, pristine and unmarked."
+        }
+      },
+      "associated_environment_id": "t2v_mem_023:environment:0"
+    },
+    {
+      "id": "t2v_mem_023:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "v_shaped_measurement_trough",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "v_shaped_measurement_trough",
+        "category": "prop",
+        "static_features": "V-shaped aluminum measurement trough designed to hold cylindrical ice cores horizontally during inspection.",
+        "state_description": "Positioned on the patterned silver anti-slip aluminum floor near the drill rig, empty at the start.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Geodesic Laboratory Dome"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_023/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. V-shaped aluminum measurement trough designed to hold cylindrical ice cores horizontally during inspection. Positioned on the patterned silver anti-slip aluminum floor near the drill rig, empty at the start."
+        }
+      },
+      "associated_environment_id": "t2v_mem_023:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_023:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_mem_023:environment:0"
+    },
+    {
+      "subject": "t2v_mem_023:noteworthy:1",
+      "predicate": "located_in",
+      "object": "t2v_mem_023:environment:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

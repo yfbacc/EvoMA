@@ -1,0 +1,114 @@
+{
+  "case_id": "t2v_mem_005",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_005:character:0",
+      "kind": "character",
+      "source_identifier": "Master Chen",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Master Chen",
+        "is_visible": true,
+        "static_features": "A 62-year-old East Asian man with short cropped white hair, a short white beard, prominent cheekbones, deep-set dark eyes, and a mature, weathered physique.",
+        "state_description": "He is wearing a traditional, unblemished dark grey hemp tunic and thick off-white fireproof cotton mitts on his hands.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_005/images/character_00/front.png",
+          "description": "front identity reference. A 62-year-old East Asian man with short cropped white hair, a short white beard, prominent cheekbones, deep-set dark eyes, and a mature, weathered physique. He is wearing a traditional, unblemished dark grey hemp tunic and thick off-white fireproof cotton mitts on his hands."
+        },
+        "side": {
+          "path": "cases/t2v_mem_005/images/character_00/side.png",
+          "description": "side identity reference. A 62-year-old East Asian man with short cropped white hair, a short white beard, prominent cheekbones, deep-set dark eyes, and a mature, weathered physique. He is wearing a traditional, unblemished dark grey hemp tunic and thick off-white fireproof cotton mitts on his hands."
+        },
+        "back": {
+          "path": "cases/t2v_mem_005/images/character_00/back.png",
+          "description": "back identity reference. A 62-year-old East Asian man with short cropped white hair, a short white beard, prominent cheekbones, deep-set dark eyes, and a mature, weathered physique. He is wearing a traditional, unblemished dark grey hemp tunic and thick off-white fireproof cotton mitts on his hands."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_005:character:1",
+      "kind": "character",
+      "source_identifier": "Su",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Su",
+        "is_visible": true,
+        "static_features": "A 26-year-old East Asian woman with dark hair, an oval face, clear dark eyes, smooth skin, and a slender, agile build.",
+        "state_description": "Her dark hair is styled in a tight topknot, and she wears a clean, spotless pure white canvas apron over her working attire.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_005/images/character_01/front.png",
+          "description": "front identity reference. A 26-year-old East Asian woman with dark hair, an oval face, clear dark eyes, smooth skin, and a slender, agile build. Her dark hair is styled in a tight topknot, and she wears a clean, spotless pure white canvas apron over her working attire."
+        },
+        "side": {
+          "path": "cases/t2v_mem_005/images/character_01/side.png",
+          "description": "side identity reference. A 26-year-old East Asian woman with dark hair, an oval face, clear dark eyes, smooth skin, and a slender, agile build. Her dark hair is styled in a tight topknot, and she wears a clean, spotless pure white canvas apron over her working attire."
+        },
+        "back": {
+          "path": "cases/t2v_mem_005/images/character_01/back.png",
+          "description": "back identity reference. A 26-year-old East Asian woman with dark hair, an oval face, clear dark eyes, smooth skin, and a slender, agile build. Her dark hair is styled in a tight topknot, and she wears a clean, spotless pure white canvas apron over her working attire."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_005:environment:0",
+      "kind": "environment",
+      "source_identifier": "pottery_firing_chamber",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "pottery_firing_chamber",
+        "location_type": "interior",
+        "static_features": "A traditional stepped brick climbing kiln structure featuring an arched refractory brick doorway for chamber number three, positioned with iron guide rails extending before the kiln opening. The floor consists of compacted yellow earth, flanked by wooden drying racks stacked neatly with unglazed bisqueware, a heavy granite cooling bench, and overhead exhaust vents.",
+        "state_description": "The sealed arched brick kiln door leaks bright incandescent light through its seams, casting an intense warm glow into the clear, still initial atmosphere of the chamber.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_005/images/environment_00/primary.png",
+          "description": "primary identity reference. A traditional stepped brick climbing kiln structure featuring an arched refractory brick doorway for chamber number three, positioned with iron guide rails extending before the kiln opening. The floor consists of compacted yellow earth, flanked by wooden drying racks stacked neatly with unglazed bisqueware, a heavy granite cooling bench, and overhead exhaust vents. The sealed arched brick kiln door leaks bright incandescent light through its seams, casting an intense warm glow into the clear, still initial atmosphere of the chamber."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_005:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "cast_iron_kiln_fork",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "cast_iron_kiln_fork",
+        "category": "prop",
+        "static_features": "A two-meter long heavy cast-iron dual-prong kiln fork, featuring a polished black metallic finish.",
+        "state_description": "Held by Master Chen outside the sealed door of kiln chamber number three.",
+        "state_features": {},
+        "associated_character": "Master Chen",
+        "associated_environment": "pottery_firing_chamber"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_005/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A two-meter long heavy cast-iron dual-prong kiln fork, featuring a polished black metallic finish. Held by Master Chen outside the sealed door of kiln chamber number three."
+        }
+      },
+      "associated_character_id": "t2v_mem_005:character:0",
+      "associated_environment_id": "t2v_mem_005:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_005:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_005:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

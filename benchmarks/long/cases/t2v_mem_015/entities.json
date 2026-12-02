@@ -1,0 +1,114 @@
+{
+  "case_id": "t2v_mem_015",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_015:character:0",
+      "kind": "character",
+      "source_identifier": "White-Masked Tailor",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "White-Masked Tailor",
+        "is_visible": true,
+        "static_features": "Tall and slender build with a rigid, statue-like posture, featuring refined physical proportions suited for swift, disciplined movements.",
+        "state_description": "Wears a completely smooth, flawless pure white mask obscuring the face, along with an extremely deep navy-blue long coat featuring wide, smooth, and highly reflective silk cuffs.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_015/images/character_00/front.png",
+          "description": "front identity reference. Tall and slender build with a rigid, statue-like posture, featuring refined physical proportions suited for swift, disciplined movements. Wears a completely smooth, flawless pure white mask obscuring the face, along with an extremely deep navy-blue long coat featuring wide, smooth, and highly reflective silk cuffs."
+        },
+        "side": {
+          "path": "cases/t2v_mem_015/images/character_00/side.png",
+          "description": "side identity reference. Tall and slender build with a rigid, statue-like posture, featuring refined physical proportions suited for swift, disciplined movements. Wears a completely smooth, flawless pure white mask obscuring the face, along with an extremely deep navy-blue long coat featuring wide, smooth, and highly reflective silk cuffs."
+        },
+        "back": {
+          "path": "cases/t2v_mem_015/images/character_00/back.png",
+          "description": "back identity reference. Tall and slender build with a rigid, statue-like posture, featuring refined physical proportions suited for swift, disciplined movements. Wears a completely smooth, flawless pure white mask obscuring the face, along with an extremely deep navy-blue long coat featuring wide, smooth, and highly reflective silk cuffs."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_015:character:1",
+      "kind": "character",
+      "source_identifier": "Black-Masked Tailor",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Black-Masked Tailor",
+        "is_visible": true,
+        "static_features": "Tall and slender build with a motionless, statue-like stance, possessing an elegant and sharp physical frame.",
+        "state_description": "Wears a completely smooth, flawless pure black mask covering the face, paired with a contrasting cream-colored long coat featuring wide, smooth, and highly reflective silk cuffs.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_015/images/character_01/front.png",
+          "description": "front identity reference. Tall and slender build with a motionless, statue-like stance, possessing an elegant and sharp physical frame. Wears a completely smooth, flawless pure black mask covering the face, paired with a contrasting cream-colored long coat featuring wide, smooth, and highly reflective silk cuffs."
+        },
+        "side": {
+          "path": "cases/t2v_mem_015/images/character_01/side.png",
+          "description": "side identity reference. Tall and slender build with a motionless, statue-like stance, possessing an elegant and sharp physical frame. Wears a completely smooth, flawless pure black mask covering the face, paired with a contrasting cream-colored long coat featuring wide, smooth, and highly reflective silk cuffs."
+        },
+        "back": {
+          "path": "cases/t2v_mem_015/images/character_01/back.png",
+          "description": "back identity reference. Tall and slender build with a motionless, statue-like stance, possessing an elegant and sharp physical frame. Wears a completely smooth, flawless pure black mask covering the face, paired with a contrasting cream-colored long coat featuring wide, smooth, and highly reflective silk cuffs."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_015:environment:0",
+      "kind": "environment",
+      "source_identifier": "ancient_rooftop",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "ancient_rooftop",
+        "location_type": "exterior",
+        "static_features": "An ancient rooftop laid with clean white tiles, featuring towering chimneys and several fixed clotheslines crisscrossing overhead.",
+        "state_description": "Bathed in extremely cold, bright moonlight at night, creating a stark, high-contrast nocturnal atmosphere. The clotheslines crossing overhead are initially pulled completely taut with no fabric hanging on them.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_015/images/environment_00/primary.png",
+          "description": "primary identity reference. An ancient rooftop laid with clean white tiles, featuring towering chimneys and several fixed clotheslines crisscrossing overhead. Bathed in extremely cold, bright moonlight at night, creating a stark, high-contrast nocturnal atmosphere. The clotheslines crossing overhead are initially pulled completely taut with no fabric hanging on them."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_015:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "spool_of_silk_thread",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "spool_of_silk_thread",
+        "category": "prop",
+        "static_features": "An extremely full spool wound with moon-silver silk thread.",
+        "state_description": "Held by the white-masked tailor; the silk thread emits a blinding, cold, pure silver glow.",
+        "state_features": {},
+        "associated_character": "White-Masked Tailor",
+        "associated_environment": "ancient_rooftop"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_015/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. An extremely full spool wound with moon-silver silk thread. Held by the white-masked tailor; the silk thread emits a blinding, cold, pure silver glow."
+        }
+      },
+      "associated_character_id": "t2v_mem_015:character:0",
+      "associated_environment_id": "t2v_mem_015:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_015:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_015:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

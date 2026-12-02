@@ -1,0 +1,170 @@
+{
+  "case_id": "t2v_mem_021",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_021:character:0",
+      "kind": "character",
+      "source_identifier": "Hank",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Hank",
+        "is_visible": true,
+        "static_features": "A 52-year-old man with a thick grey beard, weathered skin, deep-set eyes, and a broad, sturdy frame.",
+        "state_description": "Wearing a yellow hardhat mounted with a bright LED headlight and a coal-dusted canvas jacket.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_021/images/character_00/front.png",
+          "description": "front identity reference. A 52-year-old man with a thick grey beard, weathered skin, deep-set eyes, and a broad, sturdy frame. Wearing a yellow hardhat mounted with a bright LED headlight and a coal-dusted canvas jacket."
+        },
+        "side": {
+          "path": "cases/t2v_mem_021/images/character_00/side.png",
+          "description": "side identity reference. A 52-year-old man with a thick grey beard, weathered skin, deep-set eyes, and a broad, sturdy frame. Wearing a yellow hardhat mounted with a bright LED headlight and a coal-dusted canvas jacket."
+        },
+        "back": {
+          "path": "cases/t2v_mem_021/images/character_00/back.png",
+          "description": "back identity reference. A 52-year-old man with a thick grey beard, weathered skin, deep-set eyes, and a broad, sturdy frame. Wearing a yellow hardhat mounted with a bright LED headlight and a coal-dusted canvas jacket."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_021:character:1",
+      "kind": "character",
+      "source_identifier": "Barry",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Barry",
+        "is_visible": true,
+        "static_features": "A 25-year-old muscular man with broad shoulders, intricate tattoos covering both arms, short dark hair, and a strong jawline.",
+        "state_description": "Wearing an intact black sleeveless tank top, ear defenders, safety goggles, and a white cotton sweat rag around his neck.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_021/images/character_01/front.png",
+          "description": "front identity reference. A 25-year-old muscular man with broad shoulders, intricate tattoos covering both arms, short dark hair, and a strong jawline. Wearing an intact black sleeveless tank top, ear defenders, safety goggles, and a white cotton sweat rag around his neck."
+        },
+        "side": {
+          "path": "cases/t2v_mem_021/images/character_01/side.png",
+          "description": "side identity reference. A 25-year-old muscular man with broad shoulders, intricate tattoos covering both arms, short dark hair, and a strong jawline. Wearing an intact black sleeveless tank top, ear defenders, safety goggles, and a white cotton sweat rag around his neck."
+        },
+        "back": {
+          "path": "cases/t2v_mem_021/images/character_01/back.png",
+          "description": "back identity reference. A 25-year-old muscular man with broad shoulders, intricate tattoos covering both arms, short dark hair, and a strong jawline. Wearing an intact black sleeveless tank top, ear defenders, safety goggles, and a white cotton sweat rag around his neck."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_021:character:2",
+      "kind": "character",
+      "source_identifier": "Chloe",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "Chloe",
+        "is_visible": true,
+        "static_features": "A 30-year-old woman with closely cropped black hair, sharp features, brown eyes, and an athletic medium build.",
+        "state_description": "Dressed in high-visibility orange-and-black safety overalls with a green-glowing 4-in-1 digital gas monitor mounted on her chest.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_021/images/character_02/front.png",
+          "description": "front identity reference. A 30-year-old woman with closely cropped black hair, sharp features, brown eyes, and an athletic medium build. Dressed in high-visibility orange-and-black safety overalls with a green-glowing 4-in-1 digital gas monitor mounted on her chest."
+        },
+        "side": {
+          "path": "cases/t2v_mem_021/images/character_02/side.png",
+          "description": "side identity reference. A 30-year-old woman with closely cropped black hair, sharp features, brown eyes, and an athletic medium build. Dressed in high-visibility orange-and-black safety overalls with a green-glowing 4-in-1 digital gas monitor mounted on her chest."
+        },
+        "back": {
+          "path": "cases/t2v_mem_021/images/character_02/back.png",
+          "description": "back identity reference. A 30-year-old woman with closely cropped black hair, sharp features, brown eyes, and an athletic medium build. Dressed in high-visibility orange-and-black safety overalls with a green-glowing 4-in-1 digital gas monitor mounted on her chest."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_021:environment:0",
+      "kind": "environment",
+      "source_identifier": "industrial_mining_hoist_cage_and_shaft",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "industrial_mining_hoist_cage_and_shaft",
+        "location_type": "mixed",
+        "static_features": "A heavy industrial steel mining hoist cage enclosed by double-layer steel mesh walls and ceiling mesh, framed by vertical steel stanchions and a central structural pillar. Fixed elements inside include a heavy mechanical emergency brake lever, ceiling-mounted electrical light fixtures, and a vintage dual-dial brass depth gauge mounted on the center pillar. Centrifugal overspeed brake calipers are mounted at the cage base running along vertical guide cables. The cage travels inside a deep vertical rock shaft with rough black basalt walls, terminating at a bottom safety landing equipped with massive coil buffer springs.",
+        "state_description": "The cage descends steadily through the dark underground shaft. Ceiling lamps cast dim, cool industrial lighting inside the cage and against the surrounding black rock walls. The atmosphere is initial operational conditions without water flooding, debris, or electrical blowout.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_021/images/environment_00/primary.png",
+          "description": "primary identity reference. A heavy industrial steel mining hoist cage enclosed by double-layer steel mesh walls and ceiling mesh, framed by vertical steel stanchions and a central structural pillar. Fixed elements inside include a heavy mechanical emergency brake lever, ceiling-mounted electrical light fixtures, and a vintage dual-dial brass depth gauge mounted on the center pillar. Centrifugal overspeed brake calipers are mounted at the cage base running along vertical guide cables. The cage travels inside a deep vertical rock shaft with rough black basalt walls, terminating at a bottom safety landing equipped with massive coil buffer springs. The cage descends steadily through the dark underground shaft. Ceiling lamps cast dim, cool industrial lighting inside the cage and against the surrounding black rock walls. The atmosphere is initial operational conditions without water flooding, debris, or electrical blowout."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_021:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "vintage_dual_dial_brass_depth_gauge",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "vintage_dual_dial_brass_depth_gauge",
+        "category": "prop",
+        "static_features": "A vintage dual-dial brass depth gauge with a clear glass face and an indicator needle.",
+        "state_description": "Hangs on the center pillar of the hoist cage, with an intact glass face and its needle pointing steadily at 500 meters.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "industrial_mining_hoist_cage_and_shaft"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_021/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A vintage dual-dial brass depth gauge with a clear glass face and an indicator needle. Hangs on the center pillar of the hoist cage, with an intact glass face and its needle pointing steadily at 500 meters."
+        }
+      },
+      "associated_environment_id": "t2v_mem_021:environment:0"
+    },
+    {
+      "id": "t2v_mem_021:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "mechanical_brake_lever",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "mechanical_brake_lever",
+        "category": "prop",
+        "static_features": "A heavy rusty metallic emergency brake lever with a long lever handle.",
+        "state_description": "Mounted inside the hoist cage, gripped by Hank in its initial resting position.",
+        "state_features": {},
+        "associated_character": "Hank",
+        "associated_environment": "industrial_mining_hoist_cage_and_shaft"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_021/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A heavy rusty metallic emergency brake lever with a long lever handle. Mounted inside the hoist cage, gripped by Hank in its initial resting position."
+        }
+      },
+      "associated_character_id": "t2v_mem_021:character:0",
+      "associated_environment_id": "t2v_mem_021:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_021:noteworthy:0",
+      "predicate": "mounted_in",
+      "object": "t2v_mem_021:environment:0"
+    },
+    {
+      "subject": "t2v_mem_021:noteworthy:1",
+      "predicate": "operated_by",
+      "object": "t2v_mem_021:character:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

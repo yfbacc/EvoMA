@@ -1,0 +1,139 @@
+{
+  "case_id": "t2v_mem_016",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_016:character:0",
+      "kind": "character",
+      "source_identifier": "Teal-Sash Competitor",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Teal-Sash Competitor",
+        "is_visible": true,
+        "static_features": "A determined male river racer with a strong, broad-shouldered muscular build, tan sun-kissed skin, short dark brown hair, a strong square jawline, and intense dark eyes.",
+        "state_description": "Standing balanced on the narrow wooden ferry, wearing lightweight rowing garments with an extremely vibrant teal wide cloth sash tied very tightly around his waist.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_016/images/character_00/front.png",
+          "description": "front identity reference. A determined male river racer with a strong, broad-shouldered muscular build, tan sun-kissed skin, short dark brown hair, a strong square jawline, and intense dark eyes. Standing balanced on the narrow wooden ferry, wearing lightweight rowing garments with an extremely vibrant teal wide cloth sash tied very tightly around his waist."
+        },
+        "side": {
+          "path": "cases/t2v_mem_016/images/character_00/side.png",
+          "description": "side identity reference. A determined male river racer with a strong, broad-shouldered muscular build, tan sun-kissed skin, short dark brown hair, a strong square jawline, and intense dark eyes. Standing balanced on the narrow wooden ferry, wearing lightweight rowing garments with an extremely vibrant teal wide cloth sash tied very tightly around his waist."
+        },
+        "back": {
+          "path": "cases/t2v_mem_016/images/character_00/back.png",
+          "description": "back identity reference. A determined male river racer with a strong, broad-shouldered muscular build, tan sun-kissed skin, short dark brown hair, a strong square jawline, and intense dark eyes. Standing balanced on the narrow wooden ferry, wearing lightweight rowing garments with an extremely vibrant teal wide cloth sash tied very tightly around his waist."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_016:character:1",
+      "kind": "character",
+      "source_identifier": "Red-Sash Competitor",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Red-Sash Competitor",
+        "is_visible": true,
+        "static_features": "An agile male river racer with a lean, athletic build, light bronze skin, medium dark hair tied neatly in a short half-knot, high cheekbones, and sharp eyes.",
+        "state_description": "Standing balanced on the narrow wooden ferry alongside his partner, dressed in fitted dark festival boatman attire with a highly contrasting blood-red wide cloth sash wrapped around his waist.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_016/images/character_01/front.png",
+          "description": "front identity reference. An agile male river racer with a lean, athletic build, light bronze skin, medium dark hair tied neatly in a short half-knot, high cheekbones, and sharp eyes. Standing balanced on the narrow wooden ferry alongside his partner, dressed in fitted dark festival boatman attire with a highly contrasting blood-red wide cloth sash wrapped around his waist."
+        },
+        "side": {
+          "path": "cases/t2v_mem_016/images/character_01/side.png",
+          "description": "side identity reference. An agile male river racer with a lean, athletic build, light bronze skin, medium dark hair tied neatly in a short half-knot, high cheekbones, and sharp eyes. Standing balanced on the narrow wooden ferry alongside his partner, dressed in fitted dark festival boatman attire with a highly contrasting blood-red wide cloth sash wrapped around his waist."
+        },
+        "back": {
+          "path": "cases/t2v_mem_016/images/character_01/back.png",
+          "description": "back identity reference. An agile male river racer with a lean, athletic build, light bronze skin, medium dark hair tied neatly in a short half-knot, high cheekbones, and sharp eyes. Standing balanced on the narrow wooden ferry alongside his partner, dressed in fitted dark festival boatman attire with a highly contrasting blood-red wide cloth sash wrapped around his waist."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_016:environment:0",
+      "kind": "environment",
+      "source_identifier": "fantastical_star_river_and_dock",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "fantastical_star_river_and_dock",
+        "location_type": "exterior",
+        "static_features": "An expansive fantasy river and ancient lantern-decorated wooden dock on the bank. One small narrow wooden ferry floats beside the dock, with a single wooden mast, a small white sail edged in dense blue stitching, and one large square paper star lantern hanging at its bow.",
+        "state_description": "Calm mirror-like water with diamond-like starlight fluorescence. The ferry is intact, the sail smoothly billowed and undamaged, and the bow lantern glows steady bright yellow. Dock lanterns hang normally.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_016/images/environment_00/primary.png",
+          "description": "primary identity reference. An expansive fantasy river and ancient lantern-decorated wooden dock on the bank. One small narrow wooden ferry floats beside the dock, with a single wooden mast, a small white sail edged in dense blue stitching, and one large square paper star lantern hanging at its bow. Calm mirror-like water with diamond-like starlight fluorescence. The ferry is intact, the sail smoothly billowed and undamaged, and the bow lantern glows steady bright yellow. Dock lanterns hang normally."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_016:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "square_star_lantern",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "square_star_lantern",
+        "category": "prop",
+        "static_features": "Massively huge square paper star lantern designed to hang at the bow of the ferry.",
+        "state_description": "Hanging right at the bow of the ferry; its paper sides are intact, and inside it shines an extremely steady, blinding bright yellow star-shaped light.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_016/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Massively huge square paper star lantern designed to hang at the bow of the ferry. Hanging right at the bow of the ferry; its paper sides are intact, and inside it shines an extremely steady, blinding bright yellow star-shaped light."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_016:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "small_white_sail",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "small_white_sail",
+        "category": "prop",
+        "static_features": "Very small, pure white sail attached to the ferry's mast, with its edges sewn with dense blue stitching.",
+        "state_description": "Mounted on the ferry's mast, billowing completely smoothly and fully into a perfect arc in the light breeze.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_016/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Very small, pure white sail attached to the ferry's mast, with its edges sewn with dense blue stitching. Mounted on the ferry's mast, billowing completely smoothly and fully into a perfect arc in the light breeze."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_016:noteworthy:0",
+      "predicate": "same_object_depicted_in",
+      "object": "t2v_mem_016:environment:0"
+    },
+    {
+      "subject": "t2v_mem_016:noteworthy:1",
+      "predicate": "same_object_depicted_in",
+      "object": "t2v_mem_016:environment:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes.",
+  "reference_notes": "The wooden ferry in the environment is the single shared boat for both competitors. The separate lantern and sail images are identity details of the SAME components attached to that boat, not additional instances. The mast shown in the sail reference is the same boat mast. Character sashes are initially worn at the waist; no sash is on the sail."
+}

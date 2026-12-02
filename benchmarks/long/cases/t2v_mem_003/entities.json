@@ -1,0 +1,146 @@
+{
+  "case_id": "t2v_mem_003",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_003:character:0",
+      "kind": "character",
+      "source_identifier": "Thomas",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Thomas",
+        "is_visible": true,
+        "static_features": "A 48-year-old man with a sturdy, broad physique, a weathered mature face, a thick greying beard, and balding grey hair.",
+        "state_description": "He is wearing a dark green ribbed beanie pulled over his head and heavy khaki canvas overalls with both metal buckles fastened over a dark top, paired with dark work boots.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_003/images/character_00/front.png",
+          "description": "front identity reference. A 48-year-old man with a sturdy, broad physique, a weathered mature face, a thick greying beard, and balding grey hair. He is wearing a dark green ribbed beanie pulled over his head and heavy khaki canvas overalls with both metal buckles fastened over a dark top, paired with dark work boots."
+        },
+        "side": {
+          "path": "cases/t2v_mem_003/images/character_00/side.png",
+          "description": "side identity reference. A 48-year-old man with a sturdy, broad physique, a weathered mature face, a thick greying beard, and balding grey hair. He is wearing a dark green ribbed beanie pulled over his head and heavy khaki canvas overalls with both metal buckles fastened over a dark top, paired with dark work boots."
+        },
+        "back": {
+          "path": "cases/t2v_mem_003/images/character_00/back.png",
+          "description": "back identity reference. A 48-year-old man with a sturdy, broad physique, a weathered mature face, a thick greying beard, and balding grey hair. He is wearing a dark green ribbed beanie pulled over his head and heavy khaki canvas overalls with both metal buckles fastened over a dark top, paired with dark work boots."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_003:character:1",
+      "kind": "character",
+      "source_identifier": "Kai",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Kai",
+        "is_visible": true,
+        "static_features": "A 20-year-old man with an athletic, lean frame, smooth facial features, and a youthful posture.",
+        "state_description": "He is wearing a clean, bright red windbreaker jacket, dark trousers, and a black baseball cap worn forward on his head.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_003/images/character_01/front.png",
+          "description": "front identity reference. A 20-year-old man with an athletic, lean frame, smooth facial features, and a youthful posture. He is wearing a clean, bright red windbreaker jacket, dark trousers, and a black baseball cap worn forward on his head."
+        },
+        "side": {
+          "path": "cases/t2v_mem_003/images/character_01/side.png",
+          "description": "side identity reference. A 20-year-old man with an athletic, lean frame, smooth facial features, and a youthful posture. He is wearing a clean, bright red windbreaker jacket, dark trousers, and a black baseball cap worn forward on his head."
+        },
+        "back": {
+          "path": "cases/t2v_mem_003/images/character_01/back.png",
+          "description": "back identity reference. A 20-year-old man with an athletic, lean frame, smooth facial features, and a youthful posture. He is wearing a clean, bright red windbreaker jacket, dark trousers, and a black baseball cap worn forward on his head."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_003:environment:0",
+      "kind": "environment",
+      "source_identifier": "Ashlar Canal Lock Towpath",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Ashlar Canal Lock Towpath",
+        "location_type": "exterior",
+        "static_features": "A massive hydraulic canal lock built with ashlar stone walls slicked with dark green moss. The lock structure features heavy iron lock gates, stone steps, an upstream sluice, a capstan winch, and a massive cast-iron mooring bitt anchored along the stone towpath.",
+        "state_description": "The canal water inside the lock rests at a calm, low level beneath an overcast sky, with a damp and gloomy atmosphere.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_003/images/environment_00/primary.png",
+          "description": "primary identity reference. A massive hydraulic canal lock built with ashlar stone walls slicked with dark green moss. The lock structure features heavy iron lock gates, stone steps, an upstream sluice, a capstan winch, and a massive cast-iron mooring bitt anchored along the stone towpath. The canal water inside the lock rests at a calm, low level beneath an overcast sky, with a damp and gloomy atmosphere."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_003:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "hemp_hauling_line",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "hemp_hauling_line",
+        "category": "prop",
+        "static_features": "Thick four-strand white hemp hauling rope.",
+        "state_description": "Dry and untensioned, carried jointly by Thomas and Kai.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Ashlar Canal Lock Towpath"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_003/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Thick four-strand white hemp hauling rope. Dry and untensioned, carried jointly by Thomas and Kai."
+        }
+      },
+      "associated_environment_id": "t2v_mem_003:environment:0"
+    },
+    {
+      "id": "t2v_mem_003:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "brass_gravity_buoy",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "brass_gravity_buoy",
+        "category": "prop",
+        "static_features": "Spherical polished brass gravity buoy with an attachment eyelet, mounted along the hauling line.",
+        "state_description": "Undamaged and gleaming with a golden luster beneath the overcast sky, positioned at the center of the hemp hauling line carried by Thomas and Kai.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Ashlar Canal Lock Towpath"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_003/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Spherical polished brass gravity buoy with an attachment eyelet, mounted along the hauling line. Undamaged and gleaming with a golden luster beneath the overcast sky, positioned at the center of the hemp hauling line carried by Thomas and Kai."
+        }
+      },
+      "associated_environment_id": "t2v_mem_003:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_003:noteworthy:1",
+      "predicate": "attached_at_midpoint_of",
+      "object": "t2v_mem_003:noteworthy:0"
+    },
+    {
+      "subject": "t2v_mem_003:noteworthy:0",
+      "predicate": "carried_by",
+      "object": "t2v_mem_003:character:0"
+    },
+    {
+      "subject": "t2v_mem_003:noteworthy:0",
+      "predicate": "carried_by",
+      "object": "t2v_mem_003:character:1"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes.",
+  "reference_notes": "The rope and buoy are separate identity close-ups of the same assembly. In the opening scene one polished brass buoy is fixed at the midpoint of the rope carried jointly by Thomas and Kai."
+}

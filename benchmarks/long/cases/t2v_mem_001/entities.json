@@ -1,0 +1,111 @@
+{
+  "case_id": "t2v_mem_001",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_001:character:0",
+      "kind": "character",
+      "source_identifier": "Jorn",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Jorn",
+        "is_visible": true,
+        "static_features": "A 55-year-old man with short, cropped grey hair, a grizzled beard with salt-and-pepper stubble, and a rugged, weather-worn face.",
+        "state_description": "He wears a dark grey heavy wool overcoat over a pristine, bright yellow reflective vest, dark trousers, and thick rough leather gloves.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_001/images/character_00/front.png",
+          "description": "front identity reference. A 55-year-old man with short, cropped grey hair, a grizzled beard with salt-and-pepper stubble, and a rugged, weather-worn face. He wears a dark grey heavy wool overcoat over a pristine, bright yellow reflective vest, dark trousers, and thick rough leather gloves."
+        },
+        "side": {
+          "path": "cases/t2v_mem_001/images/character_00/side.png",
+          "description": "side identity reference. A 55-year-old man with short, cropped grey hair, a grizzled beard with salt-and-pepper stubble, and a rugged, weather-worn face. He wears a dark grey heavy wool overcoat over a pristine, bright yellow reflective vest, dark trousers, and thick rough leather gloves."
+        },
+        "back": {
+          "path": "cases/t2v_mem_001/images/character_00/back.png",
+          "description": "back identity reference. A 55-year-old man with short, cropped grey hair, a grizzled beard with salt-and-pepper stubble, and a rugged, weather-worn face. He wears a dark grey heavy wool overcoat over a pristine, bright yellow reflective vest, dark trousers, and thick rough leather gloves."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_001:environment:0",
+      "kind": "environment",
+      "source_identifier": "Railway Turnout Area",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Railway Turnout Area",
+        "location_type": "exterior",
+        "static_features": "A remote sub-zero outdoor railway area featuring a ballast bed with two sets of steel tracks, a mechanical switch box with a socket and latch mechanism, a switch signal lantern mounted by the tracks, and a wooden trackman's shack positioned on the right.",
+        "state_description": "Nighttime setting with a quiet early-snow state, featuring a light dusting of snow over the ballast bed and icy reflective steel tracks with a gentle flurry drifting. The wooden trackman's shack emits a warm amber glow, while the switch signal lantern shines with a steady, deep crimson light.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_001/images/environment_00/primary.png",
+          "description": "primary identity reference. A remote sub-zero outdoor railway area featuring a ballast bed with two sets of steel tracks, a mechanical switch box with a socket and latch mechanism, a switch signal lantern mounted by the tracks, and a wooden trackman's shack positioned on the right. Nighttime setting with a quiet early-snow state, featuring a light dusting of snow over the ballast bed and icy reflective steel tracks with a gentle flurry drifting. The wooden trackman's shack emits a warm amber glow, while the switch signal lantern shines with a steady, deep crimson light."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_001:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "track_wrench",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "track_wrench",
+        "category": "prop",
+        "static_features": "A heavy cast-iron track wrench with a handle designed to fit switch sockets.",
+        "state_description": "Held in Jorn's right hand with its handle coated in pristine, fresh red-and-white spiral striped paint.",
+        "state_features": {},
+        "associated_character": "Jorn",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_001/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A heavy cast-iron track wrench with a handle designed to fit switch sockets. Held in Jorn's right hand with its handle coated in pristine, fresh red-and-white spiral striped paint."
+        }
+      },
+      "associated_character_id": "t2v_mem_001:character:0"
+    },
+    {
+      "id": "t2v_mem_001:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "switch_signal_lantern",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "switch_signal_lantern",
+        "category": "prop",
+        "static_features": "A track switch signal lantern mounted near the railway turnout mechanism that emits light.",
+        "state_description": "Shines with a steady, deep crimson light.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_001/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A track switch signal lantern mounted near the railway turnout mechanism that emits light. Shines with a steady, deep crimson light."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_001:noteworthy:0",
+      "predicate": "held_by",
+      "object": "t2v_mem_001:character:0"
+    },
+    {
+      "subject": "t2v_mem_001:noteworthy:1",
+      "predicate": "located_in",
+      "object": "t2v_mem_001:environment:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes.",
+  "reference_notes": "The isolated signal lantern is the identity reference for the same red signal fixture in the environment, not a second signal."
+}

@@ -1,0 +1,2391 @@
+[
+  {
+    "case_id": "t2v_stream_edit_001",
+    "entity_id": "t2v_stream_edit_001:character:0",
+    "stable_id": "t2v_stream_edit_001:character:0",
+    "name": "Mara",
+    "category": "character",
+    "static_description": "A woman in her early 30s with a warm olive complexion, dark brown hair woven into one neat braid, gentle almond-shaped brown eyes, a soft jawline, and a slender, medium build.",
+    "initial_appearance": "She wears a long-sleeved light gray top under a navy cotton apron tied around her waist, with slight dustings of flour visible on her apron and sleeves.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "From this shot onward, change Mara's navy cotton apron into an ivory waterproof apron with narrow red piping. Preserve her face, braided dark hair, flour-dusted sleeves, pose, and the bakery layout. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "entity_id": "t2v_stream_edit_001:environment:0",
+    "stable_id": "t2v_stream_edit_001:environment:0",
+    "name": "Bakery Interior",
+    "category": "environment",
+    "static_description": "A traditional neighborhood bakery featuring a spacious oak counter and a large built-in copper baking oven.",
+    "initial_appearance": "Warm cinematic atmospheric lighting during the final hour before opening, with glowing warmth emanating from the copper oven and a fine layer of flour dust across the oak counter surface.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "entity_id": "t2v_stream_edit_001:noteworthy:0",
+    "stable_id": "t2v_stream_edit_001:noteworthy:0",
+    "name": "silver_baking_sheet",
+    "category": "noteworthy",
+    "static_description": "A rectangular silver baking sheet.",
+    "initial_appearance": "A rectangular silver baking sheet holding exactly eight crescent rolls arranged in two orderly rows of four as they bake inside the copper oven.",
+    "start_shot": 1,
+    "end_shot": 7,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "entity_id": "t2v_stream_edit_001:noteworthy:1",
+    "stable_id": "t2v_stream_edit_001:noteworthy:1",
+    "name": "crescent_rolls",
+    "category": "noteworthy",
+    "static_description": "Crescent-shaped pastry rolls.",
+    "initial_appearance": "Exactly eight crescent-shaped pastry rolls arranged in two orderly rows of four on the silver baking sheet while baking in the copper oven.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_001",
+    "entity_id": "t2v_stream_edit_001:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_001:noteworthy:new_edit_002",
+    "name": "pastry display container",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 8,
+    "end_shot": 12,
+    "eligible_shots": [
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "entity_id": "t2v_stream_edit_002:character:0",
+    "stable_id": "t2v_stream_edit_002:character:0",
+    "name": "Mechanic Jo",
+    "category": "character",
+    "static_description": "A focused mechanic with a sturdy, athletic build and a sun-weathered complexion from working in outdoor mountain environments. Strong jawline, short dark hair, and steady brown eyes.",
+    "initial_appearance": "Wears a bright orange industrial hard hat and a full-body yellow-and-black safety harness over a medium-gray reflective work jacket, with dark gray utility trousers and black work boots suitable for cable-car maintenance.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "From this shot onward, change Jo's orange hard hat into a white climbing helmet with a translucent blue visor. Preserve Jo's face, gray jacket, harness, snow buildup, machinery, and all prior active edits. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "entity_id": "t2v_stream_edit_002:environment:0",
+    "stable_id": "t2v_stream_edit_002:environment:0",
+    "name": "Alpine Cable-Car Repair Platform",
+    "category": "environment",
+    "static_description": "An elevated industrial metal repair platform with sturdy safety railings and heavy cable machinery, positioned high above a quiet mountain valley. A stopped blue cable car is anchored adjacent to the platform along heavy-duty suspended cables.",
+    "initial_appearance": "Clear mountain valley atmosphere under bright natural daylight, with dry platform surfaces.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "From this shot onward, add heavy wind-driven snowfall and a thin icy crust along the platform edges. Keep the cable car, valley geography, Jo's identity, safety line, and tool case unchanged. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "entity_id": "t2v_stream_edit_002:noteworthy:0",
+    "stable_id": "t2v_stream_edit_002:noteworthy:0",
+    "name": "red_tool_case",
+    "category": "noteworthy",
+    "static_description": "Red industrial tool case, compact rectangular maintenance box.",
+    "initial_appearance": "Positioned on the cable-car repair platform near Jo.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      6,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_002",
+    "entity_id": "t2v_stream_edit_002:noteworthy:1",
+    "stable_id": "t2v_stream_edit_002:noteworthy:1",
+    "name": "safety_line",
+    "category": "noteworthy",
+    "static_description": "Heavy-duty industrial safety line tether with a secure locking carabiner clip.",
+    "initial_appearance": "Clipped to the metal railing of the repair platform beside Jo.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "entity_id": "t2v_stream_edit_003:character:0",
+    "stable_id": "t2v_stream_edit_003:character:0",
+    "name": "Lena",
+    "category": "character",
+    "static_description": "A woman in her late 20s with a slender build, fair skin, warm brown eyes, a high nose bridge, and straight shoulder-length dark brown hair.",
+    "initial_appearance": "Wearing a fitted dark charcoal wool trench coat over a high-neck cream sweater, dark fitted trousers, and black rain-resistant leather boots. Her hair is loosely gathered back with a few damp strands framing her face.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "entity_id": "t2v_stream_edit_003:character:1",
+    "stable_id": "t2v_stream_edit_003:character:1",
+    "name": "Tomas",
+    "category": "character",
+    "static_description": "A man in his early 30s with a tall and broad-shouldered build, light olive skin, a defined jawline, short trimmed beard, and curly dark brown hair.",
+    "initial_appearance": "Dressed in a heavy navy blue pea coat, a dark grey crewneck sweater, thick charcoal trousers, and sturdy brown waterproof boots. His curly hair is slightly glistening with fine mist.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "entity_id": "t2v_stream_edit_003:environment:0",
+    "stable_id": "t2v_stream_edit_003:environment:0",
+    "name": "City Plaza Arcade",
+    "category": "environment",
+    "static_description": "A classical city plaza bounded by a stone arcade with heavy stone arches, structural pillars, and paved stonework flooring. The open arcade overlooks a wide urban plaza with road and city building facades in the background.",
+    "initial_appearance": "Rain-polished wet stone pavement reflects cool, overcast daylight. Yellow taxis move along the adjoining background street while umbrella-carrying pedestrians cross the distant plaza; the arcade foreground remains open for the performers.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "From this shot onward, remove every background taxi and pedestrian, leaving the plaza and adjoining street empty. Keep Lena, Tomas, their instruments, the edited tip bowl, wet surfaces, and architecture unchanged. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "entity_id": "t2v_stream_edit_003:noteworthy:0",
+    "stable_id": "t2v_stream_edit_003:noteworthy:0",
+    "name": "open_violin_case",
+    "category": "noteworthy",
+    "static_description": "A rectangular black violin case.",
+    "initial_appearance": "Lying open on the wet pavement beneath the stone arcade to collect coins.",
+    "start_shot": 1,
+    "end_shot": 3,
+    "eligible_shots": [
+      1,
+      2,
+      3
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "entity_id": "t2v_stream_edit_003:noteworthy:1",
+    "stable_id": "t2v_stream_edit_003:noteworthy:1",
+    "name": "coins",
+    "category": "noteworthy",
+    "static_description": "Metal coins of various sizes.",
+    "initial_appearance": "Resting inside the open black violin case.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      6,
+      8,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "entity_id": "t2v_stream_edit_003:noteworthy:2",
+    "stable_id": "t2v_stream_edit_003:noteworthy:2",
+    "name": "lena_violin",
+    "category": "noteworthy",
+    "static_description": "A wooden acoustic violin with its bow.",
+    "initial_appearance": "Held and played by Lena beneath the stone arcade.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "entity_id": "t2v_stream_edit_003:noteworthy:3",
+    "stable_id": "t2v_stream_edit_003:noteworthy:3",
+    "name": "tomas_cello",
+    "category": "noteworthy",
+    "static_description": "A large wooden acoustic cello with its bow.",
+    "initial_appearance": "Positioned upright and played by Tomas beneath the stone arcade.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_003",
+    "entity_id": "t2v_stream_edit_003:noteworthy:new_edit_001",
+    "stable_id": "t2v_stream_edit_003:noteworthy:new_edit_001",
+    "name": "tip container",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 4,
+    "end_shot": 12,
+    "eligible_shots": [
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "entity_id": "t2v_stream_edit_004:character:0",
+    "stable_id": "t2v_stream_edit_004:character:0",
+    "name": "Samira",
+    "category": "character",
+    "static_description": "A female archaeologist in her early 30s with a lean, athletic physique, sun-kissed olive skin, expressive dark almond-shaped eyes, a straight nose bridge, and a sharp, defined jawline.",
+    "initial_appearance": "Kneeling under the shade, wearing a sand-colored linen headscarf neatly wrapped around her head, a lightweight khaki long-sleeve field shirt with sleeves rolled up to her forearms, and durable earth-toned desert trousers, with a light dusting of soil on her clothes.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "From this shot onward, change Samira's sand-colored linen headscarf into a deep turquoise silk headscarf fastened with a small bronze clasp. Preserve her face, khaki field clothes, dust, pose, and excavation site. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "entity_id": "t2v_stream_edit_004:environment:0",
+    "stable_id": "t2v_stream_edit_004:environment:0",
+    "name": "Desert Excavation Camp",
+    "category": "environment",
+    "static_description": "A compact desert excavation site marked with a grid layout on the sandy terrain, featuring a canvas shade structure anchored overhead. Scattered stone fragments lie around the site, situated beside the structural entrance to a newly opened ancient stone chamber.",
+    "initial_appearance": "Warm, bright natural desert sunlight filtered beneath the canvas shade canopy, with subtle airborne dust in a dry, sunlit atmospheric environment.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "entity_id": "t2v_stream_edit_004:noteworthy:0",
+    "stable_id": "t2v_stream_edit_004:noteworthy:0",
+    "name": "carved_stone_disk",
+    "category": "noteworthy",
+    "static_description": "A carved stone disk featuring ancient markings.",
+    "initial_appearance": "Lying on the ground in the excavation area beside Samira under the canvas shade.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "entity_id": "t2v_stream_edit_004:noteworthy:1",
+    "stable_id": "t2v_stream_edit_004:noteworthy:1",
+    "name": "camel_hair_brush",
+    "category": "noteworthy",
+    "static_description": "A soft camel-hair brush.",
+    "initial_appearance": "Held or used by Samira as an inspection tool beside the carved stone disk.",
+    "start_shot": 1,
+    "end_shot": 7,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_004",
+    "entity_id": "t2v_stream_edit_004:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_004:noteworthy:new_edit_002",
+    "name": "Samira's hand tool",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 8,
+    "end_shot": 12,
+    "eligible_shots": [
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "entity_id": "t2v_stream_edit_005:character:0",
+    "stable_id": "t2v_stream_edit_005:character:0",
+    "name": "Aya",
+    "category": "character",
+    "static_description": "A woman in her early 30s with a lean, practical physique, dark almond-shaped eyes, a straight nose bridge, and short naturally curly black hair kept entirely above the raincoat collar.",
+    "initial_appearance": "Wearing a bright matte yellow rubber raincoat buttoned over dark working clothes, fitted dark waterproof work gloves, dark trousers, and black work boots.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "From this shot onward, change Aya's matte yellow raincoat into a glossy burgundy raincoat with pale gray cuffs. Preserve her face, short curly hair, gloves, all seven seagulls, fish display, crates, wet ground, and harbor layout. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "entity_id": "t2v_stream_edit_005:environment:0",
+    "stable_id": "t2v_stream_edit_005:environment:0",
+    "name": "Harbor Fish Market",
+    "category": "environment",
+    "static_description": "A wet cobblestone market lane bordering a harbor rail, featuring a fish stall positioned beneath a folded blue awning with surrounding fish crates.",
+    "initial_appearance": "Dim pre-dawn twilight just before sunrise, with cool ambient morning light casting reflections across the damp cobblestones.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "entity_id": "t2v_stream_edit_005:noteworthy:0",
+    "stable_id": "t2v_stream_edit_005:noteworthy:0",
+    "name": "silver_fish",
+    "category": "noteworthy",
+    "static_description": "Fresh fish with shiny silver scales and natural market size.",
+    "initial_appearance": "Resting on crushed ice at the market stall while being arranged by Aya.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_005",
+    "entity_id": "t2v_stream_edit_005:noteworthy:new_edit_001",
+    "stable_id": "t2v_stream_edit_005:noteworthy:new_edit_001",
+    "name": "seagull flock",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 4,
+    "end_shot": 12,
+    "eligible_shots": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "entity_id": "t2v_stream_edit_006:character:0",
+    "stable_id": "t2v_stream_edit_006:character:0",
+    "name": "Ivo",
+    "category": "character",
+    "static_description": "A male glass artisan with a sturdy, broad-shouldered physique, short dark brown hair, weathered skin, a defined jawline, and focused hazel eyes.",
+    "initial_appearance": "Dressed in a dark durable work shirt, heavy-duty work trousers, a dark charcoal-black heat-resistant leather glassblower's apron, and thick gray leather gloves on his hands.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Ivo's gray leather gloves into cobalt-blue heat-resistant gloves with silver wrist bands. Preserve his face, dark apron, stance, blowpipe, hot glass, and workshop layout. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "entity_id": "t2v_stream_edit_006:environment:0",
+    "stable_id": "t2v_stream_edit_006:environment:0",
+    "name": "Glassblowing Workshop",
+    "category": "environment",
+    "static_description": "A compact glassblowing workshop centered around a primary heating furnace, equipped with a nearby workstation bench for glass manipulation.",
+    "initial_appearance": "The interior is warmly illuminated by a rich orange-red glow emanating from the central furnace, with visible heat shimmer distorting the surrounding air. The workbench surface is clear without any molds present.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, change only the furnace light from orange-red to pale violet, while keeping the furnace's size, heat, position, and flame motion the same. Preserve Ivo, the edited gloves, brass mold, vase, and workbench. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "entity_id": "t2v_stream_edit_006:noteworthy:0",
+    "stable_id": "t2v_stream_edit_006:noteworthy:0",
+    "name": "long_blowpipe_with_amber_gather",
+    "category": "noteworthy",
+    "static_description": "A long metal glassblowing blowpipe.",
+    "initial_appearance": "Held and rotated by Ivo beside the furnace, carrying a glowing amber gather of molten glass on its end.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements. The hot glass changes shape during blowing, molding and cooling into the finished vase; this is material evolution, not a replacement.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_006",
+    "entity_id": "t2v_stream_edit_006:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_006:noteworthy:new_edit_002",
+    "name": "spiral mold",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 6,
+    "end_shot": 12,
+    "eligible_shots": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "entity_id": "t2v_stream_edit_007:character:0",
+    "stable_id": "t2v_stream_edit_007:character:0",
+    "name": "Conductor Nora",
+    "category": "character",
+    "static_description": "A woman in her early 30s with an upright posture, an oval face structure, sharp dark eyes, a straight nose bridge, and dark brown hair neatly secured behind her head.",
+    "initial_appearance": "Wears a burgundy conductor cap with a black band around the crown, paired with a dark tailored conductor uniform jacket featuring small brass buttons and crisp matching trousers.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Nora's burgundy conductor cap into a teal pillbox cap with a small gold wing badge. Preserve her face, dark uniform, ticket punch, body position, and train interior. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "entity_id": "t2v_stream_edit_007:environment:0",
+    "stable_id": "t2v_stream_edit_007:environment:0",
+    "name": "Sleeper Train Corridor",
+    "category": "environment",
+    "static_description": "A narrow sleeper-train corridor featuring polished wood-paneled walls, brass fittings, a series of compartment doors along one side, lower luggage racks, and a long row of glass windows on the opposite wall.",
+    "initial_appearance": "Quiet overnight atmosphere with rain streaking across the long windows and blurred, rainy city lights visible outside, casting ambient reflections along the corridor floor and brass details.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, replace the rainy city outside the windows with a moonlit snow-covered pine forest moving at the same train speed. Keep the window shape, reflections, Nora, edited cap, empty rack, and carriage lighting unchanged. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "entity_id": "t2v_stream_edit_007:noteworthy:0",
+    "stable_id": "t2v_stream_edit_007:noteworthy:0",
+    "name": "large_green_suitcase",
+    "category": "noteworthy",
+    "static_description": "A large green suitcase.",
+    "initial_appearance": "Sits on the lower luggage rack in the train corridor.",
+    "start_shot": 1,
+    "end_shot": 5,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_007",
+    "entity_id": "t2v_stream_edit_007:noteworthy:1",
+    "stable_id": "t2v_stream_edit_007:noteworthy:1",
+    "name": "ticket_punch",
+    "category": "noteworthy",
+    "static_description": "A handheld conductor's ticket punch.",
+    "initial_appearance": "Carried by Conductor Nora while walking through the corridor.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "entity_id": "t2v_stream_edit_008:character:0",
+    "stable_id": "t2v_stream_edit_008:character:0",
+    "name": "Guard Nadi",
+    "category": "character",
+    "static_description": "A man in his late 30s with a square jawline, short neatly trimmed dark brown hair, clear brown eyes, strong brows, and a sturdy athletic build.",
+    "initial_appearance": "Dressed in a dark navy blue security uniform shirt with neat collar detail, dark navy trousers, and polished black leather duty boots.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "entity_id": "t2v_stream_edit_008:character:1",
+    "stable_id": "t2v_stream_edit_008:character:1",
+    "name": "Curator Lio",
+    "category": "character",
+    "static_description": "A man in his early 40s with a lean slender frame, short side-parted dark hair, thin black-rimmed eyeglasses, hazel eyes, and a pale complexion.",
+    "initial_appearance": "Wearing a tailored charcoal grey blazer over a buttoned white dress shirt, fitted dark trousers, and black leather dress shoes.",
+    "start_shot": 1,
+    "end_shot": 2,
+    "eligible_shots": [
+      1,
+      2
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "entity_id": "t2v_stream_edit_008:environment:0",
+    "stable_id": "t2v_stream_edit_008:environment:0",
+    "name": "Marble Sculpture Gallery",
+    "category": "environment",
+    "static_description": "A spacious, elegant gallery room featuring polished, highly reflective floors and white walls. Multiple white plinths are arranged across the floor, including a prominent central square plinth supporting a white marble statue. Velvet ropes and protective stanchions are set up around the display areas.",
+    "initial_appearance": "Illuminated by neutral white ceiling lights providing bright, even illumination across the room. The atmosphere is quiet and undisturbed immediately after closing time.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, change the gallery's general ceiling light to deep blue while retaining small warm spotlights on the artworks. Preserve Nadi, the suspended mobile, empty plinth, ropes, labels, and polished reflections. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "entity_id": "t2v_stream_edit_008:noteworthy:0",
+    "stable_id": "t2v_stream_edit_008:noteworthy:0",
+    "name": "white_marble_statue",
+    "category": "noteworthy",
+    "static_description": "White marble sculpture carved from smooth white stone.",
+    "initial_appearance": "Stands upright on the central square plinth in the gallery under neutral white ceiling light.",
+    "start_shot": 1,
+    "end_shot": 5,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "entity_id": "t2v_stream_edit_008:noteworthy:1",
+    "stable_id": "t2v_stream_edit_008:noteworthy:1",
+    "name": "gallery_labels",
+    "category": "noteworthy",
+    "static_description": "Small informative gallery text plaques.",
+    "initial_appearance": "Mounted near or on the white plinths beside the sculptures.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_008",
+    "entity_id": "t2v_stream_edit_008:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_008:noteworthy:new_edit_002",
+    "name": "central exhibit",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 6,
+    "end_shot": 12,
+    "eligible_shots": [
+      6,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "entity_id": "t2v_stream_edit_009:character:0",
+    "stable_id": "t2v_stream_edit_009:character:0",
+    "name": "Engineer Eli",
+    "category": "character",
+    "static_description": "A male engineer in his early 30s with a lean build, short neatly-trimmed dark brown hair, clear hazel eyes, a straight nose bridge, and a clean-shaven, defined jawline.",
+    "initial_appearance": "Kneeling on the floor, wearing a durable white canvas laboratory jacket, khaki work trousers, and fitted dark-gray antistatic technical work gloves.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Eli's white laboratory jacket into a charcoal-gray laboratory jacket with bright orange zipper tape. Preserve Eli's face, short hair, gloves, kneeling position, robot, and laboratory. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "entity_id": "t2v_stream_edit_009:environment:0",
+    "stable_id": "t2v_stream_edit_009:environment:0",
+    "name": "robotics_laboratory",
+    "category": "environment",
+    "static_description": "A modern robotics laboratory featuring large floor-to-ceiling glass walls that overlook a rocky coast. Inside, workbenches with electronic components and organized cable runs line the workspace alongside clear floor area for robot testing.",
+    "initial_appearance": "The outdoor view through the glass walls is filled with dark storm clouds and rough gray waves striking the coastal rocks. The interior is ambiently lit against the overcast weather outside.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, remove the storm clouds and rough sea, revealing a clear peach-colored sunset above calm water. Preserve the coastline shape, laboratory reflections, Eli, both robots, and all prior active edits. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "entity_id": "t2v_stream_edit_009:noteworthy:0",
+    "stable_id": "t2v_stream_edit_009:noteworthy:0",
+    "name": "compact_wheeled_robot",
+    "category": "noteworthy",
+    "static_description": "Compact wheeled service robot with a mechanical frame and wheels.",
+    "initial_appearance": "Positioned on the laboratory floor beside Eli at the start of the scene.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_009",
+    "entity_id": "t2v_stream_edit_009:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_009:noteworthy:new_edit_002",
+    "name": "inspection drone",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 6,
+    "end_shot": 12,
+    "eligible_shots": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "entity_id": "t2v_stream_edit_010:character:0",
+    "stable_id": "t2v_stream_edit_010:character:0",
+    "name": "Gardener Mei",
+    "category": "character",
+    "static_description": "An East Asian woman with warm olive skin, almond-shaped dark brown eyes, soft facial features, and gray hair gathered into one practical braid.",
+    "initial_appearance": "She wears a wide natural-straw gardening hat, olive work shirt, durable green gardening overalls, a beige canvas utility apron, fitted green gardening gloves, and sturdy dark rubber boots.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Mei's straw gardening hat into a soft lavender bucket hat with a stitched white flower patch. Preserve her face, gray braid, green overalls, gloves, pose, and garden. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "entity_id": "t2v_stream_edit_010:environment:0",
+    "stable_id": "t2v_stream_edit_010:environment:0",
+    "name": "Community Garden",
+    "category": "environment",
+    "static_description": "An outdoor community garden layout featuring orderly raised wooden vegetable beds lined with low green herbs, a central red brick path running between the beds, and a garden shed in a fixed position in the background.",
+    "initial_appearance": "Fresh post-rain atmosphere immediately following a summer shower. The soil and red brick path are noticeably wet and glistening under soft, diffused post-shower daylight.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, add two continuous rows of blooming yellow tulips along both sides of the brick path. Keep the path width, wet soil, Mei, edited hat, removed wheelbarrow, raised beds, and shed unchanged. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_010",
+    "entity_id": "t2v_stream_edit_010:noteworthy:0",
+    "stable_id": "t2v_stream_edit_010:noteworthy:0",
+    "name": "red_metal_wheelbarrow",
+    "category": "noteworthy",
+    "static_description": "Red metal gardening wheelbarrow",
+    "initial_appearance": "Rests stationary beside the wet brick path.",
+    "start_shot": 1,
+    "end_shot": 5,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "entity_id": "t2v_stream_edit_011:character:0",
+    "stable_id": "t2v_stream_edit_011:character:0",
+    "name": "Mina",
+    "category": "character",
+    "static_description": "A female figure skater with a slender, athletic build, smooth light skin, delicate facial features, and dark brown hair.",
+    "initial_appearance": "Wearing a fitted silver sleeveless figure skating costume crafted from metallic shimmering fabric, with her hair neatly tied back into a secure bun.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Mina's silver sleeveless costume into a ruby-red velvet skating costume with long fitted sleeves. Preserve Mina's face and hair, Oren's appearance, both skaters' poses, choreography, and rink. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "entity_id": "t2v_stream_edit_011:character:1",
+    "stable_id": "t2v_stream_edit_011:character:1",
+    "name": "Oren",
+    "category": "character",
+    "static_description": "A male figure skater with a tall, lean, and muscular frame, sharp jawline, and short black hair.",
+    "initial_appearance": "Wearing a form-fitting dark long-sleeved figure skating outfit tailored for athletic movement on the ice.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "entity_id": "t2v_stream_edit_011:environment:0",
+    "stable_id": "t2v_stream_edit_011:environment:0",
+    "name": "indoor_ice_rink",
+    "category": "environment",
+    "static_description": "An indoor ice arena featuring a large, smooth ice rink floor surrounded by standard perimeter rink boards with glass paneling above. The layout represents an empty indoor arena space with surrounding walls and fixed arena architecture.",
+    "initial_appearance": "Bright, neutral arena overhead lighting illuminates the clear ice surface evenly, casting distinct reflections across the smooth ice.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, change the general arena lighting to soft purple and add one white spotlight that follows both skaters. Preserve the lantern count and positions, both identities, costumes, choreography, ice marks, and rink layout. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_011",
+    "entity_id": "t2v_stream_edit_011:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_011:noteworthy:new_edit_002",
+    "name": "paper lantern group",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 6,
+    "end_shot": 12,
+    "eligible_shots": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "entity_id": "t2v_stream_edit_012:character:0",
+    "stable_id": "t2v_stream_edit_012:character:0",
+    "name": "Ren",
+    "category": "character",
+    "static_description": "A lean man in his late 30s with calm dark-brown eyes, olive-toned skin, and neatly swept-back black hair tied in a small low knot; he wears no glasses.",
+    "initial_appearance": "Kneeling in formal seiza with hands on his thighs, wearing a dark indigo samue robe and matching waist tie.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, add small round glasses with thin copper frames to Ren. Preserve Ren's face, tied black hair, indigo robe, posture, hands, tea service, and room. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "entity_id": "t2v_stream_edit_012:environment:0",
+    "stable_id": "t2v_stream_edit_012:environment:0",
+    "name": "mountain_tea_house",
+    "category": "environment",
+    "static_description": "Small, minimalist mountain tea house interior featuring traditional tatami mat floor layout, a low cedar wood table, and a large panoramic window frame looking out toward a distant mountain ridge profile.",
+    "initial_appearance": "Cold, soft daylight filtering through the panoramic window, with thick falling snow outside partially obscuring the mountain ridge beyond, creating a serene and quiet atmosphere.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, remove the falling snow outside and reveal the same mountain ridge sharply beneath a clear blue sky. Preserve the window, interior light, Ren, glasses, glass teapot, steam, and table. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "entity_id": "t2v_stream_edit_012:noteworthy:0",
+    "stable_id": "t2v_stream_edit_012:noteworthy:0",
+    "name": "matte_black_iron_kettle",
+    "category": "noteworthy",
+    "static_description": "Matte black iron tea kettle.",
+    "initial_appearance": "Used by tea host Ren beside the low cedar table.",
+    "start_shot": 1,
+    "end_shot": 5,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "entity_id": "t2v_stream_edit_012:noteworthy:1",
+    "stable_id": "t2v_stream_edit_012:noteworthy:1",
+    "name": "low_cedar_table",
+    "category": "noteworthy",
+    "static_description": "Low wooden table made of cedar.",
+    "initial_appearance": "Placed on the tatami floor in front of tea host Ren.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "entity_id": "t2v_stream_edit_012:noteworthy:2",
+    "stable_id": "t2v_stream_edit_012:noteworthy:2",
+    "name": "tea_cups",
+    "category": "noteworthy",
+    "static_description": "Small traditional tea cups.",
+    "initial_appearance": "Arranged on the low cedar table.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_012",
+    "entity_id": "t2v_stream_edit_012:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_012:noteworthy:new_edit_002",
+    "name": "tea brewing vessel",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 6,
+    "end_shot": 12,
+    "eligible_shots": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "entity_id": "t2v_stream_edit_013:character:0",
+    "stable_id": "t2v_stream_edit_013:character:0",
+    "name": "Dev",
+    "category": "character",
+    "static_description": "A man in his late 30s with short, neat dark brown hair, a lightly trimmed beard, warm brown skin tone, brown eyes, and a medium, slight build.",
+    "initial_appearance": "Wearing thin dark rectangular prescription glasses, a muted tan long-sleeved clerk shirt, black trousers, and a thick forest-green knitted scarf.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, remove Dev's forest-green knitted scarf, leaving the neck of the tan shirt visible. Preserve Dev's identity, glasses, hair, shirt, pose, desk, and shelves. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "entity_id": "t2v_stream_edit_013:environment:0",
+    "stable_id": "t2v_stream_edit_013:environment:0",
+    "name": "subway_lost_and_found_room",
+    "category": "environment",
+    "static_description": "Cream-colored wall tiles with gray grout, overhead fluorescent lighting fixtures, numbered shelving units, and a metal desk set within a compact subway office room layout.",
+    "initial_appearance": "Near the end of service visual condition, illuminated by bright overhead fluorescent light, with shelves filled with tagged belongings and an umbrella rack containing four black umbrellas.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, change the cream wall tiles to mint green while keeping the same gray grout, tile size, reflections, and room geometry. Preserve Dev, the umbrella count, shelves, desk, lights, and all prior active edits. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "entity_id": "t2v_stream_edit_013:noteworthy:0",
+    "stable_id": "t2v_stream_edit_013:noteworthy:0",
+    "name": "four_black_umbrellas",
+    "category": "noteworthy",
+    "static_description": "Four black umbrellas of standard size and color.",
+    "initial_appearance": "Contained inside the umbrella rack in the lost-and-found room.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_013",
+    "entity_id": "t2v_stream_edit_013:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_013:noteworthy:new_edit_002",
+    "name": "added red umbrella",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 6,
+    "end_shot": 12,
+    "eligible_shots": [
+      6,
+      7,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "entity_id": "t2v_stream_edit_014:character:0",
+    "stable_id": "t2v_stream_edit_014:character:0",
+    "name": "Celia",
+    "category": "character",
+    "static_description": "A woman in her late 20s with an athletic build, sharp facial features, defined jawline, dark arched eyebrows, and shoulder-length wavy dark brown hair.",
+    "initial_appearance": "Dressed in a beige rehearsal tunic, dark brown leggings, and knee-high leather boots, with her hair styled in a half-up ponytail.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "entity_id": "t2v_stream_edit_014:character:1",
+    "stable_id": "t2v_stream_edit_014:character:1",
+    "name": "Bo",
+    "category": "character",
+    "static_description": "A man in his early 30s with a tall, broad-shouldered frame, a square jawline, deep-set hazel eyes, and short-cropped light brown hair.",
+    "initial_appearance": "Dressed in a casual grey linen rehearsal shirt with sleeves rolled up to his forearms, dark trousers, and dark leather shoes.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "entity_id": "t2v_stream_edit_014:environment:0",
+    "stable_id": "t2v_stream_edit_014:environment:0",
+    "name": "Open-Air Theater",
+    "category": "environment",
+    "static_description": "An outdoor open-air theater featuring a elevated wooden stage flanked by a curtain frame. Tiered stone amphitheater seating extends out in front of the stage. The rear of the stage is framed with a painted green forest backdrop, and a prop table is set up adjacent to the stage area.",
+    "initial_appearance": "Illuminated by natural afternoon daylight, creating a clear outdoor rehearsal atmosphere over the empty stone seating.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, replace the painted green forest backdrop with a painted midnight city skyline containing small gold windows. Keep the backdrop dimensions, frame, performers, removed sword, mask, stage marks, and daylight unchanged. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "entity_id": "t2v_stream_edit_014:noteworthy:0",
+    "stable_id": "t2v_stream_edit_014:noteworthy:0",
+    "name": "polished_silver_prop_sword",
+    "category": "noteworthy",
+    "static_description": "Polished silver prop sword.",
+    "initial_appearance": "Rests on the prop table on stage during the opening shot.",
+    "start_shot": 1,
+    "end_shot": 5,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_014",
+    "entity_id": "t2v_stream_edit_014:character:new_edit_001",
+    "stable_id": "t2v_stream_edit_014:character:new_edit_001",
+    "name": "third masked performer",
+    "category": "character",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 3,
+    "end_shot": 12,
+    "eligible_shots": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "entity_id": "t2v_stream_edit_015:character:0",
+    "stable_id": "t2v_stream_edit_015:character:0",
+    "name": "Caretaker Sol",
+    "category": "character",
+    "static_description": "A lean maintenance caretaker in their late 30s with a fully shaved clean scalp, dark-brown eyes, straight nose bridge, and defined jawline.",
+    "initial_appearance": "Wearing a pale blue short-sleeved maintenance uniform shirt with front chest pockets, dark blue work trousers, and heavy-duty black work boots.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Sol's pale blue uniform into a black waterproof maintenance suit with lime-green shoulder panels. Preserve Sol's face, shaved head, boots, pose, tools, and aquarium tunnel. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "entity_id": "t2v_stream_edit_015:environment:0",
+    "stable_id": "t2v_stream_edit_015:environment:0",
+    "name": "aquarium tunnel",
+    "category": "environment",
+    "static_description": "A curved acrylic public aquarium tunnel featuring clear structural seams, floor markings, a built-in low maintenance wall panel, and an overhead tank structure.",
+    "initial_appearance": "Early morning before-opening-hours atmosphere with soft ambient underwater illumination and water caustics dancing across the floor and tunnel walls.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "entity_id": "t2v_stream_edit_015:noteworthy:0",
+    "stable_id": "t2v_stream_edit_015:noteworthy:0",
+    "name": "yellow_wheeled_tool_cart",
+    "category": "noteworthy",
+    "static_description": "Tall, yellow, wheeled tool cart.",
+    "initial_appearance": "Stands beside the low maintenance panel beneath the curved tank.",
+    "start_shot": 1,
+    "end_shot": 5,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "entity_id": "t2v_stream_edit_015:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_015:noteworthy:new_edit_002",
+    "name": "maintenance tool container",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 6,
+    "end_shot": 12,
+    "eligible_shots": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_015",
+    "entity_id": "t2v_stream_edit_015:noteworthy:new_edit_003",
+    "stable_id": "t2v_stream_edit_015:noteworthy:new_edit_003",
+    "name": "added silver fish school",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 9,
+    "end_shot": 12,
+    "eligible_shots": [
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "entity_id": "t2v_stream_edit_016:character:0",
+    "stable_id": "t2v_stream_edit_016:character:0",
+    "name": "Hana",
+    "category": "character",
+    "static_description": "A young East Asian woman with gentle almond-shaped eyes and long dark-brown hair tied in a high ponytail.",
+    "initial_appearance": "Wearing a mustard-yellow denim jacket over a black-and-white horizontally striped shirt, dark pants, and white sneakers.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Hana's mustard-yellow denim jacket into a fitted black leather jacket with silver snaps. Preserve her face, long ponytail, striped shirt, pose, laundry, and laundromat layout. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "entity_id": "t2v_stream_edit_016:environment:0",
+    "stable_id": "t2v_stream_edit_016:environment:0",
+    "name": "Self-Service Laundromat",
+    "category": "environment",
+    "static_description": "Rows of chrome washing machines with circular glass doors, tiled flooring, a folding counter, and a large front window geometry overlooking the street, with a wide center aisle between rows.",
+    "initial_appearance": "Quiet midnight atmosphere with interior lighting complemented by the pink neon illumination of a 'SOAP' sign glowing outside through the front window.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "From this shot onward, change the exterior pink SOAP sign into a white neon WASH sign with a thin cyan border. Keep the sign size and position, window reflections, both customers, removed cart, machines, and midnight street unchanged. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "entity_id": "t2v_stream_edit_016:noteworthy:0",
+    "stable_id": "t2v_stream_edit_016:noteworthy:0",
+    "name": "blue_wire_laundry_cart",
+    "category": "noteworthy",
+    "static_description": "Blue metal wire laundry cart.",
+    "initial_appearance": "Positioned in the center aisle of the laundromat.",
+    "start_shot": 1,
+    "end_shot": 6,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_016",
+    "entity_id": "t2v_stream_edit_016:character:new_edit_002",
+    "stable_id": "t2v_stream_edit_016:character:new_edit_002",
+    "name": "Ravi",
+    "category": "character",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 5,
+    "end_shot": 12,
+    "eligible_shots": [
+      5,
+      6,
+      8,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "entity_id": "t2v_stream_edit_017:character:0",
+    "stable_id": "t2v_stream_edit_017:character:0",
+    "name": "Ali",
+    "category": "character",
+    "static_description": "A traveler of slender build with long dark hair styled into a distinct braid that hangs neatly over the right shoulder, featuring clear facial features and a subtle, composed expression.",
+    "initial_appearance": "Wearing a practical medium-brown hooded travel coat, dark trousers, sturdy hiking shoes, and a long dark braid.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Ali's long braid into short dark curls ending above the ears. Preserve Ali's face, brown coat, posture, bench, luggage, timetable, road, and fields. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "entity_id": "t2v_stream_edit_017:environment:0",
+    "stable_id": "t2v_stream_edit_017:environment:0",
+    "name": "Rural Bus Stop",
+    "category": "environment",
+    "static_description": "A simple rural roadside bus stop situated next to open fields bounded by field borders. A rustic wooden bench stands on the dirt roadside beside a paper bus timetable display. A paved road stretches straight toward the distant horizon.",
+    "initial_appearance": "Late afternoon daylight under clear skies with crisp, clear air over the surrounding landscape.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 7,
+        "end": 12,
+        "text": "From this shot onward, add dense autumn fog with a faint amber tint across the fields, while keeping the near section of road visible. Preserve Ali, edited hair, teal suitcase, bench, shelter, timetable, and field boundaries. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "entity_id": "t2v_stream_edit_017:noteworthy:0",
+    "stable_id": "t2v_stream_edit_017:noteworthy:0",
+    "name": "worn_brown_leather_suitcase",
+    "category": "noteworthy",
+    "static_description": "A worn brown leather suitcase of medium size with visible age and wear.",
+    "initial_appearance": "Standing upright on the ground beside the wooden bench at the rural bus stop.",
+    "start_shot": 1,
+    "end_shot": 4,
+    "eligible_shots": [
+      1,
+      2,
+      3
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "entity_id": "t2v_stream_edit_017:noteworthy:1",
+    "stable_id": "t2v_stream_edit_017:noteworthy:1",
+    "name": "paper_bus_timetable",
+    "category": "noteworthy",
+    "static_description": "A paper schedule document displaying bus timetable information.",
+    "initial_appearance": "Positioned beside the wooden bench at the bus stop.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "entity_id": "t2v_stream_edit_017:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_017:noteworthy:new_edit_002",
+    "name": "Ali's luggage",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 5,
+    "end_shot": 8,
+    "eligible_shots": [
+      5,
+      6,
+      8
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_017",
+    "entity_id": "t2v_stream_edit_017:noteworthy:new_edit_004",
+    "stable_id": "t2v_stream_edit_017:noteworthy:new_edit_004",
+    "name": "Ali's luggage",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 9,
+    "end_shot": 12,
+    "eligible_shots": [
+      9,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "entity_id": "t2v_stream_edit_018:character:0",
+    "stable_id": "t2v_stream_edit_018:character:0",
+    "name": "Blacksmith Leora",
+    "category": "character",
+    "static_description": "An athletic, muscular woman with a defined jawline, focused dark eyes, and deep copper-red hair tied tightly back.",
+    "initial_appearance": "Wearing a dark brown leather smithing apron over a coarse linen shirt, durable work trousers, boots, and fitted dark-brown protective leather gloves.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Leora's brown leather apron into a royal-blue quilted smithing apron with brass corner studs. Preserve her face, tied red hair, linen shirt, gloves, pose, forge, and anvil. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "entity_id": "t2v_stream_edit_018:environment:0",
+    "stable_id": "t2v_stream_edit_018:environment:0",
+    "name": "Stone Palace Courtyard",
+    "category": "environment",
+    "static_description": "An open stone palace courtyard featuring rustic stone arches, weathered masonry walls, stone pavement flooring, an open charcoal blacksmith forge, and a fixed anvil station.",
+    "initial_appearance": "Bathed in bright, clear noon sunlight that fills the dry courtyard with crisp overhead lighting.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 7,
+        "end": 8,
+        "text": "From this shot onward, add heavy rain across the courtyard, darkening the stone while keeping the forge safely lit. Preserve Leora, edited apron, silver shield, hot metal, anvil, arches, and work action. Do not modify earlier shots."
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "text": "Correction to the previous weather edit: from this shot onward, remove the rain and instead add fine falling gray ash beneath a burnt-orange sky, with the courtyard stone dry again. Preserve Leora, edited apron, silver shield, forge, metal, anvil, and architecture. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "entity_id": "t2v_stream_edit_018:noteworthy:0",
+    "stable_id": "t2v_stream_edit_018:noteworthy:0",
+    "name": "unfinished_breastplate",
+    "category": "noteworthy",
+    "static_description": "An unfinished metal armor breastplate.",
+    "initial_appearance": "The rim of the breastplate is being heated by Leora in the open charcoal forge.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements. Forging changes temperature, glow and breastplate curvature.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_018",
+    "entity_id": "t2v_stream_edit_018:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_018:noteworthy:new_edit_002",
+    "name": "sun-embossed round shield",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 5,
+    "end_shot": 12,
+    "eligible_shots": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "entity_id": "t2v_stream_edit_019:character:0",
+    "stable_id": "t2v_stream_edit_019:character:0",
+    "name": "Scientist Nael",
+    "category": "character",
+    "static_description": "Slender, athletic build with sharp facial features, clear brown eyes, a high nose bridge, and short dark brown hair.",
+    "initial_appearance": "Dressed in a clean white lunar environmental suit with gray utility seals and fitted boots, topped with a helmet featuring a clear, colorless visor.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "From this shot onward, change Nael's clear visor into a reflective gold visor with a narrow clear strip at eye level. Preserve Nael's face behind the strip, white suit, helmet shape, pose, plants, and greenhouse. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "entity_id": "t2v_stream_edit_019:environment:0",
+    "stable_id": "t2v_stream_edit_019:environment:0",
+    "name": "Lunar Greenhouse",
+    "category": "environment",
+    "static_description": "A sealed, pressurized greenhouse interior featuring clean white walls free of climbing plants, structured rows of plant trays with tall tomato vines, an airlock entry, and large transparent viewport panels looking out toward a surrounding lunar landscape.",
+    "initial_appearance": "Well-lit interior atmosphere with clear visibility, overlooking a stark gray crater plain and lunar horizon under direct sunlight outside.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 7,
+        "end": 12,
+        "text": "From this shot onward, add thin bioluminescent blue vines climbing the white greenhouse walls without covering any window or airlock. Preserve Nael, gold visor, robotic sprayer, existing crops, trays, lunar view, and lighting. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "entity_id": "t2v_stream_edit_019:noteworthy:0",
+    "stable_id": "t2v_stream_edit_019:noteworthy:0",
+    "name": "green_plastic_watering_can",
+    "category": "noteworthy",
+    "static_description": "A green plastic watering can.",
+    "initial_appearance": "Held and used by Scientist Nael as he walks between tall tomato vines inside the lunar greenhouse.",
+    "start_shot": 1,
+    "end_shot": 4,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "entity_id": "t2v_stream_edit_019:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_019:noteworthy:new_edit_002",
+    "name": "irrigation device",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 5,
+    "end_shot": 8,
+    "eligible_shots": [
+      5,
+      6,
+      8
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_019",
+    "entity_id": "t2v_stream_edit_019:noteworthy:new_edit_004",
+    "stable_id": "t2v_stream_edit_019:noteworthy:new_edit_004",
+    "name": "irrigation device",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 9,
+    "end_shot": 12,
+    "eligible_shots": [
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "entity_id": "t2v_stream_edit_020:character:0",
+    "stable_id": "t2v_stream_edit_020:character:0",
+    "name": "June",
+    "category": "character",
+    "static_description": "A female emergency responder in her early 30s with an athletic, lean build, a strong jawline, sharp facial features, dark brown eyes, and dark hair tied back securely into a low bun.",
+    "initial_appearance": "Wearing a bright high-visibility yellow waterproof rescue vest with silver reflective strips over a fitted dark-navy waterproof rescue top, dark cargo pants, and black flood boots.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "entity_id": "t2v_stream_edit_020:environment:0",
+    "stable_id": "t2v_stream_edit_020:environment:0",
+    "name": "Historic Library Reading Hall",
+    "category": "environment",
+    "static_description": "A grand historic library reading hall with high ceilings, intricate woodwork, and tall oak bookcases arranged along a straight central aisle. A prominent clock is affixed to a prominent wall, establishing spatial continuity.",
+    "initial_appearance": "The hall is inundated with clear, shallow floodwater rising just above ankle height across the floor. Floating books drift on the surface, creating crisp reflections of the tall wooden shelves under cinematic interior ambient lighting.",
+    "start_shot": 1,
+    "end_shot": 12,
+    "eligible_shots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": [
+      {
+        "start": 7,
+        "end": 8,
+        "text": "From this shot onward, raise the floodwater from ankle depth to waist depth and make it murky, lifting the same loose floor books to the surface. Preserve both rescuers, wooden skiff, shelves, tables, architecture, and rescue route. Do not modify earlier shots."
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "text": "Correction to the previous flood edit: from this shot onward, lower the water back to ankle depth, make it clear, and reveal the blue-and-white tiled floor. Preserve both rescuers, wooden skiff, saved and floating books, shelves, tables, windows, and route. Do not modify earlier shots."
+      }
+    ]
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "entity_id": "t2v_stream_edit_020:noteworthy:0",
+    "stable_id": "t2v_stream_edit_020:noteworthy:0",
+    "name": "red_inflatable_rescue_raft",
+    "category": "noteworthy",
+    "static_description": "Red inflatable rescue raft.",
+    "initial_appearance": "Floats beside the central aisle in shallow clear water.",
+    "start_shot": 1,
+    "end_shot": 4,
+    "eligible_shots": [
+      1,
+      2,
+      3
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "entity_id": "t2v_stream_edit_020:character:new_edit_001",
+    "stable_id": "t2v_stream_edit_020:character:new_edit_001",
+    "name": "Omar",
+    "category": "character",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 3,
+    "end_shot": 12,
+    "eligible_shots": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  },
+  {
+    "case_id": "t2v_stream_edit_020",
+    "entity_id": "t2v_stream_edit_020:noteworthy:new_edit_002",
+    "stable_id": "t2v_stream_edit_020:noteworthy:new_edit_002",
+    "name": "rescue craft",
+    "category": "noteworthy",
+    "static_description": "",
+    "initial_appearance": "",
+    "start_shot": 5,
+    "end_shot": 12,
+    "eligible_shots": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "identity_allowed_changes": "Allow pose, expression, lighting, viewpoint, ordinary wear and continuous scripted actions. Names and initial design descriptions are locating aids, not external-reference identity requirements.",
+    "allowed_edit_changes": []
+  }
+]

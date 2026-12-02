@@ -1,0 +1,51 @@
+experiment: evoma_writer_grpo
+initialization:
+  base_model: Qwen/Qwen3-VL-8B-Instruct
+  adapter: fresh_lora
+  trainable_stage: writer_only
+  lora_rank: 32
+  lora_alpha: 32
+data:
+  policy_root: writer
+  reward_teacher_root: writer/teacher
+  counts: {train: 196, dev: 31, test: 55}
+rollout:
+  prompt_batch_size: 16
+  effective_prompt_batch_size: 16
+  dynamic_candidate_groups_per_rank_cap: 32
+  dynamic_sampling: vector_signal_over_category_gate_and_payload_units
+  samples_per_prompt: 8
+  trajectories_per_step: 128
+  rollout_steps: 60
+  prompt_visits: 960
+  train_rows: 196
+  effective_epochs: 4.8979591837
+  temperature: 1.0
+  top_p: 0.95
+  policy_gpus: 4
+  default_topology: 1_node_x_4_h800
+optimizer:
+  learning_rate: 2.0e-5
+  policy_update_epochs: 2
+  clip_epsilon: 0.2
+  raw_base_kl_beta: 0.01
+checkpoint:
+  save_every_rollout_steps: 1
+  retain_steps: [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60]
+  transient_rule: after_each_new_success_delete_all_older_non_milestone_steps
+validation:
+  every_rollout_steps: 5
+  conditions: [raw, step_5, step_10, step_15, step_20, step_25, step_30, step_35, step_40, step_45, step_50, step_55, step_60]
+  split: dev
+  dev_rows: 31
+  samples_per_prompt: 8
+  seed: 4242
+  test_split_evaluated: false
+baseline:
+  raw_qwen3vl8b: evaluated_with_step_5
+reward:
+  judge_protocol: teacher_reference_semantic_continuity
+  judge_model: qwen3.7-plus
+  optimization: mixed_only_per_category_gate_payload_N8_advantage_and_original_completion_span_loss
+  material_preservation_objective_mass: 0.3
+  kl_scope: once_over_full_original_writer_completion

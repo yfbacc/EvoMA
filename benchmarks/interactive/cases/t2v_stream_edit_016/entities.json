@@ -1,0 +1,87 @@
+{
+  "case_id": "t2v_stream_edit_016",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_016:character:0",
+      "kind": "character",
+      "source_identifier": "Hana",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Hana",
+        "is_visible": true,
+        "static_features": "A young East Asian woman with gentle almond-shaped eyes and long dark-brown hair tied in a high ponytail.",
+        "state_description": "Wearing a mustard-yellow denim jacket over a black-and-white horizontally striped shirt, dark pants, and white sneakers.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_016/images/character_00/front.png",
+          "description": "front identity reference. A young East Asian woman with gentle almond-shaped eyes and long dark-brown hair tied in a high ponytail. Wearing a mustard-yellow denim jacket over a black-and-white horizontally striped shirt, dark pants, and white sneakers."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_016/images/character_00/side.png",
+          "description": "side identity reference. A young East Asian woman with gentle almond-shaped eyes and long dark-brown hair tied in a high ponytail. Wearing a mustard-yellow denim jacket over a black-and-white horizontally striped shirt, dark pants, and white sneakers."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_016/images/character_00/back.png",
+          "description": "back identity reference. A young East Asian woman with gentle almond-shaped eyes and long dark-brown hair tied in a high ponytail. Wearing a mustard-yellow denim jacket over a black-and-white horizontally striped shirt, dark pants, and white sneakers."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_016:environment:0",
+      "kind": "environment",
+      "source_identifier": "Self-Service Laundromat",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Self-Service Laundromat",
+        "location_type": "mixed",
+        "static_features": "Rows of chrome washing machines with circular glass doors, tiled flooring, a folding counter, and a large front window geometry overlooking the street, with a wide center aisle between rows.",
+        "state_description": "Quiet midnight atmosphere with interior lighting complemented by the pink neon illumination of a 'SOAP' sign glowing outside through the front window.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_016/images/environment_00/primary.png",
+          "description": "primary identity reference. Rows of chrome washing machines with circular glass doors, tiled flooring, a folding counter, and a large front window geometry overlooking the street, with a wide center aisle between rows. Quiet midnight atmosphere with interior lighting complemented by the pink neon illumination of a 'SOAP' sign glowing outside through the front window."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_016:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "blue_wire_laundry_cart",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "blue_wire_laundry_cart",
+        "category": "prop",
+        "static_features": "Blue metal wire laundry cart.",
+        "state_description": "Positioned in the center aisle of the laundromat.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Self-Service Laundromat"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_016/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Blue metal wire laundry cart. Positioned in the center aisle of the laundromat."
+        }
+      },
+      "associated_environment_id": "t2v_stream_edit_016:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_016:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_016:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 contains Hana alone in mustard, the blue cart, and pink SOAP sign. The jacket, Ravi, cart-removal, and WASH-sign edits begin at shots 2, 4, 6, and 8."
+  ]
+}

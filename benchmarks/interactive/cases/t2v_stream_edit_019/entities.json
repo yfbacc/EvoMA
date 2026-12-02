@@ -1,0 +1,93 @@
+{
+  "case_id": "t2v_stream_edit_019",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_019:character:0",
+      "kind": "character",
+      "source_identifier": "Scientist Nael",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Scientist Nael",
+        "is_visible": true,
+        "static_features": "Slender, athletic build with sharp facial features, clear brown eyes, a high nose bridge, and short dark brown hair.",
+        "state_description": "Dressed in a clean white lunar environmental suit with gray utility seals and fitted boots, topped with a helmet featuring a clear, colorless visor.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_019/images/character_00/front.png",
+          "description": "front identity reference. Slender, athletic build with sharp facial features, clear brown eyes, a high nose bridge, and short dark brown hair. Dressed in a clean white lunar environmental suit with gray utility seals and fitted boots, topped with a helmet featuring a clear, colorless visor."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_019/images/character_00/side.png",
+          "description": "side identity reference. Slender, athletic build with sharp facial features, clear brown eyes, a high nose bridge, and short dark brown hair. Dressed in a clean white lunar environmental suit with gray utility seals and fitted boots, topped with a helmet featuring a clear, colorless visor."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_019/images/character_00/back.png",
+          "description": "back identity reference. Slender, athletic build with sharp facial features, clear brown eyes, a high nose bridge, and short dark brown hair. Dressed in a clean white lunar environmental suit with gray utility seals and fitted boots, topped with a helmet featuring a clear, colorless visor."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_019:environment:0",
+      "kind": "environment",
+      "source_identifier": "Lunar Greenhouse",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Lunar Greenhouse",
+        "location_type": "mixed",
+        "static_features": "A sealed, pressurized greenhouse interior featuring clean white walls free of climbing plants, structured rows of plant trays with tall tomato vines, an airlock entry, and large transparent viewport panels looking out toward a surrounding lunar landscape.",
+        "state_description": "Well-lit interior atmosphere with clear visibility, overlooking a stark gray crater plain and lunar horizon under direct sunlight outside.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_019/images/environment_00/primary.png",
+          "description": "primary identity reference. A sealed, pressurized greenhouse interior featuring clean white walls free of climbing plants, structured rows of plant trays with tall tomato vines, an airlock entry, and large transparent viewport panels looking out toward a surrounding lunar landscape. Well-lit interior atmosphere with clear visibility, overlooking a stark gray crater plain and lunar horizon under direct sunlight outside."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_019:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "green_plastic_watering_can",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "green_plastic_watering_can",
+        "category": "prop",
+        "static_features": "A green plastic watering can.",
+        "state_description": "Held and used by Scientist Nael as he walks between tall tomato vines inside the lunar greenhouse.",
+        "state_features": {},
+        "associated_character": "Scientist Nael",
+        "associated_environment": "Lunar Greenhouse"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_019/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A green plastic watering can. Held and used by Scientist Nael as he walks between tall tomato vines inside the lunar greenhouse."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_019:character:0",
+      "associated_environment_id": "t2v_stream_edit_019:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_019:noteworthy:0",
+      "predicate": "used_by",
+      "object": "t2v_stream_edit_019:character:0"
+    },
+    {
+      "subject": "t2v_stream_edit_019:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_019:environment:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 has a clear visor, green watering can, and no blue wall vines. Visor, robotic-sprayer, vine, and misting-wand edits begin at shots 2, 4, 6, and 8."
+  ]
+}

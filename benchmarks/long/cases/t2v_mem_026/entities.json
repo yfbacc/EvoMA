@@ -1,0 +1,131 @@
+{
+  "case_id": "t2v_mem_026",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_026:character:0",
+      "kind": "character",
+      "source_identifier": "Alan",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Alan",
+        "is_visible": true,
+        "static_features": "A 49-year-old man with a lean, wiry build, weathered sun-exposed skin, a firm jawline, and cropped grey hair with silver flecks.",
+        "state_description": "He wears a wide-brimmed khaki boonie hat, a clean dark grey quick-dry field shirt, and clean knee-high black rubber muck boots.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_026/images/character_00/front.png",
+          "description": "front identity reference. A 49-year-old man with a lean, wiry build, weathered sun-exposed skin, a firm jawline, and cropped grey hair with silver flecks. He wears a wide-brimmed khaki boonie hat, a clean dark grey quick-dry field shirt, and clean knee-high black rubber muck boots."
+        },
+        "side": {
+          "path": "cases/t2v_mem_026/images/character_00/side.png",
+          "description": "side identity reference. A 49-year-old man with a lean, wiry build, weathered sun-exposed skin, a firm jawline, and cropped grey hair with silver flecks. He wears a wide-brimmed khaki boonie hat, a clean dark grey quick-dry field shirt, and clean knee-high black rubber muck boots."
+        },
+        "back": {
+          "path": "cases/t2v_mem_026/images/character_00/back.png",
+          "description": "back identity reference. A 49-year-old man with a lean, wiry build, weathered sun-exposed skin, a firm jawline, and cropped grey hair with silver flecks. He wears a wide-brimmed khaki boonie hat, a clean dark grey quick-dry field shirt, and clean knee-high black rubber muck boots."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_026:character:1",
+      "kind": "character",
+      "source_identifier": "Mia",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Mia",
+        "is_visible": true,
+        "static_features": "A 23-year-old young woman with a slender build, fine facial features, smooth skin, and dark hair arranged into twin topknots.",
+        "state_description": "She wears pink-framed polarized sunglasses over her face and a spotless fluorescent pink and navy blue wading suit.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_026/images/character_01/front.png",
+          "description": "front identity reference. A 23-year-old young woman with a slender build, fine facial features, smooth skin, and dark hair arranged into twin topknots. She wears pink-framed polarized sunglasses over her face and a spotless fluorescent pink and navy blue wading suit."
+        },
+        "side": {
+          "path": "cases/t2v_mem_026/images/character_01/side.png",
+          "description": "side identity reference. A 23-year-old young woman with a slender build, fine facial features, smooth skin, and dark hair arranged into twin topknots. She wears pink-framed polarized sunglasses over her face and a spotless fluorescent pink and navy blue wading suit."
+        },
+        "back": {
+          "path": "cases/t2v_mem_026/images/character_01/back.png",
+          "description": "back identity reference. A 23-year-old young woman with a slender build, fine facial features, smooth skin, and dark hair arranged into twin topknots. She wears pink-framed polarized sunglasses over her face and a spotless fluorescent pink and navy blue wading suit."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_026:environment:0",
+      "kind": "environment",
+      "source_identifier": "Tidal Mangrove Mudflat",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Tidal Mangrove Mudflat",
+        "location_type": "exterior",
+        "static_features": "A tropical coastal wetland featuring an intricate labyrinth of arching mangrove stilt roots, thick tree trunks, and an overhead leafy canopy opening outward toward an adjacent bay. The ground substrate consists of dark brown wet sludge, deep silt, and natural root hollows.",
+        "state_description": "Exposed low-tide condition under overcast skies. Dark brown wet sludge is uncovered between tangled root structures, with scattered shallow pools of water reflecting the soft, diffused daylight.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_026/images/environment_00/primary.png",
+          "description": "primary identity reference. A tropical coastal wetland featuring an intricate labyrinth of arching mangrove stilt roots, thick tree trunks, and an overhead leafy canopy opening outward toward an adjacent bay. The ground substrate consists of dark brown wet sludge, deep silt, and natural root hollows. Exposed low-tide condition under overcast skies. Dark brown wet sludge is uncovered between tangled root structures, with scattered shallow pools of water reflecting the soft, diffused daylight."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_026:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "aluminum_sounding_rod",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "aluminum_sounding_rod",
+        "category": "prop",
+        "static_features": "A two-meter aluminum graduated sounding rod with a silver metallic finish and depth measurement markings.",
+        "state_description": "Held by Alan in the mangrove mudflat with a clean silver finish.",
+        "state_features": {},
+        "associated_character": "Alan",
+        "associated_environment": "Tidal Mangrove Mudflat"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_026/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A two-meter aluminum graduated sounding rod with a silver metallic finish and depth measurement markings. Held by Alan in the mangrove mudflat with a clean silver finish."
+        }
+      },
+      "associated_character_id": "t2v_mem_026:character:0",
+      "associated_environment_id": "t2v_mem_026:environment:0"
+    },
+    {
+      "id": "t2v_mem_026:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "yellow_water_quality_meter",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "yellow_water_quality_meter",
+        "category": "prop",
+        "static_features": "A yellow portable multi-parameter water quality meter with an LCD display screen and a attached cabled sensor probe.",
+        "state_description": "Carried by Mia with its sensor probe cabled at her side; displaying a steady standby screen.",
+        "state_features": {},
+        "associated_character": "Mia",
+        "associated_environment": "Tidal Mangrove Mudflat"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_026/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A yellow portable multi-parameter water quality meter with an LCD display screen and a attached cabled sensor probe. Carried by Mia with its sensor probe cabled at her side; displaying a steady standby screen."
+        }
+      },
+      "associated_character_id": "t2v_mem_026:character:1",
+      "associated_environment_id": "t2v_mem_026:environment:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

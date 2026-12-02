@@ -1,0 +1,162 @@
+{
+  "case_id": "t2v_mem_020",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_020:character:0",
+      "kind": "character",
+      "source_identifier": "Professor Davis",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Professor Davis",
+        "is_visible": true,
+        "static_features": "A 60-year-old man with short silver hair and a mature, scholarly countenance.",
+        "state_description": "He is wearing thin oval silver-wire reading glasses and a multi-pocket khaki photographer's vest over a pale blue striped shirt.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_020/images/character_00/front.png",
+          "description": "front identity reference. A 60-year-old man with short silver hair and a mature, scholarly countenance. He is wearing thin oval silver-wire reading glasses and a multi-pocket khaki photographer's vest over a pale blue striped shirt."
+        },
+        "side": {
+          "path": "cases/t2v_mem_020/images/character_00/side.png",
+          "description": "side identity reference. A 60-year-old man with short silver hair and a mature, scholarly countenance. He is wearing thin oval silver-wire reading glasses and a multi-pocket khaki photographer's vest over a pale blue striped shirt."
+        },
+        "back": {
+          "path": "cases/t2v_mem_020/images/character_00/back.png",
+          "description": "back identity reference. A 60-year-old man with short silver hair and a mature, scholarly countenance. He is wearing thin oval silver-wire reading glasses and a multi-pocket khaki photographer's vest over a pale blue striped shirt."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_020:character:1",
+      "kind": "character",
+      "source_identifier": "Sara",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "Sara",
+        "is_visible": true,
+        "static_features": "A 27-year-old dark-skinned woman with black hair woven into tight braids pinned behind her head.",
+        "state_description": "She is wearing a dark olive field shirt and pristine white latex examination gloves on her hands.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_020/images/character_01/front.png",
+          "description": "front identity reference. A 27-year-old dark-skinned woman with black hair woven into tight braids pinned behind her head. She is wearing a dark olive field shirt and pristine white latex examination gloves on her hands."
+        },
+        "side": {
+          "path": "cases/t2v_mem_020/images/character_01/side.png",
+          "description": "side identity reference. A 27-year-old dark-skinned woman with black hair woven into tight braids pinned behind her head. She is wearing a dark olive field shirt and pristine white latex examination gloves on her hands."
+        },
+        "back": {
+          "path": "cases/t2v_mem_020/images/character_01/back.png",
+          "description": "back identity reference. A 27-year-old dark-skinned woman with black hair woven into tight braids pinned behind her head. She is wearing a dark olive field shirt and pristine white latex examination gloves on her hands."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_020:environment:0",
+      "kind": "environment",
+      "source_identifier": "archaeological_expedition_tent",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "archaeological_expedition_tent",
+        "location_type": "interior",
+        "static_features": "A double-layered white canvas expedition tent pitched on desert terrain, featuring canvas fabric walls, framed tent structure, canvas ceiling, and entry door flaps. The interior layout features a heavy folding pine workbench in the center and storage racks positioned along the tent walls.",
+        "state_description": "Bright, orderly dry desert daylight filters through the white canvas tent walls, creating a well-lit interior. A circular shadowless cold-LED ring lamp on the central workbench casts clean, cool white illumination over the central work area. The air is clear, still, and free of dust.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_020/images/environment_00/primary.png",
+          "description": "primary identity reference. A double-layered white canvas expedition tent pitched on desert terrain, featuring canvas fabric walls, framed tent structure, canvas ceiling, and entry door flaps. The interior layout features a heavy folding pine workbench in the center and storage racks positioned along the tent walls. Bright, orderly dry desert daylight filters through the white canvas tent walls, creating a well-lit interior. A circular shadowless cold-LED ring lamp on the central workbench casts clean, cool white illumination over the central work area. The air is clear, still, and free of dust."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_020:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "neolithic_painted_pottery_basin",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "neolithic_painted_pottery_basin",
+        "category": "prop",
+        "static_features": "Ancient earthenware Neolithic painted pottery basin with elegant red-and-black swirling fish motifs.",
+        "state_description": "Two-thirds reassembled, sitting on the sand-filled tray on the workbench, missing a curved section of its rim.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "archaeological_expedition_tent"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_020/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Ancient earthenware Neolithic painted pottery basin with elegant red-and-black swirling fish motifs. Two-thirds reassembled, sitting on the sand-filled tray on the workbench, missing a curved section of its rim."
+        }
+      },
+      "associated_environment_id": "t2v_mem_020:environment:0"
+    },
+    {
+      "id": "t2v_mem_020:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "cold_led_ring_lamp",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "cold_led_ring_lamp",
+        "category": "prop",
+        "static_features": "Circular shadowless cold-LED ring lamp emitting crisp white light.",
+        "state_description": "Positioned on the heavy pine workbench, turned on and casting bright shadowless illumination over the sand tray and pottery basin.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "archaeological_expedition_tent"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_020/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Circular shadowless cold-LED ring lamp emitting crisp white light. Positioned on the heavy pine workbench, turned on and casting bright shadowless illumination over the sand tray and pottery basin."
+        }
+      },
+      "associated_environment_id": "t2v_mem_020:environment:0"
+    },
+    {
+      "id": "t2v_mem_020:noteworthy:2",
+      "kind": "noteworthy",
+      "source_identifier": "sand_filled_tray",
+      "initial_state": {
+        "idx": 2,
+        "identifier_in_scene": "sand_filled_tray",
+        "category": "prop",
+        "static_features": "Shallow rectangular tray filled with fine stabilizing sand.",
+        "state_description": "Rests flat on the central pine workbench, supporting and cushioning the reassembled pottery basin.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "archaeological_expedition_tent"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_020/images/noteworthy_02/primary.png",
+          "description": "primary identity reference. Shallow rectangular tray filled with fine stabilizing sand. Rests flat on the central pine workbench, supporting and cushioning the reassembled pottery basin."
+        }
+      },
+      "associated_environment_id": "t2v_mem_020:environment:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_mem_020:noteworthy:0",
+      "predicate": "rests_on",
+      "object": "t2v_mem_020:noteworthy:2"
+    },
+    {
+      "subject": "t2v_mem_020:noteworthy:1",
+      "predicate": "illuminates",
+      "object": "t2v_mem_020:noteworthy:0"
+    }
+  ],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}

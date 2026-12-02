@@ -1,0 +1,114 @@
+{
+  "case_id": "t2v_stream_edit_007",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_stream_edit_007:character:0",
+      "kind": "character",
+      "source_identifier": "Conductor Nora",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Conductor Nora",
+        "is_visible": true,
+        "static_features": "A woman in her early 30s with an upright posture, an oval face structure, sharp dark eyes, a straight nose bridge, and dark brown hair neatly secured behind her head.",
+        "state_description": "Wears a burgundy conductor cap with a black band around the crown, paired with a dark tailored conductor uniform jacket featuring small brass buttons and crisp matching trousers.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_stream_edit_007/images/character_00/front.png",
+          "description": "front identity reference. A woman in her early 30s with an upright posture, an oval face structure, sharp dark eyes, a straight nose bridge, and dark brown hair neatly secured behind her head. Wears a burgundy conductor cap with a black band around the crown, paired with a dark tailored conductor uniform jacket featuring small brass buttons and crisp matching trousers."
+        },
+        "side": {
+          "path": "cases/t2v_stream_edit_007/images/character_00/side.png",
+          "description": "side identity reference. A woman in her early 30s with an upright posture, an oval face structure, sharp dark eyes, a straight nose bridge, and dark brown hair neatly secured behind her head. Wears a burgundy conductor cap with a black band around the crown, paired with a dark tailored conductor uniform jacket featuring small brass buttons and crisp matching trousers."
+        },
+        "back": {
+          "path": "cases/t2v_stream_edit_007/images/character_00/back.png",
+          "description": "back identity reference. A woman in her early 30s with an upright posture, an oval face structure, sharp dark eyes, a straight nose bridge, and dark brown hair neatly secured behind her head. Wears a burgundy conductor cap with a black band around the crown, paired with a dark tailored conductor uniform jacket featuring small brass buttons and crisp matching trousers."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_007:environment:0",
+      "kind": "environment",
+      "source_identifier": "Sleeper Train Corridor",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Sleeper Train Corridor",
+        "location_type": "interior",
+        "static_features": "A narrow sleeper-train corridor featuring polished wood-paneled walls, brass fittings, a series of compartment doors along one side, lower luggage racks, and a long row of glass windows on the opposite wall.",
+        "state_description": "Quiet overnight atmosphere with rain streaking across the long windows and blurred, rainy city lights visible outside, casting ambient reflections along the corridor floor and brass details.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_007/images/environment_00/primary.png",
+          "description": "primary identity reference. A narrow sleeper-train corridor featuring polished wood-paneled walls, brass fittings, a series of compartment doors along one side, lower luggage racks, and a long row of glass windows on the opposite wall. Quiet overnight atmosphere with rain streaking across the long windows and blurred, rainy city lights visible outside, casting ambient reflections along the corridor floor and brass details."
+        }
+      }
+    },
+    {
+      "id": "t2v_stream_edit_007:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "large_green_suitcase",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "large_green_suitcase",
+        "category": "prop",
+        "static_features": "A large green suitcase.",
+        "state_description": "Sits on the lower luggage rack in the train corridor.",
+        "state_features": {},
+        "associated_character": null,
+        "associated_environment": "Sleeper Train Corridor"
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_007/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. A large green suitcase. Sits on the lower luggage rack in the train corridor."
+        }
+      },
+      "associated_environment_id": "t2v_stream_edit_007:environment:0"
+    },
+    {
+      "id": "t2v_stream_edit_007:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "ticket_punch",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "ticket_punch",
+        "category": "prop",
+        "static_features": "A handheld conductor's ticket punch.",
+        "state_description": "Carried by Conductor Nora while walking through the corridor.",
+        "state_features": {},
+        "associated_character": "Conductor Nora",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_stream_edit_007/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. A handheld conductor's ticket punch. Carried by Conductor Nora while walking through the corridor."
+        }
+      },
+      "associated_character_id": "t2v_stream_edit_007:character:0"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "t2v_stream_edit_007:noteworthy:0",
+      "predicate": "located_in",
+      "object": "t2v_stream_edit_007:environment:0"
+    },
+    {
+      "subject": "t2v_stream_edit_007:noteworthy:1",
+      "predicate": "carried_by",
+      "object": "t2v_stream_edit_007:character:0"
+    }
+  ],
+  "reference_policy": "Initial references are causally planned from shot 0 only. Isolated object references define identity, not additional instances.",
+  "reference_notes": [
+    "State 0 contains Nora's burgundy cap, the green suitcase, and rainy city scenery. Their edits begin at shots 2, 5, and 8."
+  ]
+}

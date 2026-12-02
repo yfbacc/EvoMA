@@ -1,0 +1,100 @@
+{
+  "case_id": "t2v_mem_025",
+  "state_index": 0,
+  "entities": [
+    {
+      "id": "t2v_mem_025:character:0",
+      "kind": "character",
+      "source_identifier": "Bruno",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Bruno",
+        "is_visible": true,
+        "static_features": "A 44-year-old man with a broad, rugged build, a strong square jaw, weathered facial features, and short dark hair with greying temples.",
+        "state_description": "Wears a dark brown leather aviator cap with ear flaps turned up, a heavy double-layered dark brown leather jacket, and a bright yellow high-visibility 5-point full-body harness fitted over his jacket.",
+        "state_features": {},
+        "voice_description": null,
+        "voice_reference_audio": null
+      },
+      "references": {
+        "front": {
+          "path": "cases/t2v_mem_025/images/character_00/front.png",
+          "description": "front identity reference. A 44-year-old man with a broad, rugged build, a strong square jaw, weathered facial features, and short dark hair with greying temples. Wears a dark brown leather aviator cap with ear flaps turned up, a heavy double-layered dark brown leather jacket, and a bright yellow high-visibility 5-point full-body harness fitted over his jacket."
+        },
+        "side": {
+          "path": "cases/t2v_mem_025/images/character_00/side.png",
+          "description": "side identity reference. A 44-year-old man with a broad, rugged build, a strong square jaw, weathered facial features, and short dark hair with greying temples. Wears a dark brown leather aviator cap with ear flaps turned up, a heavy double-layered dark brown leather jacket, and a bright yellow high-visibility 5-point full-body harness fitted over his jacket."
+        },
+        "back": {
+          "path": "cases/t2v_mem_025/images/character_00/back.png",
+          "description": "back identity reference. A 44-year-old man with a broad, rugged build, a strong square jaw, weathered facial features, and short dark hair with greying temples. Wears a dark brown leather aviator cap with ear flaps turned up, a heavy double-layered dark brown leather jacket, and a bright yellow high-visibility 5-point full-body harness fitted over his jacket."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_025:environment:0",
+      "kind": "environment",
+      "source_identifier": "Cliffside Cableway Terminal",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "Cliffside Cableway Terminal",
+        "location_type": "exterior",
+        "static_features": "High-altitude industrial steel cableway terminal perched on the edge of a sheer thousand-meter chasm. Features open-grid cast-iron duckboard platform flooring, heavy structural steel frameworks with inner anchor beams and cantilevered gantries over the abyss, massive main haulage cable sheaves, iron struts, platform railings equipped with safety chains, an electrical cabinet, a control box, and a workbench.",
+        "state_description": "Initial visible state under crisp blue skies and bright daylight with clear visibility across snow-capped mountain ranges. Cold mountain atmosphere with motionless cable sheaves and white mist rising lightly from the gorge below.",
+        "state_features": {}
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_025/images/environment_00/primary.png",
+          "description": "primary identity reference. High-altitude industrial steel cableway terminal perched on the edge of a sheer thousand-meter chasm. Features open-grid cast-iron duckboard platform flooring, heavy structural steel frameworks with inner anchor beams and cantilevered gantries over the abyss, massive main haulage cable sheaves, iron struts, platform railings equipped with safety chains, an electrical cabinet, a control box, and a workbench. Initial visible state under crisp blue skies and bright daylight with clear visibility across snow-capped mountain ranges. Cold mountain atmosphere with motionless cable sheaves and white mist rising lightly from the gorge below."
+        }
+      }
+    },
+    {
+      "id": "t2v_mem_025:noteworthy:0",
+      "kind": "noteworthy",
+      "source_identifier": "chrome_ratchet_wrench",
+      "initial_state": {
+        "idx": 0,
+        "identifier_in_scene": "chrome_ratchet_wrench",
+        "category": "prop",
+        "static_features": "Heavy-duty chrome-plated cross ratchet wrench.",
+        "state_description": "Held in Bruno's right hand, untarnished, clean, and gleaming.",
+        "state_features": {},
+        "associated_character": "Bruno",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_025/images/noteworthy_00/primary.png",
+          "description": "primary identity reference. Heavy-duty chrome-plated cross ratchet wrench. Held in Bruno's right hand, untarnished, clean, and gleaming."
+        }
+      },
+      "associated_character_id": "t2v_mem_025:character:0"
+    },
+    {
+      "id": "t2v_mem_025:noteworthy:1",
+      "kind": "noteworthy",
+      "source_identifier": "steel_canteen",
+      "initial_state": {
+        "idx": 1,
+        "identifier_in_scene": "steel_canteen",
+        "category": "prop",
+        "static_features": "Steel metallic canteen.",
+        "state_description": "Hung on Bruno's bright yellow full-body safety harness.",
+        "state_features": {},
+        "associated_character": "Bruno",
+        "associated_environment": null
+      },
+      "references": {
+        "primary": {
+          "path": "cases/t2v_mem_025/images/noteworthy_01/primary.png",
+          "description": "primary identity reference. Steel metallic canteen. Hung on Bruno's bright yellow full-body safety harness."
+        }
+      },
+      "associated_character_id": "t2v_mem_025:character:0"
+    }
+  ],
+  "relations": [],
+  "reference_policy": "Isolated object references define identity, not additional instances. Scripts define placement and subsequent changes."
+}
