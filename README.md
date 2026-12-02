@@ -8,7 +8,7 @@ EvoMA tracks how characters, scenes and objects change across shots. After each 
 
 ## Demo
 
-[![Play the EvoMA demo](assets/demo-cover.jpg)](https://media.githubusercontent.com/media/yfbacc/EvoMA/main/assets/EvoMA-demo-final.mp4)
+https://github.com/user-attachments/assets/e385ea57-2d5c-4c77-8a8b-e57a7d2df278
 
 ## Overview
 
