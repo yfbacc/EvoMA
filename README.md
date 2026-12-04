@@ -2,7 +2,7 @@
 
 **Evolving Entity Memory Agent for Consistent Long Video Generation**
 
-[![arXiv 2612.00098](https://img.shields.io/badge/arXiv-2612.00098-b31b1b?style=flat-square)](https://arxiv.org/abs/2612.00098) [![Project Page](https://img.shields.io/badge/Project-Page-2563eb?style=flat-square)](https://yfbacc.github.io/EvoMA/) [![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-007ec6?style=flat-square)](https://huggingface.co/YUANHENG666/EvoMA) [![License CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-909090?style=flat-square)](LICENSE)
+[![arXiv 2612.00098](https://img.shields.io/badge/arXiv-2612.00098-b31b1b?style=flat-square)](https://arxiv.org/abs/2612.00098) [![Project Page](https://img.shields.io/badge/Project-Page-2563eb?style=flat-square)](https://yfbacc.github.io/EvoMA/) [![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-007ec6?style=flat-square)](https://huggingface.co/YUANHENG666/EvoMA) [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-007ec6?style=flat-square)](https://huggingface.co/datasets/YUANHENG666/EvoVideoBench) [![License CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-909090?style=flat-square)](LICENSE)
 
 EvoMA tracks how characters, scenes and objects change across shots. After each clip, a writer proposes memory updates, a verifier checks them against the generated frames, and a retriever selects visual references for the next shot. In interactive generation, users can introduce edits at shot boundaries.
 
@@ -72,6 +72,18 @@ Both suites include English and Chinese scripts, entity annotations and initial 
 | --- | ---: | ---: | --- |
 | [Long](benchmarks/long/) | 32 | 384 | Entity identity and state in shot-opening frames and conditioning references |
 | [Interactive](benchmarks/interactive/) | 20 | 240 | Whether each of 60 user edits appears at the designated shot and persists in later shots |
+
+The benchmark is also available on [Hugging Face](https://huggingface.co/datasets/YUANHENG666/EvoVideoBench), where you can preview both suites. The same files are included in this repository, so no additional download is needed after cloning it.
+
+To download the original JSON and PNG files separately:
+
+```bash
+hf download YUANHENG666/EvoVideoBench --repo-type dataset \
+  --include "long/**" "interactive/**" \
+  --local-dir data/EvoVideoBench
+```
+
+See the [dataset card](https://huggingface.co/datasets/YUANHENG666/EvoVideoBench#load) for loading cases with Hugging Face Datasets. The evaluation commands below use the bundled files under `benchmarks/`.
 
 To score the Interactive example above, set `DASHSCOPE_API_KEY` for the Qwen3.7-Plus judge and run:
 
